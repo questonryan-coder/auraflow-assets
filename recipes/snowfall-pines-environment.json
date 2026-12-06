@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "world_name": "Snowfall Pines",
+ "world_seed": 2026120501,
+ "seed_code": "AF2-CHK8-FP4R-4ZWN-FYA7-YB9E-DU6F-6PBV-5P8H-6WRD-EDSB-KHMW-URGX",
+ "seed_status": "Issued Dec 5, 2026 for the fast-build release (owner directive: release now, MAX coming soon).",
+ "series": "winter forest",
+ "tagline": "Snow falling through tall pines at blue hour, the forest closing the circle around you.",
+ "description": "A stand of tall pines under fresh snow at blue hour. Snow drifts down through the branches the whole time, the last warm light sits low on one horizon, and the forest floor is drifts, fallen branches and young firs wearing white. The sound is wind moving slow through the high pines over a soft hush of falling snow, with a low warm drone underneath. It holds still and quiet, built for sleep. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "viewer_position": "Standing in a small clearing in a snow-covered pine forest at dusk \u2014 tall snow-laden pines in every direction, drifts and fallen branches underfoot, the last light low through the trees on one side.",
+ "pillars": [
+  "sleep"
+ ],
+ "panorama": {
+  "file": "pano-snowfall-pines.webp",
+  "height": 1120,
+  "note": "Native 2240x1120 single-pass generation (Dec 5, 2026 fast build). Wrap: original edges kept \u2014 rolled-join eyeball clean at all three bands (dense forest texture; seam metric 15.8 measures texture, not a visible step \u2014 a crossfade heal was tried, produced a visible line, and was rejected). Full-rotation sweep 12/12 sectors real forest, verified Dec 5."
+ },
+ "art": "snowfall-pines-art.webp (flat cover still, center 16:9 crop of pano-snowfall-pines.webp)",
+ "beds": [
+  {
+   "type": "pink",
+   "level": 0.3,
+   "lowpass_cutoff": 700,
+   "slope": 12,
+   "stereo_width": 0.78,
+   "drift_rate": 0.07,
+   "warmth": 2
+  },
+  {
+   "type": "brown",
+   "level": 0.14,
+   "lowpass_cutoff": 280,
+   "slope": 24,
+   "stereo_width": 0.5,
+   "drift_rate": 0.04,
+   "warmth": 4
+  },
+  {
+   "type": "white",
+   "level": 0.05,
+   "lowpass_cutoff": 5200,
+   "slope": 6,
+   "stereo_width": 0.9,
+   "drift_rate": 0.12,
+   "warmth": 0
+  }
+ ],
+ "drones": [
+  {
+   "base_freq": 110.0,
+   "ratio_to_root": 1,
+   "waveform": "sine",
+   "level": 0.05,
+   "brightness": 300,
+   "detune_cents": -3,
+   "amp_lfo_rate": 0.005,
+   "amp_lfo_depth": 0.04,
+   "walk_range": 0.6,
+   "walk_speed": 0.015
+  },
+  {
+   "base_freq": 164.81,
+   "ratio_to_root": 1.5,
+   "waveform": "sine",
+   "level": 0.03,
+   "brightness": 420,
+   "detune_cents": 4,
+   "amp_lfo_rate": 0.007,
+   "amp_lfo_depth": 0.03,
+   "walk_range": 0.5,
+   "walk_speed": 0.012
+  }
+ ],
+ "events": [
+  {
+   "type": "wind_gust",
+   "density": 22,
+   "intensity_min": 0.02,
+   "intensity_max": 0.05,
+   "stereo_spread": 0.8,
+   "reverb_send": 0.25
+  },
+  {
+   "type": "leaves_rustle",
+   "density": 14,
+   "intensity_min": 0.01,
+   "intensity_max": 0.03,
+   "stereo_spread": 0.7,
+   "reverb_send": 0.3
+  }
+ ],
+ "textures": [
+  {
+   "center": 3800,
+   "Q": 7,
+   "level": 0.05,
+   "drift_range": 16,
+   "drift_speed": 0.06,
+   "pan": 0.08,
+   "pan_drift": 0.12
+  },
+  {
+   "center": 900,
+   "Q": 4,
+   "level": 0.12,
+   "drift_range": 22,
+   "drift_speed": 0.05,
+   "pan": -0.06,
+   "pan_drift": 0.1
+  }
+ ],
+ "pulse": {
+  "rate": 0.06,
+  "depth": 0.14,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "macro_evolution": {
+  "session_arc": "steady",
+  "arc_duration_min": 60,
+  "brightness_drift": 0.04,
+  "event_density_drift": 0.1,
+  "morph_rate": 8
+ },
+ "space": {
+  "reverb_size": "open_air",
+  "decay": 3.8,
+  "wet": 0.22,
+  "damping": 0.42,
+  "distance": 0.4,
+  "stereo_width_master": 0.84
+ },
+ "master": {
+  "loudness_target": -20,
+  "ceiling": -1,
+  "fade_in_s": 25,
+  "auto_fade_out": "off"
+ },
+ "mood_macros": [
+  "forest",
+  "winter",
+  "calm"
+ ],
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The pine wind is the bed signature and the loudest continuous layer: a pink-noise bed (level 0.30, lowpass 700 Hz, slow 0.07 drift) carrying wind through high branches, over a brown low bed for weight and a faint white hiss for the air of falling snow. A warm two-note drone (110 Hz + 164.81 Hz) sits far underneath. Events are sparse and soft: slow wind gusts and the shift of snow-laden branches. No transients, nothing that startles \u2014 sleep-first."
+  ]
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 pine wind, snow air and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "conversion": "Fast build Dec 5, 2026 under the owner's directive (release now, MAX coming soon): single-pass native 2240x1120 panorama + this own recipe, full-rotation presence sweep passed 12/12. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "shipped_date": "2026-12-05"
+}
