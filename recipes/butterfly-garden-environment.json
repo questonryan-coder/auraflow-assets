@@ -1,0 +1,40 @@
+{
+  "art": "butterfly-garden-art.webp (flat cover still, center 16:9 crop of pano-butterfly-garden.webp) — produced centrally at publish",
+  "beds": [
+    {"drift_rate": 0.06, "level": 0.24, "lowpass_cutoff": 1100, "slope": 12, "stereo_width": 0.7, "type": "pink", "warmth": 3},
+    {"drift_rate": 0.1, "level": 0.02, "lowpass_cutoff": 2600, "slope": 6, "stereo_width": 0.9, "type": "white", "warmth": 1}
+  ],
+  "conversion": "Fast Junior build #12, Dec 9, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time) and the Junior aura definition (junior-aura-definition-2026-11-26.md): single-pass panorama + this own recipe, presence sweep passed 12/12 on the source generation, Junior gate J1-J15 applied (see GATE-NOTES.md / BUILD-RECORD.md in the build folder). Fourth world of the fresh Junior shelf, after Firefly Garden. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+  "description": "A small fenced cottage flower garden on a soft sunny morning. Flower beds burst with color in every direction, a gentle grass path winds between them, a low white picket fence rings the whole garden, butterflies drift over the blossoms, and soft green trees stand just beyond the fence. The same small garden holds in every direction — bright, familiar, and easy to take in. The sound is gentle morning birdsong floating over a soft hush of leaves, slow and kind — nothing sudden, nothing dark, nothing that startles. Built for wonder. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+  "drones": [
+    {"amp_lfo_depth": 0.03, "amp_lfo_rate": 0.005, "base_freq": 261.63, "brightness": 620, "detune_cents": -3, "level": 0.028, "ratio_to_root": 1, "walk_range": 0.35, "walk_speed": 0.009, "waveform": "sine"},
+    {"amp_lfo_depth": 0.025, "amp_lfo_rate": 0.007, "base_freq": 392.0, "brightness": 780, "detune_cents": 3, "level": 0.016, "ratio_to_root": 1.5, "walk_range": 0.25, "walk_speed": 0.007, "waveform": "sine"}
+  ],
+  "events": [
+    {"density": 10, "intensity_max": 0.02, "intensity_min": 0.008, "reverb_send": 0.18, "stereo_spread": 0.65, "type": "leaves_rustle"}
+  ],
+  "honesty": "Evocative, not a recording. A composed procedural soundscape — gentle birdsong, leaf hush and a warm mid drone rendered from synthesis; never claimed as a real place.",
+  "junior": true,
+  "macro_evolution": {"arc_duration_min": 25, "brightness_drift": 0.03, "event_density_drift": 0.04, "morph_rate": 3, "note": "Junior Wonder world (J12): Wonder worlds may loop — no Bedtime landing. The session holds its bright, gentle morning steady within the Junior motion and sound ceilings; it never startles, dims to darkness, or loops back up in energy.", "session_arc": "loop"},
+  "master": {"auto_fade_out": "off", "ceiling": -1, "fade_in_s": 25, "loudness_target": -23},
+  "mood_macros": ["garden", "morning", "wonder"],
+  "panorama": {"file": "pano-butterfly-garden.webp", "height": 3840, "note": "Fast Junior build #12, Dec 9, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Wrap: the raw generation carried a real brightness step at the join (upper-band column-step 52.0 vs interior baseline 0.69 — pale sun-glow sky on the left edge vs blue sky on the right). Healed BEFORE upscale: vertically-smoothed per-row brightness ramp (gaussian sigma 18 rows) + narrow 40 px raised-cosine mirror crossfade at the join (max weight 0.7). Two earlier heal attempts were REJECTED on eyeball (unsmoothed per-row ramp banded horizontally in the sky; a wide 220 px sky blend smeared streaks and ghosted the flower beds) and are recorded in GATE-NOTES.md. Post-heal join steps: upper 6.32 (interior 0.69, content-dominated), mid 18.74, lower 18.54 (interior ~11.2, flower-content steps) — rolled-join eyeball CLEAN at upper/mid/lower bands at native contrast: sky continuous, pickets unbroken, flower beds flow across with no line and no brightness step. Centered open: hero composition (flower beds + grass path + butterflies + morning light) centered via homeYaw 3.24 rad (u_center 0.515). Upscale/host/publish run centrally. Honest 8K media at publish; NOT Femto-Q MAX. Full-rotation presence sweep 12/12 on the source generation: every sector the same coherent fenced flower garden."},
+  "pillars": ["wonder"],
+  "pulse": {"depth": 0.08, "rate": 0.06, "shape": "ease", "target": "beds"},
+  "rotation_s": 900,
+  "schema_version": 1,
+  "seed_code": "AF2-0SD5-TOZ0-AI0G-FYMA-OGC2-X7F1-GAJZ-H8VB-AC68-8WWA-7J6Y-7RX5-97AB-WYQY-11KO-YVVU",
+  "seed_status": "Issued Dec 9, 2026 for the fast-build release (owner directive: release now, MAX coming soon). Registration into the site seed registry happens with the Bolt publish, main agent.",
+  "series": "cottage garden",
+  "shipped_date": "2026-12-09",
+  "sound_design_notes": [["bed_signature", "Gentle morning birdsong is the friendly signature and the loudest designed layer (soft warbling band texture centered 3400 Hz, level 0.13, slow overlapping chirp patterning with >=200 ms raised-cosine swells — a continuous morning chorus wash, never a sudden call). Under it, a pink garden-air bed (level 0.24, lowpass 1100 Hz) carries the morning hush, with only a trace of white air. NO brown bed and no low rumble at any level (Junior J8); the lowest elements are the pink bed and a warm mid drone (261.63 Hz + 392 Hz) far underneath — no sub-bass. The only events are soft, dense-blended leaves_rustle swells with slow attacks (Junior J7: the rendered bed passes the zero-transient scan; a documented slow crest-control mastering step — 2 s RMS gain riding — is part of the render). Master at or below -23 LUFS (Junior ceiling). Differences from Firefly Garden: signature type + center (birdsong wash 3400 Hz vs crickets 4300 Hz), bed lowpass + level (1100 Hz / 0.24 vs 900 Hz / 0.22), drone root (261.63 vs 196 Hz), second texture center (1250 vs 1100 Hz), space (garden, 1.8 s decay vs 2.4 s), fade-in (25 vs 30 s), pulse (0.06 / 0.08 vs 0.05 / 0.10), pillar (wonder vs bedtime), session arc (loop vs landing). Differences from Blanket Fort (held): signature (birdsong 3400 Hz vs fabric hush 520 Hz), events (soft leaves_rustle vs none), drone root (261.63 vs 220 Hz), space (garden vs small room), session arc (loop vs landing), scene (outdoor morning vs indoor evening). Differences from the adult worlds: no brown bed anywhere, loudness -23 vs -20, rotation 900 s, Junior ceilings throughout."]],
+  "space": {"damping": 0.45, "decay": 1.8, "distance": 0.28, "reverb_size": "garden", "stereo_width_master": 0.8, "wet": 0.12},
+  "tagline": "A sunny cottage flower garden — butterflies, blossoms, and a white picket fence all around.",
+  "textures": [
+    {"Q": 2.5, "center": 3400, "drift_range": 160, "drift_speed": 0.03, "level": 0.13, "note": "gentle morning birdsong wash — the friendly signature, loudest designed layer", "pan": 0.04, "pan_drift": 0.09},
+    {"Q": 1.6, "center": 1250, "drift_range": 30, "drift_speed": 0.05, "level": 0.07, "note": "soft leaves shimmer under the birdsong", "pan": -0.05, "pan_drift": 0.07}
+  ],
+  "viewer_position": "Standing in the middle of a small fenced cottage flower garden on a sunny morning — flower beds and a grass path in every direction, a low white picket fence all around, butterflies over the blossoms, trees just beyond the fence.",
+  "world_name": "Butterfly Garden",
+  "world_seed": 2026120912
+}

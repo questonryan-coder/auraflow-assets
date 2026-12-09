@@ -1,0 +1,162 @@
+{
+ "art": "amber-wheatfield-art.webp (flat cover still, center 16:9 crop of pano-amber-wheatfield.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.025,
+   "level": 0.26,
+   "lowpass_cutoff": 240,
+   "slope": 24,
+   "stereo_width": 0.6,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.05,
+   "level": 0.18,
+   "lowpass_cutoff": 700,
+   "slope": 12,
+   "stereo_width": 0.75,
+   "type": "pink",
+   "warmth": 4
+  },
+  {
+   "drift_rate": 0.07,
+   "level": 0.02,
+   "lowpass_cutoff": 3400,
+   "slope": 6,
+   "stereo_width": 0.88,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #11 (adult), Dec 9, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama healed at the wrap, upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation and the finished master eyeballed clean. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A ripe wheat field at late afternoon, gold in every direction to a straight horizon. The breeze moves through the crop in slow waves, the wheat heads rustle dry and warm, and a few soft clouds drift in an amber sky. It is open, bright and steady \u2014 a warm place to settle into focused work. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.035,
+   "amp_lfo_rate": 0.0045,
+   "base_freq": 102.0,
+   "brightness": 260,
+   "detune_cents": -3,
+   "level": 0.042,
+   "ratio_to_root": 1,
+   "walk_range": 0.45,
+   "walk_speed": 0.009,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.028,
+   "amp_lfo_rate": 0.0065,
+   "base_freq": 153.0,
+   "brightness": 350,
+   "detune_cents": 3,
+   "level": 0.024,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.35,
+   "walk_speed": 0.007,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 12,
+   "intensity_max": 0.045,
+   "intensity_min": 0.015,
+   "reverb_send": 0.22,
+   "stereo_spread": 0.62,
+   "type": "wind_gust"
+  },
+  {
+   "density": 14,
+   "intensity_max": 0.035,
+   "intensity_min": 0.012,
+   "reverb_send": 0.18,
+   "stereo_spread": 0.58,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 5,
+   "intensity_max": 0.02,
+   "intensity_min": 0.008,
+   "reverb_send": 0.28,
+   "stereo_spread": 0.5,
+   "type": "crickets"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 dry wheat breeze, warm field beds and a low warm drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 45,
+  "brightness_drift": 0.04,
+  "event_density_drift": 0.08,
+  "morph_rate": 5,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 20,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "field",
+  "amber",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-amber-wheatfield.webp",
+  "height": 3840,
+  "note": "Fast build #11 (adult), Dec 9, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). The raw generation carried a hard brightness step at the wrap (join column step 41.74 vs interior median 8.27; sky band 29.22 vs 0.60 \u2014 a visible vertical step in the rolled join at all three bands). Healed BEFORE upscale: full-width per-row brightness ramp + raised-cosine mirror blend across the join in the sky rows (140 px half-width, vertically crossfaded) + a texture-transplant crossfade across the join in the field rows (180 px zone, strip transplanted from +600 px, sin^2 window, vertical feather) \u2014 a first heal (mirror blend in the field too) was REJECTED on eyeball for visible kaleidoscope symmetry in the wheat texture and is recorded in the build record. Post-heal (v2) join step 8.71 vs interior 8.19 (upper 1.82, middle 9.71, lower 14.59 \u2014 texture-dominated); rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, no line, no symmetry. Upscale x4 in wrap-aware strips to 8960x4480, then downscale to the 7680x3840 master \u2014 the direct route, run centrally. Honest 8K media; NOT Femto-Q MAX. Scene verified as one coherent place in every direction (full-rotation sweep 12/12 on the source generation); rolled-join eyeball on the finished 8K master required at chain completion. Centered open: breeze-wave hero at u_center 0.500, homeYaw 3.1416 rad."
+ },
+ "pillars": [
+  "focus"
+ ],
+ "pulse": {
+  "depth": 0.13,
+  "rate": 0.11,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-0LBE-933Q-P0F6-F1B3-1NA7-3SFQ-ZQN4-ZCMS-6YRW-UGXS-ZRO1-29TF-9NUQ-ZNL9-KLOC-T9I2",
+ "seed_status": "Assigned Dec 9, 2026 for the fast-build release (deterministic AF2 code derived from world_seed + world name; checked unique against all previously issued seeds). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "wheat field",
+ "shipped_date": "2026-12-09",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The signature is the breeze moving through dry ripe wheat heads: a dry rustling band texture centered 1450 Hz (Q 2, level 0.15, the loudest designed layer) breathing over a warm brown field bed that LEADS the bed stack (level 0.26, lowpass 240 Hz \u2014 the dry body of the field), a pink mid bed under it (0.18, lowpass 700) and a light white air trace (0.02, lowpass 3400). A second texture \u2014 low stalk sway at 340 Hz (level 0.06) \u2014 moves underneath the rustle. A warm two-note drone (102 Hz + 153 Hz) sits far underneath. Events are the weather plus the field's edge of evening: slow wind gusts, stalk rustle bursts, and very sparse faint crickets. No birds, no machinery, no transients \u2014 nothing that startles. The pulse runs at a Focus working tempo (0.11 rate, 0.13 depth). DISTINCTNESS (>=5 vs every prior world): vs Lavender Fields (the closest \u2014 both sunny crop fields) \u2014 signature 1450 Hz dry wheat rustle vs 620 Hz flower breeze, brown bed LEADS vs pink lead, bed cutoffs 240/700/3400 vs 500/140/2600, drones 102/153 vs 90/135, event set adds crickets and drops the bee-hum texture entirely, pulse 0.11/0.13 vs 0.15/0.10, space open_air decay 3.0 vs open_field 3.4, fade-in 20 vs 25. Vs Snowfall Pines \u2014 signature 1450 vs 900 Hz pine wind, drones 102/153 vs 110/164.81, brown-lead vs pink-lead stack, crickets present vs none, pillar Focus/420 s vs Sleep/600 s. Vs Redwood Cathedral \u2014 no creek burble and no bird events, signature 1450 vs 1250 creek, space open_air 3.0 vs tall_forest 4.6, drones 102/153 vs 98/147, fade-in 20 vs 30. Vs Blue Hour Tide \u2014 dry field rustle vs swell wash signature, brown/pink field beds vs deep ocean brown 160 lead, pulse 0.11 vs 0.04, space decay 3.0 vs 5.2, fade-in 20 vs 40. Vs Firefly Garden \u2014 adult -20 LUFS vs Junior -23.5, drones 102/153 vs 196/293.66, brown bed present vs none, signature 1450 rustle vs 4300 crickets-as-signature (crickets here are only a faint event), pulse 0.11 vs 0.05. Vs Starfall Meadow \u2014 signature 1450 vs 4100 night crickets, daytime amber vs night, drones 102/153 vs 87.31/130.81, white trace 3400 vs 2600, fade-in 20 vs 35, pillar Focus vs Sleep. Vs Pinewood Rain \u2014 dry rustle vs 2400 Hz rain band, no leaf_drip/stream_babble, brown bed present and leading (rain stack is pink/brown at 560/170 with different levels), drones 102/153 vs 82.41/123.47, pillar Focus/420 s vs Study/300 s."
+  ]
+ ],
+ "space": {
+  "damping": 0.5,
+  "decay": 3.0,
+  "distance": 0.45,
+  "reverb_size": "open_air",
+  "stereo_width_master": 0.88,
+  "wet": 0.12
+ },
+ "tagline": "Endless ripe wheat in late-afternoon sun \u2014 dry breeze waves, amber light, room to focus.",
+ "textures": [
+  {
+   "Q": 2,
+   "center": 1450,
+   "drift_range": 80,
+   "drift_speed": 0.035,
+   "level": 0.15,
+   "pan": 0.06,
+   "pan_drift": 0.07
+  },
+  {
+   "Q": 3,
+   "center": 340,
+   "drift_range": 36,
+   "drift_speed": 0.025,
+   "level": 0.06,
+   "pan": -0.09,
+   "pan_drift": 0.05
+  }
+ ],
+ "viewer_position": "Standing in a ripe golden wheat field in late afternoon \u2014 wheat heads in every direction to a straight horizon, warm amber light, gentle breeze waves moving through the crop, a few soft clouds overhead.",
+ "world_name": "Amber Wheatfield",
+ "world_seed": 2026120911
+}

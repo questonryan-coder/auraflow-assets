@@ -1,0 +1,186 @@
+{
+ "art": "moonlit-meadow-art.webp (flat cover still, center 16:9 crop of pano-moonlit-meadow.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.025,
+   "level": 0.22,
+   "lowpass_cutoff": 240,
+   "slope": 24,
+   "stereo_width": 0.5,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.06,
+   "level": 0.18,
+   "lowpass_cutoff": 840,
+   "slope": 12,
+   "stereo_width": 0.74,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.1,
+   "level": 0.03,
+   "lowpass_cutoff": 3400,
+   "slope": 6,
+   "stereo_width": 0.88,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #10 (adult), Dec 9, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time): single-pass panorama (8K upscale chain run centrally) + this own recipe, presence sweep passed on the source generation and the seam eyeball-verified clean. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A wildflower meadow at night under a bright full moon. Silver-blue moonlight rests on tall grasses and low flowers in every direction, a low tree line stands far off at the meadow's edge, and the sky is clear with a scatter of stars around the moon. The sound is a soft night breeze moving through the grass over a deep, low night bed, with the faintest crickets far away and a warm drone underneath. It holds still and quiet, built for sleep. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.003,
+   "base_freq": 65.41,
+   "brightness": 200,
+   "detune_cents": -3,
+   "level": 0.052,
+   "ratio_to_root": 1,
+   "walk_range": 0.5,
+   "walk_speed": 0.01,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.03,
+   "amp_lfo_rate": 0.005,
+   "base_freq": 98.0,
+   "brightness": 300,
+   "detune_cents": 3,
+   "level": 0.03,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.4,
+   "walk_speed": 0.008,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 12,
+   "intensity_max": 0.03,
+   "intensity_min": 0.008,
+   "reverb_send": 0.3,
+   "stereo_spread": 0.7,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 8,
+   "intensity_max": 0.02,
+   "intensity_min": 0.006,
+   "reverb_send": 0.34,
+   "stereo_spread": 0.6,
+   "type": "crickets"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 night breeze through grass, a deep low bed, faint distant crickets and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 60,
+  "brightness_drift": 0.02,
+  "event_density_drift": 0.05,
+  "morph_rate": 4,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 45,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "meadow",
+  "night",
+  "moonlight",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-moonlit-meadow.webp",
+  "height": 3840,
+  "note": "Fast build #10 (adult), Dec 9, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Gate at source: presence sweep 12/12 \u2014 the same moonlit wildflower meadow in every sector, bright full moon in the sky, low tree line far off, horizon straight and level, poles clean. Seam: join column-step 15.59 vs interior adjacent-column median 5.96 (texture-dominated: dense moonlit wildflowers and grass); per-band join steps upper 8.43 vs 3.89, middle 14.40 vs 5.40, lower 23.94 vs 8.92; edge-column brightness means near-identical (left [23.3,40.0,45.6] vs right [23.5,38.7,43.4] \u2014 no brightness step). Rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast \u2014 star field, tree line and flower field all flow across the join with no line \u2014 so ORIGINAL edges kept, NO heal (healing a clean join on flower texture draws a visible line; Snowfall Pines precedent). Centered open: sky-band brightness peak at column 1392 of 2240 \u2014 the full moon composition; u_center 0.6214, homeYaw 3.9046 rad for the publish spec. The 8K upscale chain and hosting are done centrally after this gate; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "sleep"
+ ],
+ "pulse": {
+  "depth": 0.09,
+  "rate": 0.055,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "rotation_s": 600,
+ "schema_version": 1,
+ "seed_code": "AF2-IFYC-AQZK-QP1T-JO43-7HPG-O6TA-H9L6-6NAT-KRT6-UH2C-VKM5-DT2G-SN6O-0P5S-GXUM-GGK8",
+ "seed_status": "Assigned Dec 9, 2026 (deterministic AF2 code from world_seed 2026120910 + world name 'Moonlit Meadow'; unique against the fast-lane ledger). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "moonlit meadow",
+ "shipped_date": "2026-12-09",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The moonlit night breeze through grass is the scene signature and the loudest designed layer: a soft broad band centered 980 Hz (level 0.13) breathing over a deep brown night bed that LEADS the bed stack (level 0.22, lowpass 240 Hz), with a pink mid bed under it (0.18, lowpass 840 Hz) and a trace of white night air (0.03, lowpass 3400 Hz). A very low warm drone (65.41 Hz + 98.00 Hz) sits far underneath. A second texture of extremely faint distant crickets (3600 Hz, level 0.05) is atmosphere only \u2014 deliberately NOT the signature here. Events are soft only: gentle leaves_rustle swells and rare faint crickets \u2014 no birds, no water, no wind gusts, no transients; sleep-first. Pulse slow and shallow (0.055 rate, 0.09 depth) on the beds; long 45 s fade-in."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "Starfall Meadow (Dec 8, Milky Way core, NO moon) is the closest sibling and this world differs on every axis: (1) signature is the 980 Hz moonlit grass-breeze band, loudest \u2014 Starfall's signature is its distant crickets at 4100 Hz / 0.11, while here crickets are demoted to a faint 3600 Hz / 0.05 atmosphere texture; (2) lead bed is BROWN (0.22, lowpass 240 Hz) vs Starfall's PINK lead (0.26, lowpass 620 Hz); pink here is second at 0.18 / 840 Hz; (3) drone root 65.41 Hz vs 87.31 Hz (fifth 98.00 vs 130.81 Hz); (4) event set leaves_rustle + crickets vs wind_gust + leaves_rustle \u2014 no wind_gust events here; (5) pulse 0.055 / 0.09 vs 0.045 / 0.12; (6) space open_meadow decay 2.8 / wet 0.12 / width 0.82 vs decay 3.2 / wet 0.16 / width 0.86; (7) fade-in 45 s vs 35 s; (8) white bed 0.03 / lowpass 3400 vs 0.02 / 2600; (9) series 'moonlit meadow' vs 'night meadow' \u2014 the full moon and silver moonlight are this world's visual identity where Starfall's is the moonless Milky Way."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature grass-breeze band 980 Hz vs snow-air textures 3800/900 Hz. (2) Drone root 65.41 vs 110 Hz. (3) Lead bed brown 0.22 vs pink 0.30. (4) Events leaves_rustle + crickets vs wind_gust + leaves_rustle. (5) Pulse 0.055/0.09 vs 0.06/0.14. (6) Space open_meadow decay 2.8 vs open_air 3.8. (7) Fade-in 45 s vs 25 s."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature 980 Hz grass breeze vs creek burble 1250 Hz. (2) Drone root 65.41 vs 98 Hz. (3) Events leaves_rustle + crickets vs creek_burble + dawn_bird_sparse + wind_gust \u2014 no birds, no water here. (4) Lead bed brown vs pink. (5) Space open_meadow 2.8 vs tall_forest 4.6. (6) Fade-in 45 s vs 30 s."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature grass breeze 980 Hz vs swell wash 420 Hz. (2) Drone root 65.41 vs 73.42 Hz. (3) Events leaves_rustle + crickets vs swell_wash + deep_swell \u2014 no water events. (4) Brown lead level 0.22 / lowpass 240 vs Tide's brown 0.30 / 160 with pink second at 840 vs 380 Hz. (5) Space open_meadow 2.8 vs open_ocean 5.2. (6) Fade-in 45 s vs 40 s. (7) Pulse 0.055/0.09 vs 0.04/0.18."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) A brown low bed leads here (0.22) \u2014 Firefly has NO brown bed (Junior no-rumble rule). (2) Drone root 65.41 vs 196 Hz. (3) Signature grass breeze 980 Hz vs crickets 4300 Hz close and friendly; here crickets are faint atmosphere at 3600 Hz / 0.05. (4) Crickets events present here; Firefly allows leaves_rustle only. (5) Master -20 LUFS vs Firefly's -23 Junior ceiling. (6) Space decay 2.8 vs garden 2.4. (7) Pillar sleep / rotation 600 s steady vs bedtime / 900 s with a landing arc."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature grass breeze 980 Hz vs lavender breeze texture 620 Hz / 0.13 under a pink lead \u2014 here brown leads. (2) Drone root 65.41 vs 90 Hz. (3) Events leaves_rustle + crickets vs wind_gust + leaves_rustle. (4) Pulse 0.055/0.09 vs 0.15/0.10. (5) Space open_meadow vs open_field, decay 2.8 vs 3.4. (6) Fade-in 45 s vs 25 s. (7) Pillar sleep / rotation 600 s vs focus / 420 s."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature grass breeze 980 Hz vs rain band 2400 Hz. (2) Drone root 65.41/98.00 vs 82.41/123.47 Hz. (3) Events leaves_rustle + crickets vs leaf_drip + stream_babble \u2014 no rain, no water here. (4) Three beds incl. a white trace vs Pinewood's two beds, no white. (5) Brown lead 0.22/240 vs pink lead 0.24/560. (6) Pulse 0.055/0.09 vs 0.03/0.08. (7) Space open_meadow 2.8 vs tall_forest 4.1. (8) Fade-in 45 s vs 30 s. (9) Pillar sleep vs study."
+  ]
+ ],
+ "space": {
+  "damping": 0.5,
+  "decay": 2.8,
+  "distance": 0.38,
+  "reverb_size": "open_meadow",
+  "stereo_width_master": 0.82,
+  "wet": 0.12
+ },
+ "tagline": "A wildflower meadow under a bright full moon \u2014 silver-blue moonlight on the grasses, a low tree line far off, stars around the moon.",
+ "textures": [
+  {
+   "Q": 3,
+   "center": 980,
+   "drift_range": 36,
+   "drift_speed": 0.03,
+   "level": 0.13,
+   "note": "moonlit night breeze through tall grass \u2014 the scene signature, loudest texture",
+   "pan": 0.05,
+   "pan_drift": 0.07
+  },
+  {
+   "Q": 5,
+   "center": 3600,
+   "drift_range": 70,
+   "drift_speed": 0.012,
+   "level": 0.05,
+   "note": "extremely faint distant crickets \u2014 atmosphere only, never the signature",
+   "pan": -0.06,
+   "pan_drift": 0.05
+  }
+ ],
+ "viewer_position": "Standing in the middle of a wildflower meadow at night \u2014 tall grasses and low flowers underfoot in every direction in silver-blue moonlight, a low tree line far off at the meadow's edge, and a bright full moon in a clear star-flecked sky.",
+ "world_name": "Moonlit Meadow",
+ "world_seed": 2026120910
+}
