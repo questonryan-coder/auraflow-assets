@@ -1,0 +1,161 @@
+{
+ "art": "pinewood-rain-art.webp (flat cover still, center 16:9 crop of pano-pinewood-rain.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.03,
+   "level": 0.24,
+   "lowpass_cutoff": 560,
+   "slope": 12,
+   "stereo_width": 0.7,
+   "type": "pink",
+   "warmth": 4
+  },
+  {
+   "drift_rate": 0.015,
+   "level": 0.18,
+   "lowpass_cutoff": 170,
+   "slope": 24,
+   "stereo_width": 0.55,
+   "type": "brown",
+   "warmth": 5
+  }
+ ],
+ "conversion": "Fast build #7 (adult), Dec 8, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time): single-pass panorama, full quality gate passed at source resolution (presence sweep 12/12, rolled-join eyeball clean at all three bands, original edges kept); the 8K upscale chain and hosting run centrally after this build. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "Steady gentle rain falls through a green pine forest in every direction \u2014 tall straight trunks, a soft floor of ferns and fallen needles, and mist hanging between the trees in soft grey-green light. The sound is the rain itself: a fine, even texture over a deep forest-floor bed, sparse drips off the canopy, and a faint runnel threading through the floor. It never changes pace and nothing ever startles \u2014 built to study inside. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.005,
+   "base_freq": 82.41,
+   "brightness": 240,
+   "detune_cents": -3,
+   "level": 0.042,
+   "ratio_to_root": 1,
+   "walk_range": 0.5,
+   "walk_speed": 0.01,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.03,
+   "amp_lfo_rate": 0.007,
+   "base_freq": 123.47,
+   "brightness": 340,
+   "detune_cents": 3,
+   "level": 0.024,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.4,
+   "walk_speed": 0.008,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 26,
+   "intensity_max": 0.035,
+   "intensity_min": 0.01,
+   "reverb_send": 0.25,
+   "stereo_spread": 0.7,
+   "type": "leaf_drip"
+  },
+  {
+   "density": 8,
+   "intensity_max": 0.02,
+   "intensity_min": 0.008,
+   "reverb_send": 0.3,
+   "stereo_spread": 0.45,
+   "type": "stream_babble"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 rain texture, canopy and forest-floor beds and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 60,
+  "brightness_drift": 0.02,
+  "event_density_drift": 0.04,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 30,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "forest",
+  "rain",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-pinewood-rain.webp",
+  "height": 3840,
+  "note": "Fast build #7 (adult), Dec 8, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Gate at source: presence sweep 12/12 one coherent pine forest; seam join column step 27.07 vs 9.88 interior median (texture-dominated \u2014 a trunk edge sits near the wrap), rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, so ORIGINAL edges kept (no heal \u2014 heals draw visible lines in dense texture; Snowfall Pines precedent). Final gate-passed PNG: work/pinewood-rain-final.png, 2240x1120, 4,874,478 B, md5 d1bff7b88c66cc0c4501540ab722ced2. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "study"
+ ],
+ "pulse": {
+  "depth": 0.08,
+  "rate": 0.03,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-4EKW-N0AF-FJDM-PWVS-NS8T-NST3-A70F-ZVI3-VK0I-514B-7DP4-KZYC-VBT8-GQEK-OCDR-4CX6",
+ "seed_status": "Assigned Dec 8, 2026 centrally (deterministic AF2 code from world_seed + world name; unique against all issued seeds). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "forest rain",
+ "shipped_date": "2026-12-08",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The rain is the scene signature and the loudest designed layer: a broad fine rain texture (band centered 2400 Hz, Q 2.5, level 0.17) falling evenly over a pink canopy bed (level 0.24, lowpass 560 Hz) and a low brown forest-floor bed (level 0.18, lowpass 170 Hz). A warm two-note drone (82.41 Hz + 123.47 Hz) sits far underneath. Events are the water itself: sparse leaf drips off the canopy and a very low stream babble from the runnel visible in the scene's foreground floor. No thunder, no wind gusts, no birds, no sudden onsets \u2014 rain is continuous texture, Study law. The pulse runs very slow and shallow (0.03 rate, 0.08 depth), the rain's own breathing."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: rain band texture 2400 Hz loudest vs Snowfall's pine-wind texture at 900 Hz over its bed. (2) Drone root 82.41/123.47 Hz vs 110/164.81 Hz. (3) Events leaf_drip + stream_babble vs wind_gust + leaves_rustle. (4) No white bed at all vs Snowfall's white bed (0.05, lowpass 5200). (5) Pink bed lowpass 560 vs 700 Hz; brown bed lowpass 170 vs 280 Hz and level 0.18 vs 0.14. (6) Pulse 0.03 rate / 0.08 depth vs 0.06 / 0.14. (7) Space tall_forest decay 4.1 vs open_air decay 3.8. (8) Second texture 950 Hz vs 3800 Hz. (9) Pillar study vs sleep."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: rain band texture 2400 Hz vs creek-burble texture 1250 Hz. (2) Drone root 82.41/123.47 Hz vs 98/147 Hz. (3) Events leaf_drip + stream_babble vs creek_burble + dawn_bird_sparse + wind_gust \u2014 no birds and no gusts here. (4) No white bed vs Redwood's white trace (0.028, lowpass 3600). (5) Pink bed lowpass 560 vs 480 Hz; brown bed lowpass 170 vs 220 Hz. (6) Pulse 0.03 / 0.08 vs 0.05 / 0.11. (7) Space decay 4.1 / wet 0.24 / width 0.86 vs decay 4.6 / wet 0.26 / width 0.80. (8) Second texture 950 Hz level 0.07 vs 2900 Hz level 0.045. (9) Pillar study vs sleep."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: rain band texture 2400 Hz vs swell wash texture 420 Hz. (2) Bed stack pink-led with brown under vs Tide's brown-led stack (0.30, lowpass 160 Hz). (3) Drone root 82.41/123.47 Hz vs 73.42/110 Hz. (4) Events leaf_drip + stream_babble vs swell_wash + deep_swell. (5) No white bed vs Tide's white trace (0.01, lowpass 1800). (6) Pulse 0.03 / 0.08 vs 0.04 / 0.18. (7) Space tall_forest decay 4.1 vs open_ocean decay 5.2. (8) Fade-in 30 s vs 40 s. (9) Second texture 950 Hz vs 180 Hz. (10) Pillar study vs sleep."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Master loudness -20 LUFS vs Firefly's Junior -23 LUFS. (2) Signature: broadband rain noise band 2400 Hz vs tonal cricket chirps at 4300 Hz. (3) Drone root 82.41/123.47 Hz vs 196/293.66 Hz. (4) Beds pink + brown vs pink + white \u2014 Pinewood carries a brown forest-floor bed, Firefly has none. (5) Events leaf_drip + stream_babble vs leaves_rustle only. (6) Macro arc steady over 60 min vs Firefly's 25-min Bedtime landing. (7) Space tall_forest decay 4.1 vs garden decay 2.4. (8) Pulse 0.03 / 0.08 vs 0.05 / 0.10. (9) Pillar study vs bedtime. (10) Second texture 950 Hz vs 1100 Hz at different level (0.07 vs 0.08)."
+  ]
+ ],
+ "space": {
+  "damping": 0.46,
+  "decay": 4.1,
+  "distance": 0.45,
+  "reverb_size": "tall_forest",
+  "stereo_width_master": 0.86,
+  "wet": 0.24
+ },
+ "tagline": "Steady rain in a green pine forest \u2014 tall trunks, a fern floor, mist between the trees, and nothing that ever startles.",
+ "textures": [
+  {
+   "Q": 2.5,
+   "center": 2400,
+   "drift_range": 120,
+   "drift_speed": 0.02,
+   "level": 0.17,
+   "pan": 0.0,
+   "pan_drift": 0.04
+  },
+  {
+   "Q": 3,
+   "center": 950,
+   "drift_range": 40,
+   "drift_speed": 0.015,
+   "level": 0.07,
+   "pan": -0.06,
+   "pan_drift": 0.03
+  }
+ ],
+ "viewer_position": "Standing on the fern and needle floor of a green pine forest in steady rain \u2014 tall straight pines in every direction, mist between the trunks, and a small runnel threading through the wet floor nearby.",
+ "world_name": "Pinewood Rain",
+ "world_seed": 2026120807
+}
