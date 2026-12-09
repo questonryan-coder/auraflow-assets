@@ -1,0 +1,157 @@
+{
+ "art": "starfall-meadow-art.webp (flat cover still, center 16:9 crop of pano-starfall-meadow.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.05,
+   "level": 0.26,
+   "lowpass_cutoff": 620,
+   "slope": 12,
+   "stereo_width": 0.7,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.03,
+   "level": 0.12,
+   "lowpass_cutoff": 200,
+   "slope": 24,
+   "stereo_width": 0.46,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.09,
+   "level": 0.02,
+   "lowpass_cutoff": 2600,
+   "slope": 6,
+   "stereo_width": 0.86,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #5 (adult), Dec 8, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time): single-pass panorama (8K upscale chain run centrally) + this own recipe, presence sweep passed on the source generation and the seam eyeball-verified clean. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A wide open meadow on a clear night. Soft grass and low wildflowers run out in every direction to a dark line of rounded trees far off at the meadow's edge, and overhead the star field is brilliant, the Milky Way standing bright across the sky. The sound is a soft wind moving through the grass over a low warm drone, with distant crickets singing sparse and far away. It holds still and quiet, built for sleep. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.035,
+   "amp_lfo_rate": 0.004,
+   "base_freq": 87.31,
+   "brightness": 240,
+   "detune_cents": -3,
+   "level": 0.048,
+   "ratio_to_root": 1,
+   "walk_range": 0.5,
+   "walk_speed": 0.01,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.026,
+   "amp_lfo_rate": 0.006,
+   "base_freq": 130.81,
+   "brightness": 340,
+   "detune_cents": 3,
+   "level": 0.027,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.4,
+   "walk_speed": 0.008,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 16,
+   "intensity_max": 0.04,
+   "intensity_min": 0.015,
+   "reverb_send": 0.28,
+   "stereo_spread": 0.75,
+   "type": "wind_gust"
+  },
+  {
+   "density": 10,
+   "intensity_max": 0.025,
+   "intensity_min": 0.008,
+   "reverb_send": 0.32,
+   "stereo_spread": 0.65,
+   "type": "leaves_rustle"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 grass wind, distant crickets and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 60,
+  "brightness_drift": 0.03,
+  "event_density_drift": 0.07,
+  "morph_rate": 5,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 35,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "meadow",
+  "night",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-starfall-meadow.webp",
+  "height": 3840,
+  "note": "Fast build #5 (adult), Dec 8, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Wrap: ORIGINAL edges kept \u2014 no heal applied. Join column-step 9.75 vs interior adjacent-column median 8.02 (texture-dominated: dense grass, wildflowers and star field); per-band join steps 7.30 / 7.37 / 14.56 vs band baselines 6.93 / 6.50 / 10.10, and the rolled-join eyeball is CLEAN at upper/middle/lower bands at native contrast \u2014 no line, no brightness step (the Snowfall Pines pattern: the number measures texture, the eyeball governs; a heal on grass/star texture would draw a visible line). Full-rotation presence sweep 12/12 on the source generation: every sector the same one night meadow. Centered open: the Milky Way's brightest stretch (galactic core, sky-band brightness peak at column 1402 of 2240) is the hero composition; u_center 0.6259, homeYaw 3.9326 rad for the publish spec. The 8K upscale chain and hosting are done centrally after this gate; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "sleep"
+ ],
+ "pulse": {
+  "depth": 0.12,
+  "rate": 0.045,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "rotation_s": 600,
+ "schema_version": 1,
+ "seed_code": "AF2-4RE2-VISE-8C44-PRB6-4G9W-HCVN-P2MR-0SL4-N8Z4-PID3-L9SB-IZ4M-QFV4-4SVK-RS0U-ATDO",
+ "seed_status": "Assigned Dec 8, 2026 centrally (deterministic AF2 code from world_seed + world name; unique against all issued seeds). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "night meadow",
+ "shipped_date": "2026-12-08",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The distant crickets are the scene signature and the loudest designed texture layer: a soft chirped band centered 4100 Hz (level 0.11), sparse and far off with slow attacks \u2014 a meadow at night, never a close or startling call. Under them, a pink grass-wind bed LEADS the bed stack (level 0.26, lowpass 620 Hz) carrying wind through soft grass, a quiet brown low bed (level 0.12, lowpass 200 Hz) gives the night its weight, and only a trace of white air (level 0.02) sits on top. A warm two-note drone (87.31 Hz + 130.81 Hz) rests far underneath. Events are sparse and soft only: slow wind_gust swells and gentle leaves_rustle \u2014 no birds, no water, no transients, nothing that startles; sleep-first. Pulse slow (0.045 rate, 0.12 depth) on the beds. Five-plus significant differences from EACH prior world \u2014 vs Snowfall Pines: (1) drone root 87.31 vs 110 Hz, (2) signature texture crickets 4100 Hz vs snow-air 3800/900 Hz pair, (3) lead pink bed lowpass 620 vs 700 Hz and level 0.26 vs 0.30, (4) white bed level 0.02 / lowpass 2600 vs 0.05 / 5200, (5) pulse 0.045/0.12 vs 0.06/0.14, (6) space open_meadow decay 3.2 vs open_air 3.8, (7) fade-in 35 s vs 25 s. Vs Redwood Cathedral: (1) signature crickets 4100 Hz vs creek burble 1250 Hz, (2) drone root 87.31 vs 98 Hz, (3) event set wind_gust + leaves_rustle vs creek_burble + dawn_bird_sparse + wind_gust (no birds, no water here), (4) lead pink lowpass 620 vs 480 Hz, (5) space open_meadow decay 3.2 / wet 0.16 vs tall_forest 4.6 / 0.26, (6) fade-in 35 s vs 30 s, (7) second texture grass shimmer 750 Hz vs canopy hiss 2900 Hz. Vs Blue Hour Tide: (1) lead bed pink vs brown (Tide's brown leads at 0.30), (2) signature crickets 4100 Hz vs swell wash 420 Hz, (3) drone root 87.31 vs 73.42 Hz, (4) events wind_gust + leaves_rustle vs swell_wash + deep_swell (no water events), (5) space open_meadow decay 3.2 vs open_ocean 5.2, (6) fade-in 35 s vs 40 s, (7) pulse 0.045/0.12 vs 0.04/0.18. Vs Firefly Garden: (1) a brown low bed is present here (level 0.12) \u2014 Firefly has NO brown bed anywhere (Junior no-rumble rule), (2) crickets distant and sparse at 4100 Hz / level 0.11 vs Firefly's close, friendly 4300 Hz / 0.14, (3) drone root 87.31 vs 196 Hz, (4) wind_gust events present here; Firefly allows leaves_rustle only, (5) master -20 LUFS vs Firefly's -23 Junior ceiling, (6) space open_meadow decay 3.2 vs garden 2.4, (7) pillar sleep / rotation 600 s vs bedtime / 900 s with a landing arc (this world holds steady)."
+  ]
+ ],
+ "space": {
+  "damping": 0.45,
+  "decay": 3.2,
+  "distance": 0.45,
+  "reverb_size": "open_meadow",
+  "stereo_width_master": 0.86,
+  "wet": 0.16
+ },
+ "tagline": "An open meadow at night under the Milky Way \u2014 grass and wildflowers underfoot, a brilliant star field overhead.",
+ "textures": [
+  {
+   "Q": 5,
+   "center": 4100,
+   "drift_range": 90,
+   "drift_speed": 0.015,
+   "level": 0.11,
+   "note": "distant night crickets \u2014 the scene signature, sparse and far off, soft chirp patterning with slow attacks",
+   "pan": 0.06,
+   "pan_drift": 0.06
+  },
+  {
+   "Q": 3,
+   "center": 750,
+   "drift_range": 24,
+   "drift_speed": 0.04,
+   "level": 0.08,
+   "note": "soft grass shimmer under the wind",
+   "pan": -0.07,
+   "pan_drift": 0.08
+  }
+ ],
+ "viewer_position": "Standing in the middle of an open night meadow \u2014 soft grass and low wildflowers underfoot in every direction, a few dark rounded trees far off at the meadow's edge, and a brilliant star field with the Milky Way overhead.",
+ "world_name": "Starfall Meadow",
+ "world_seed": 2026120806
+}
