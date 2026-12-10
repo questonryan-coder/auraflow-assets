@@ -1,0 +1,198 @@
+{
+ "art": "sagebrush-basin-art.webp (flat cover still, center 16:9 crop of pano-sagebrush-basin.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.04,
+   "level": 0.2,
+   "lowpass_cutoff": 950,
+   "slope": 12,
+   "stereo_width": 0.78,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.015,
+   "level": 0.22,
+   "lowpass_cutoff": 300,
+   "slope": 24,
+   "stereo_width": 0.58,
+   "type": "brown",
+   "warmth": 6
+  },
+  {
+   "drift_rate": 0.08,
+   "level": 0.035,
+   "lowpass_cutoff": 4800,
+   "slope": 6,
+   "stereo_width": 0.88,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #14 (adult), Dec 10, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time): single-pass panorama, full quality gate passed at source resolution (presence sweep 12/12, seam healed and rolled-join eyeball clean at all three bands); the 8K upscale chain and hosting run centrally after this build. Demonstration release; its Femto-Q MAX completion is built separately and replaces this version when ready.",
+ "description": "A high-desert sagebrush basin in clear morning light \u2014 silver-green sagebrush stretching in every direction over pale gold dry grass to low flat-topped mesas on the horizon, under a wide soft blue sky. The sound is the basin itself: a dry breeze combing through sagebrush and brittle grass, slow open-air swells, a rare distant morning bird, and a low warm drone far underneath like sun on stone. Nothing startles and the horizon never closes in \u2014 built to focus inside. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.05,
+   "amp_lfo_rate": 0.004,
+   "base_freq": 77.78,
+   "brightness": 220,
+   "detune_cents": -4,
+   "level": 0.038,
+   "ratio_to_root": 1,
+   "walk_range": 0.4,
+   "walk_speed": 0.008,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.03,
+   "amp_lfo_rate": 0.006,
+   "base_freq": 116.67,
+   "brightness": 320,
+   "detune_cents": 4,
+   "level": 0.021,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.3,
+   "walk_speed": 0.006,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 7,
+   "intensity_max": 0.028,
+   "intensity_min": 0.01,
+   "reverb_send": 0.16,
+   "stereo_spread": 0.8,
+   "type": "wind_gust"
+  },
+  {
+   "density": 3,
+   "intensity_max": 0.018,
+   "intensity_min": 0.007,
+   "reverb_send": 0.2,
+   "stereo_spread": 0.7,
+   "type": "dawn_bird_sparse"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 dry sagebrush breeze texture, open-air beds and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 50,
+  "brightness_drift": 0.03,
+  "event_density_drift": 0.05,
+  "morph_rate": 4,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 28,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "desert",
+  "morning",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-sagebrush-basin.webp",
+  "height": 3840,
+  "note": "Fast build #14 (adult), Dec 10, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Gate at source: presence sweep 12/12 one coherent sagebrush basin; original seam join step 26.63 vs 6.68 interior median with a visible sky/mesa brightness step, healed before upscale (full-width per-row brightness ramp + raised-cosine mirror blend, row-varying width); post-heal join step 3.97 vs 6.65 interior median, rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast. Final gate-passed PNG: work/sagebrush-basin-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "focus"
+ ],
+ "pulse": {
+  "depth": 0.09,
+  "rate": 0.085,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-5OGX-4HJ8-9KFP-C8R6-IJP2-VB1G-A9D2-83WU-7EJK-5PTF-K6GJ-9L0E-22M5-F1SD-UAN6-7XHR",
+ "seed_status": "Assigned Dec 10, 2026 by central (deterministic AF2 code from world_seed + world name per the fast-lane formula). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "high-desert sagebrush basin",
+ "shipped_date": "2026-12-10",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "Dry sagebrush breeze is the scene signature and loudest designed layer: a broad dry-brush texture (band centered 1850 Hz, Q 1.8, level 0.16, wide drift) \u2014 brittle grass and silver-green brush combing in open air, a band no other fast world carries \u2014 over a pink open-air bed (0.20, LP 950) and a brown dry-earth bed (0.22, LP 300), with a brighter white air trace (0.035, LP 4800) for the wide sky. Drones 77.78/116.67 Hz sit far underneath. Events are sparse open-desert air: slow wind_gust swells (7) and a rare distant dawn_bird_sparse (3). No rain, no water, no crickets, no rustle bed. Pulse 0.085/0.09, space open_air decay 2.6 wet 0.10 (the driest, shortest space of the adult worlds), fade-in 28 s, second texture 560 Hz."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs pine-wind texture 900 Hz. (2) Drone root 77.78/116.67 Hz vs 110/164.81 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs wind_gust 22 + leaves_rustle 14. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.30 LP700, brown 0.14 LP280, white 0.05 LP5200. (5) Pulse 0.085/0.09 vs 0.06/0.14. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs open_air decay 3.8 wet 0.22. (7) Fade-in 28 s vs 25 s. (8) Second texture 560 Hz level 0.055 vs 3800 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs sleep."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs creek-burble texture 1250 Hz. (2) Drone root 77.78/116.67 Hz vs 98/147 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs creek_burble + dawn_bird_sparse 4 + wind_gust 12. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.22 LP480, brown 0.18 LP220, white 0.028 LP3600. (5) Pulse 0.085/0.09 vs 0.05/0.11. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs tall_forest decay 4.6 wet 0.26. (7) Fade-in 28 s vs 30 s. (8) Second texture 560 Hz level 0.055 vs 2900 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs sleep."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs swell wash texture 420 Hz. (2) Drone root 77.78/116.67 Hz vs 73.42/110 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs swell_wash + deep_swell. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs brown-led 0.30 LP160, pink 0.16 LP380, white 0.01 LP1800. (5) Pulse 0.085/0.09 vs 0.04/0.18. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs open_ocean decay 5.2 wet 0.18. (7) Fade-in 28 s vs 40 s. (8) Second texture 560 Hz level 0.055 vs 180 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs sleep."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs tonal cricket chirps 4300 Hz at Junior -23 LUFS. (2) Drone root 77.78/116.67 Hz vs 196/293.66 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs leaves_rustle only. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.22 LP900 + white 0.02 LP2400, no brown bed. (5) Pulse 0.085/0.09 vs 0.05/0.10. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs garden decay 2.4 wet 0.14. (7) Fade-in 28 s vs 30 s. (8) Second texture 560 Hz level 0.055 vs 1100 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs bedtime (Junior landing)."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs breeze texture 620 Hz. (2) Drone root 77.78/116.67 Hz vs 90/135 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs wind_gust 8 + leaves_rustle 10. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.24 LP500, brown 0.14 LP140, white 0.015 LP2600. (5) Pulse 0.085/0.09 vs 0.15/0.10. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs open_field decay 3.4 wet 0.14. (7) Fade-in 28 s vs 25 s. (8) Second texture 560 Hz level 0.055 vs 210 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs focus, but a different signature/drone/event world."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs night-air texture 4100 Hz level 0.11. (2) Drone root 77.78/116.67 Hz vs 87.31/130.81 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs wind_gust 16 + leaves_rustle 10. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.26 LP620, brown 0.12 LP200, white 0.02 LP2600. (5) Pulse 0.085/0.09 vs 0.045/0.12. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs open_meadow decay 3.2 wet 0.16. (7) Fade-in 28 s vs 35 s. (8) Second texture 560 Hz level 0.055 vs 750 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs sleep."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs rain band texture 2400 Hz. (2) Drone root 77.78/116.67 Hz vs 82.41/123.47 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs leaf_drip + stream_babble. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs two beds only (pink 0.24 LP560, brown 0.18 LP170), no white. (5) Pulse 0.085/0.09 vs 0.03/0.08. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs tall_forest decay 4.1 wet 0.24. (7) Fade-in 28 s vs 30 s. (8) Second texture 560 Hz level 0.055 vs 950 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs study."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs quaking-leaf shimmer 3200 Hz. (2) Drone root 77.78/116.67 Hz vs 103.83/155.56 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs leaves_rustle 20 + leaf_drip 12. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.26 LP440, brown 0.16 LP210, white 0.012 LP4200. (5) Pulse 0.085/0.09 vs 0.07/0.12. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs tall_forest decay 3.7 wet 0.20. (7) Fade-in 28 s vs 35 s. (8) Second texture 560 Hz level 0.055 vs 480 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs study."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs night texture 980 Hz. (2) Drone root 77.78/116.67 Hz vs 65.41/98 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs leaves_rustle 12 + crickets 8. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs brown 0.22 LP240, pink 0.18 LP840, white 0.03 LP3400. (5) Pulse 0.085/0.09 vs 0.055/0.09. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs open_meadow decay 2.8 wet 0.12. (7) Fade-in 28 s vs 45 s. (8) Second texture 560 Hz level 0.055 vs 3600 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs sleep."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs wheat-wind texture 1450 Hz. (2) Drone root 77.78/116.67 Hz vs 102/153 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs wind_gust 12 + leaves_rustle 14 + crickets 5. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs brown-led 0.26 LP240, pink 0.18 LP700, white 0.02 LP3400. (5) Pulse 0.085/0.09 vs 0.11/0.13. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs open_air decay 3.0 wet 0.12. (7) Fade-in 28 s vs 20 s. (8) Second texture 560 Hz level 0.055 vs 340 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs focus, but a different signature/drone/event world."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: dry sagebrush breeze band 1850 Hz Q1.8 level 0.16 loudest vs garden texture 3400 Hz at Junior -23 LUFS. (2) Drone root 77.78/116.67 Hz vs 261.63/392 Hz. (3) Events wind_gust 7 + dawn_bird_sparse 3 vs leaves_rustle only. (4) Bed stack pink 0.20 LP950 + brown 0.22 LP300 + white 0.035 LP4800 vs pink 0.24 LP1100 + white 0.02 LP2600, no brown bed. (5) Pulse 0.085/0.09 vs 0.06/0.08. (6) Space open_air decay 2.6 wet 0.10 width 0.90 vs garden decay 1.8 wet 0.12. (7) Fade-in 28 s vs 25 s. (8) Second texture 560 Hz level 0.055 vs 1250 Hz. (9) Series high-desert sagebrush basin, morning. (10) Pillar focus vs wonder (Junior)."
+  ]
+ ],
+ "space": {
+  "damping": 0.55,
+  "decay": 2.6,
+  "distance": 0.42,
+  "reverb_size": "open_air",
+  "stereo_width_master": 0.9,
+  "wet": 0.1
+ },
+ "tagline": "A sagebrush basin in clear morning light \u2014 silver-green shrubs, pale gold grass, and low mesas on every horizon.",
+ "textures": [
+  {
+   "Q": 1.8,
+   "center": 1850,
+   "drift_range": 260,
+   "drift_speed": 0.04,
+   "level": 0.16,
+   "pan": 0.0,
+   "pan_drift": 0.08
+  },
+  {
+   "Q": 2.2,
+   "center": 560,
+   "drift_range": 70,
+   "drift_speed": 0.02,
+   "level": 0.055,
+   "pan": 0.06,
+   "pan_drift": 0.04
+  }
+ ],
+ "viewer_position": "Standing in a high-desert sagebrush basin \u2014 silver-green sagebrush and pale gold dry grass in every direction, low flat-topped mesas on the horizon, wide soft blue morning sky overhead.",
+ "world_name": "Sagebrush Basin",
+ "world_seed": 2026121014
+}
