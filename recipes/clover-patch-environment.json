@@ -1,0 +1,142 @@
+{
+  "art": "clover-patch-art.webp (flat cover still, center 16:9 crop of pano-clover-patch.webp) \u2014 produced centrally at publish",
+  "beds": [
+    {
+      "drift_rate": 0.05,
+      "level": 0.2,
+      "lowpass_cutoff": 850,
+      "slope": 12,
+      "stereo_width": 0.66,
+      "type": "pink",
+      "warmth": 4
+    },
+    {
+      "drift_rate": 0.08,
+      "level": 0.015,
+      "lowpass_cutoff": 2100,
+      "slope": 6,
+      "stereo_width": 0.86,
+      "type": "white",
+      "warmth": 1
+    }
+  ],
+  "conversion": "Fast Junior build #16, Dec 10, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time) and the Junior aura definition (junior-aura-definition-2026-11-26.md): single-pass panorama + this own recipe, presence sweep passed 12/12 on the source generation, Junior gate J1-J15 applied (see GATE-NOTES.md / BUILD-RECORD.md in the build folder). Joins the fresh Junior shelf after Firefly Garden and Butterfly Garden. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+  "description": "A small clover patch in soft morning light. A cozy carpet of green clover and tiny white clover flowers spreads in every direction, a low wooden garden fence rings the patch, soft round bushes and one small friendly tree stand just beyond it, and puffy clouds drift in a gentle blue sky. The same small place holds in every direction \u2014 bright, familiar, and easy to take in. The sound is a gentle breeze moving through clover leaves over a soft morning hush, slow and kind \u2014 nothing sudden, nothing dark, nothing that startles. Built for calm. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+  "drones": [
+    {
+      "amp_lfo_depth": 0.025,
+      "amp_lfo_rate": 0.004,
+      "base_freq": 233.08,
+      "brightness": 540,
+      "detune_cents": -2,
+      "level": 0.024,
+      "ratio_to_root": 1,
+      "walk_range": 0.3,
+      "walk_speed": 0.008,
+      "waveform": "sine"
+    },
+    {
+      "amp_lfo_depth": 0.02,
+      "amp_lfo_rate": 0.006,
+      "base_freq": 349.23,
+      "brightness": 680,
+      "detune_cents": 2,
+      "level": 0.013,
+      "ratio_to_root": 1.5,
+      "walk_range": 0.22,
+      "walk_speed": 0.006,
+      "waveform": "sine"
+    }
+  ],
+  "events": [
+    {
+      "density": 6,
+      "intensity_max": 0.016,
+      "intensity_min": 0.006,
+      "reverb_send": 0.14,
+      "stereo_spread": 0.6,
+      "type": "leaves_rustle"
+    }
+  ],
+  "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 clover-leaf breeze, soft morning hush and a warm mid drone rendered from synthesis; never claimed as a real place.",
+  "junior": true,
+  "macro_evolution": {
+    "arc_duration_min": 25,
+    "brightness_drift": 0.02,
+    "event_density_drift": 0.03,
+    "morph_rate": 2,
+    "note": "Junior Calm world (J12): Calm worlds may loop \u2014 no Bedtime landing. The session holds its soft morning steady within the Junior motion and sound ceilings; it never startles, dims to darkness, or loops back up in energy.",
+    "session_arc": "loop"
+  },
+  "master": {
+    "auto_fade_out": "off",
+    "ceiling": -1,
+    "fade_in_s": 28,
+    "loudness_target": -23
+  },
+  "mood_macros": [
+    "garden",
+    "morning",
+    "calm"
+  ],
+  "panorama": {
+    "file": "pano-clover-patch.webp",
+    "height": 3840,
+    "note": "Fast Junior build #16, Dec 10, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Wrap: raw join column-steps upper 12.28 / mid 41.41 / lower 28.84 vs interior baselines 0.53 / 6.45 / 9.15 \u2014 content steps (cloud, fence rail and bush, clover flowers at the edges), edge brightness means matched (L 126.4 / R 126.7). Rolled-join eyeball CLEAN at upper/mid/lower bands at native contrast: cloud continuous, fence rails unbroken across the join, clover carpet flows across with no line and no brightness step. Original edges kept \u2014 no heal applied (a heal on a clean join can draw a visible line). Centered gentle open: hero composition (small friendly tree centered over the fence, round bushes, clover carpet foreground) via homeYaw 3.39 rad (u_center 0.54). Upscale/host/publish run centrally. Honest 8K media at publish; NOT Femto-Q MAX. Full-rotation presence sweep 12/12 on the source generation: every sector the same coherent fenced clover patch."
+  },
+  "pillars": [
+    "calm"
+  ],
+  "pulse": {
+    "depth": 0.06,
+    "rate": 0.04,
+    "shape": "ease",
+    "target": "beds"
+  },
+  "rotation_s": 900,
+  "schema_version": 1,
+  "seed_code": "AF2-IC84-MZST-NE0R-L7JG-RP83-SXHL-6K85-0GNK-WCHN-4143-7MZ7-HV92-K57R-70U8-03LP-B8CI",
+  "seed_status": "Issued Dec 10, 2026 for the fast-build release (owner directive: release now, MAX coming soon). Registration into the site seed registry happens with the Bolt publish, main agent.",
+  "series": "clover patch",
+  "shipped_date": "2026-12-10",
+  "sound_design_notes": [
+    [
+      "bed_signature",
+      "A gentle breeze through clover leaves is the friendly signature and the loudest designed layer (soft leaf-shimmer band texture centered 1950 Hz, level 0.14, slow continuous wander \u2014 a steady morning hush, never a gust or sudden call). Under it, a pink morning-air bed (level 0.20, lowpass 850 Hz) carries the softness, with only a trace of white air. NO brown bed and no low rumble at any level (Junior J8); the lowest elements are the pink bed and a warm mid drone (233.08 Hz + 349.23 Hz) far underneath \u2014 no sub-bass. The only events are sparse soft leaves_rustle swells with slow attacks (Junior J7: the rendered bed passes the zero-transient scan; a documented slow crest-control mastering step \u2014 2 s RMS gain riding \u2014 is part of the render). Master at or below -23 LUFS (Junior ceiling). >=5 significant differences from EVERY prior fast world: vs Snowfall Pines \u2014 signature (clover breeze 1950 vs snow hush 900), bed stack (pink+white, no brown vs pink+brown+white), drone root (233.08 vs 110), events (leaves_rustle x6 vs wind_gust+leaves_rustle), pulse (0.04/0.06 vs 0.06/0.14), space (garden 2.1 s vs open_air 3.8 s), loudness/rotation (-23/900 vs -20 adult). vs Redwood Cathedral \u2014 signature (1950 vs 1250), no brown bed, drone root (233.08 vs 98), events (leaves_rustle x6 vs creek_burble+dawn_bird_sparse+wind_gust), space (garden 2.1 vs tall_forest 4.6), pulse (0.04/0.06 vs 0.05/0.11), -23/900. vs Blue Hour Tide \u2014 signature (1950 vs ocean 420), no brown bed, drone root (233.08 vs 73.42), events (leaves_rustle vs swell_wash+deep_swell), space (garden 2.1 vs open_ocean 5.2), fade-in (28 vs 40), -23/900. vs Firefly Garden \u2014 signature (clover breeze 1950 vs crickets 4300), bed lowpass/level (850/0.20 vs 900/0.22), drone root (233.08 vs 196), second texture (760 vs 1100), space decay (2.1 vs 2.4), fade-in (28 vs 30), pulse (0.04/0.06 vs 0.05/0.10), pillar/arc (calm loop vs bedtime landing). vs Lavender Fields \u2014 signature (1950 vs 620), no brown bed, drone root (233.08 vs 90), events (leaves_rustle x6 vs wind_gust+leaves_rustle), pulse (0.04/0.06 vs 0.15/0.10), space (garden 2.1 vs open_field 3.4), -23/900. vs Starfall Meadow \u2014 signature (1950 vs crickets 4100), no brown bed, drone root (233.08 vs 87.31), events (leaves_rustle x6 vs wind_gust+leaves_rustle), space (garden 2.1 vs open_meadow 3.2), fade-in (28 vs 35), -23/900. vs Pinewood Rain \u2014 signature (1950 vs rain 2400), bed stack (pink+white vs pink+brown), drone root (233.08 vs 82.41), events (leaves_rustle x6 vs leaf_drip+stream_babble), pulse depth (0.06 vs 0.08) + rate (0.04 vs 0.03), space (garden 2.1 vs tall_forest 4.1), -23/900. vs Aspen Grove \u2014 signature (1950 vs leaf shimmer 3200), no brown bed, drone root (233.08 vs 103.83), events (leaves_rustle x6 vs leaves_rustle x20+leaf_drip), space (garden 2.1 vs tall_forest 3.7), fade-in (28 vs 35), -23/900. vs Moonlit Meadow \u2014 signature (1950 vs night breeze 980), no brown bed, drone root (233.08 vs 65.41), events (leaves_rustle x6 vs leaves_rustle+crickets), space (garden 2.1 vs open_meadow 2.8), fade-in (28 vs 45), -23/900 vs -20/600. vs Amber Wheatfield \u2014 signature (1950 vs wheat 1450), no brown bed, drone root (233.08 vs 102), events (leaves_rustle x6 vs wind_gust+leaves_rustle+crickets), pulse (0.04/0.06 vs 0.11/0.13), space (garden 2.1 vs open_air 3.0), -23/900. vs Butterfly Garden \u2014 signature (clover breeze 1950 vs birdsong wash 3400), bed lowpass/level (850/0.20 vs 1100/0.24), drone root (233.08 vs 261.63), second texture (760 vs 1250), space decay (2.1 vs 1.8), fade-in (28 vs 25), pulse (0.04/0.06 vs 0.06/0.08), pillar (calm vs wonder), event density (6 vs 10)."
+    ]
+  ],
+  "space": {
+    "damping": 0.48,
+    "decay": 2.1,
+    "distance": 0.24,
+    "reverb_size": "garden",
+    "stereo_width_master": 0.76,
+    "wet": 0.1
+  },
+  "tagline": "A small clover patch in soft morning light \u2014 white clover flowers, a low wooden fence, and one small friendly tree.",
+  "textures": [
+    {
+      "Q": 1.4,
+      "center": 1950,
+      "drift_range": 90,
+      "drift_speed": 0.025,
+      "level": 0.14,
+      "note": "gentle breeze through clover leaves \u2014 the friendly signature, loudest designed layer",
+      "pan": 0.03,
+      "pan_drift": 0.08
+    },
+    {
+      "Q": 1.2,
+      "center": 760,
+      "drift_range": 24,
+      "drift_speed": 0.04,
+      "level": 0.06,
+      "note": "soft morning warmth under the clover breeze",
+      "pan": -0.04,
+      "pan_drift": 0.06
+    }
+  ],
+  "viewer_position": "Standing in the middle of a small fenced clover patch on a soft morning \u2014 green clover and tiny white flowers in every direction, a low wooden fence all around, round bushes and one small friendly tree just beyond it.",
+  "world_name": "Clover Patch",
+  "world_seed": 2026121016
+}
