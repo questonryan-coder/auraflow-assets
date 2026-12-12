@@ -1,0 +1,274 @@
+{
+ "art": "pelican-pond-art.webp (flat cover still, center 16:9 crop of pano-pelican-pond.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.014,
+   "level": 0.17,
+   "lowpass_cutoff": 640,
+   "slope": 12,
+   "stereo_width": 0.7,
+   "type": "pink",
+   "warmth": 4
+  },
+  {
+   "drift_rate": 0.01,
+   "level": 0.15,
+   "lowpass_cutoff": 165,
+   "slope": 24,
+   "stereo_width": 0.56,
+   "type": "brown",
+   "warmth": 6
+  },
+  {
+   "drift_rate": 0.04,
+   "level": 0.012,
+   "lowpass_cutoff": 3100,
+   "slope": 6,
+   "stereo_width": 0.82,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Bring a Place Stage 2 mock aura (build_no 26, adult), Dec 12, 2026, brought by Queston from his own photograph of a white pelican on a reed-fringed pond (source photo used as reference only; the panorama is a generated photoreal equirectangular scene, not a mirror/seam-blend extension of the photo). First attempt gate-failed on seam in both generations (join ~60 vs ~16-17 interior, dense foliage at the edges). RETRY Dec 12, 2026 with seam-first open-water composition: retry generation 1 seam-failed (join 36.15 vs 2.60 interior; mirror heals ghosted/chevroned, rejected); retry generation 2 GATE-PASSED (presence 12/12, pelican exactly once centered, join 2.67 vs 0.54 interior raw, 2.52 after per-row brightness ramp; rolled join eyeball clean upper/middle/lower; horizon corrected by 60 px upward latitude shift, far waterline from ~620 to the 560 middle line, bottom water reflect-extended). Final native 2240x1120 PNG work/pelican-pond-final.png in the build dir; u_center 0.496, homeYaw 178.6 degrees. Recipe/bed reused unchanged from staging (bed -20.00 LUFS). Demonstration release, no MAX seal; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready. Stage 2 Mock aura tracked in Bring a Place; joins the main Netflix-styled layout with no separate shelf and no mock label; red/yellow/green voting retained.",
+ "description": "A white pelican gliding on a calm open pond, reeds behind it and a low green shoreline all around. You float low over still water under a soft pale sky: the pelican holds the center, gentle ripples spreading across the surface, distant trees closing the pond in every direction. The sound is the pond itself — soft water moving through the reeds, leaves stirring in the distance, nothing sudden. Slow and still, built for sleep. Brought by Queston. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.0034,
+   "base_freq": 66.74,
+   "brightness": 200,
+   "detune_cents": -2,
+   "level": 0.036,
+   "ratio_to_root": 1,
+   "walk_range": 0.3,
+   "walk_speed": 0.005,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.03,
+   "amp_lfo_rate": 0.0048,
+   "base_freq": 100.11,
+   "brightness": 300,
+   "detune_cents": 2,
+   "level": 0.02,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.24,
+   "walk_speed": 0.004,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 9,
+   "intensity_max": 0.02,
+   "intensity_min": 0.008,
+   "reverb_send": 0.24,
+   "stereo_spread": 0.76,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 6,
+   "intensity_max": 0.022,
+   "intensity_min": 0.009,
+   "reverb_send": 0.3,
+   "stereo_spread": 0.6,
+   "type": "swell_wash"
+  },
+  {
+   "density": 7,
+   "intensity_max": 0.012,
+   "intensity_min": 0.005,
+   "reverb_send": 0.34,
+   "stereo_spread": 0.52,
+   "type": "leaf_drip"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — pond-water and reed texture, leafy-bank beds and a low drone rendered from synthesis. The panorama is generated from Queston's own photograph as reference, not the photograph itself and not claimed as a captured 360 recording of the place.",
+ "macro_evolution": {
+  "arc_duration_min": 65,
+  "brightness_drift": 0.01,
+  "event_density_drift": 0.02,
+  "morph_rate": 2,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 44,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "pelican",
+  "pond",
+  "sleep"
+ ],
+ "panorama": {
+  "file": "pano-pelican-pond.webp",
+  "height": 3840,
+  "note": "Bring a Place Stage 2 mock aura, build_no 26, Dec 12, 2026, brought by Queston (his source photo used as reference only). GATE-PASSED on retry generation 2, Dec 12, 2026 (seam-first open-water composition; see work/GATE-NOTES.md): native 2240x1120, presence sweep 12/12, white pelican hero exactly once centered (u_center 0.496, homeYaw 178.6 degrees), seam join 2.67 vs 0.54 interior median raw (upper 1.24, middle 4.20, lower 2.55), 2.52 after the proven per-row brightness ramp (upper 1.31, middle 4.08, lower 2.16); rolled join eyeballed clean in upper/middle/lower bands, no mirror blend needed or used in the final (mirror variants showed faint ripple chevron on close crop and were rejected in favor of ramp-only). Horizon correction: 60 px upward latitude shift (far waterline ~620 -> 560 middle line; sky cropped 60 px at zenith, bottom water reflect-extended at nadir). Retry generation 1 failed seam (36.15 vs 2.60) and its mirror heals ghosted; the two original Dec 12 generations failed seam at ~60 vs ~16-17. Final PNG work/pelican-pond-final.png awaits the central 8K chain, hosting, ledger, and Bolt publish. Honest 8K media when built, NOT Femto-Q MAX, no MAX seal. Sleep pillar, rotation 600 s at site wiring."
+ },
+ "pillars": [
+  "sleep"
+ ],
+ "pulse": {
+  "depth": 0.09,
+  "rate": 0.031,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-D8JV-N13V-7NLG-C35Y-51VM-A6QS-2Q8W-BDPX-I701-U3GR-8SEZ-9OGI-AK2S-ZBXY-L3YG-NAB1",
+ "seed_status": "Assigned Dec 12, 2026 by the central builder (build_no 26; deterministic AF2 code from world_seed + world name per the fast-lane formula, formula verified against Budapest's known seed; verified unique against fast-lane-ledger.jsonl and all prior recipe seed codes). Panorama gate-passed Dec 12, 2026 on retry generation 2; registration into the site seed registry happens with the Bolt publish, main agent, after the central 8K chain and hosting.",
+ "series": "pelican pond",
+ "shipped_date": "2026-12-12",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "Soft pond water moving through the reeds is the scene signature and the loudest designed layer: a gentle low water texture (band centered 540 Hz, Q 1.5, level 0.19) breathing at the 0.031 pulse rate over a pink leafy-bank air bed (level 0.17, lowpass 640 Hz), a brown deep-pond bed (0.15, lowpass 165 Hz), and a white reed-shimmer whisper (0.012, lowpass 3100 Hz). A faint reed-breeze texture (1850 Hz, level 0.045) sits above the water like air through the grass heads. A low two-note drone (66.74 Hz + 100.11 Hz) sits far underneath. Events are the pond bank itself, sparse and slow: leaves_rustle (9) overhead, swell_wash (6) water easing through the reeds, and leaf_drip (7) off the overhanging branches, all slow-attack. No birds, no crickets, no rain, no sudden onsets - a steady Sleep room tone with a long 44 s fade-in. Versus Willow Marsh, the nearest marsh Sleep world: open sunlit pond, not misty willow shade - signature lower and louder (540 Hz Q 1.5 level 0.19 vs 860 Hz Q 2.0 level 0.16), beds closer (LP640/165/3100 white vs LP520/190/3000), events rustle+water+drip (9+6+7 vs leaf_drip 18 + crickets 6 - no crickets here), drone root lower (66.74 vs 77.78 Hz), pulse slower and shallower (0.031/0.09 vs 0.035/0.15), fade-in shorter (44 vs 50 s), space a smaller open_air (decay 3.1/wet 0.15 vs open_meadow 4.4/0.22), second texture 1850 vs 2050 Hz. Versus Budapest Parliament at Night: daylight pond, not night river - signature 540 Hz Q 1.5 vs 460 Hz Q 1.3, events 9+6+7 vs 14+3+4, drone 66.74 vs 71.84 Hz, pulse 0.031/0.09 vs 0.037/0.11, fade 44 vs 48 s."
+  ],
+  [
+   "distinct_from_alpine_lake",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 740 Hz Q 2.2 level 0.18. (2) Drone root 66.74/100.11 Hz vs 84.15/126.23 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900. (5) Pulse 0.031/0.09 vs 0.062/0.1. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 4.2/wet 0.19. (7) Fade-in 44 s vs 38 s. (8) Second texture 1850 Hz level 0.045 vs 2350 Hz level 0.045. (9) Macro arc 65 min steady vs 48 min steady. (10) Series pelican pond vs alpine lake."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 1450 Hz Q 2 level 0.15. (2) Drone root 66.74/100.11 Hz vs 102.0/153.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.031/0.09 vs 0.11/0.13. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 3.0/wet 0.12. (7) Fade-in 44 s vs 20 s. (8) Second texture 1850 Hz level 0.045 vs 340 Hz level 0.06. (9) Macro arc 65 min steady vs 45 min steady. (10) Series pelican pond vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 66.74/100.11 Hz vs 103.83/155.56 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.031/0.09 vs 0.07/0.12. (6) Space open_air decay 3.1/wet 0.15 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 44 s vs 35 s. (8) Second texture 1850 Hz level 0.045 vs 480 Hz level 0.06. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 420 Hz Q 4 level 0.16. (2) Drone root 66.74/100.11 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs swell_wash(18) + deep_swell(6). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.031/0.09 vs 0.04/0.18. (6) Space open_air decay 3.1/wet 0.15 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 44 s vs 40 s. (8) Second texture 1850 Hz level 0.045 vs 180 Hz level 0.1. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs open ocean."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 66.74/100.11 Hz vs 261.63/392.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(10). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.031/0.09 vs 0.06/0.08. (6) Space open_air decay 3.1/wet 0.15 vs garden decay 1.8/wet 0.12. (7) Fade-in 44 s vs 25 s. (8) Second texture 1850 Hz level 0.045 vs 1250 Hz level 0.07. (9) Macro arc 65 min steady vs 25 min loop. (10) Series pelican pond vs cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 66.74/100.11 Hz vs 233.08/349.23 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(6). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.031/0.09 vs 0.04/0.06. (6) Space open_air decay 3.1/wet 0.15 vs garden decay 2.1/wet 0.1. (7) Fade-in 44 s vs 28 s. (8) Second texture 1850 Hz level 0.045 vs 760 Hz level 0.06. (9) Macro arc 65 min steady vs 25 min loop. (10) Series pelican pond vs clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 520 Hz Q 10 level 0.1. (2) Drone root 66.74/100.11 Hz vs 196.0/294.0/392.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.031/0.09 vs 0.1/0.15. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 2.0/wet 0.12. (7) Fade-in 44 s vs 26 s. (8) Second texture 1850 Hz level 0.045 vs 1500 Hz level 0.055. (9) Macro arc 65 min steady vs 34 min deepening. (10) Series pelican pond vs junior."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 66.74/100.11 Hz vs 94.5/141.75 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.031/0.09 vs 0.095/0.11. (6) Space open_air decay 3.1/wet 0.15 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 44 s vs 32 s. (8) Second texture 1850 Hz level 0.045 vs 640 Hz level 0.05. (9) Macro arc 65 min steady vs 50 min steady. (10) Series pelican pond vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 4300 Hz Q 6 level 0.14. (2) Drone root 66.74/100.11 Hz vs 196.0/293.66 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(8). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.031/0.09 vs 0.05/0.1. (6) Space open_air decay 3.1/wet 0.15 vs garden decay 2.4/wet 0.14. (7) Fade-in 44 s vs 30 s. (8) Second texture 1850 Hz level 0.045 vs 1100 Hz level 0.08. (9) Macro arc 65 min steady vs 25 min landing. (10) Series pelican pond vs backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 5200 Hz Q 5 level 0.14. (2) Drone root 66.74/100.11 Hz vs 116.54/174.61 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaf_drip(9). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.031/0.09 vs 0.085/0.09. (6) Space open_air decay 3.1/wet 0.15 vs open_field decay 2.6/wet 0.1. (7) Fade-in 44 s vs 28 s. (8) Second texture 1850 Hz level 0.045 vs 260 Hz level 0.05. (9) Macro arc 65 min steady vs 50 min steady. (10) Series pelican pond vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_homestead",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 290 Hz Q 9 level 0.2. (2) Drone root 66.74/100.11 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.031/0.09 vs 0.09/0.24. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 3.1/wet 0.26. (7) Fade-in 44 s vs 34 s. (8) Second texture 1850 Hz level 0.045 vs 760 Hz level 0.12. (9) Macro arc 65 min steady vs 75 min deepening. (10) Series pelican pond vs cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 1750 Hz Q 6 level 0.16. (2) Drone root 66.74/100.11 Hz vs 88.0/174.08 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.031/0.09 vs 0.09/0.18. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 4.8/wet 0.3. (7) Fade-in 44 s vs 25 s. (8) Second texture 1850 Hz level 0.045 vs 5200 Hz level 0.11. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs jungle gorge."
+  ],
+  [
+   "distinct_from_juniper_hollow",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 2350 Hz Q 2.2 level 0.16. (2) Drone root 66.74/100.11 Hz vs 69.3/103.95 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(11) + dawn_bird_sparse(4) + wind_gust(5). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.19/LP780, brown 0.17/LP260, grey 0.022/LP3200. (5) Pulse 0.031/0.09 vs 0.075/0.1. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 2.9/wet 0.13. (7) Fade-in 44 s vs 24 s. (8) Second texture 1850 Hz level 0.045 vs 720 Hz level 0.05. (9) Macro arc 65 min steady vs 55 min steady. (10) Series pelican pond vs juniper hollow."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 66.74/100.11 Hz vs 220.0/330.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(5). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.031/0.09 vs 0.035/0.05. (6) Space open_air decay 3.1/wet 0.15 vs garden decay 1.95/wet 0.09. (7) Fade-in 44 s vs 32 s. (8) Second texture 1850 Hz level 0.045 vs 540 Hz level 0.05. (9) Macro arc 65 min steady vs 25 min landing. (10) Series pelican pond vs lantern path."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 620 Hz Q 2 level 0.13. (2) Drone root 66.74/100.11 Hz vs 90.0/135.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.031/0.09 vs 0.15/0.1. (6) Space open_air decay 3.1/wet 0.15 vs open_field decay 3.4/wet 0.14. (7) Fade-in 44 s vs 25 s. (8) Second texture 1850 Hz level 0.045 vs 210 Hz level 0.05. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs lavender fields."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 980 Hz Q 3 level 0.13. (2) Drone root 66.74/100.11 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(12) + crickets(8). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.031/0.09 vs 0.055/0.09. (6) Space open_air decay 3.1/wet 0.15 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 44 s vs 45 s. (8) Second texture 1850 Hz level 0.045 vs 3600 Hz level 0.05. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs moonlit meadow."
+  ],
+  [
+   "distinct_from_moonrise_ocean",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 300 Hz Q 1.6 level 0.17. (2) Drone root 66.74/100.11 Hz vs 61.74/92.5 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs swell_wash(9) + deep_swell(4). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400. (5) Pulse 0.031/0.09 vs 0.028/0.12. (6) Space open_air decay 3.1/wet 0.15 vs open_ocean decay 6.4/wet 0.24. (7) Fade-in 44 s vs 55 s. (8) Second texture 1850 Hz level 0.045 vs 1150 Hz level 0.04. (9) Macro arc 65 min steady vs 75 min steady. (10) Series pelican pond vs moonrise ocean."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 66.74/100.11 Hz vs 92.5/138.59 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.031/0.09 vs 0.065/0.1. (6) Space open_air decay 3.1/wet 0.15 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 44 s vs 32 s. (8) Second texture 1850 Hz level 0.045 vs 640 Hz level 0.06. (9) Macro arc 65 min steady vs 55 min steady. (10) Series pelican pond vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 66.74/100.11 Hz vs 82.41/123.47 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaf_drip(26) + stream_babble(8). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.031/0.09 vs 0.03/0.08. (6) Space open_air decay 3.1/wet 0.15 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 44 s vs 30 s. (8) Second texture 1850 Hz level 0.045 vs 950 Hz level 0.07. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs forest rain."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 1250 Hz Q 5 level 0.14. (2) Drone root 66.74/100.11 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.031/0.09 vs 0.05/0.11. (6) Space open_air decay 3.1/wet 0.15 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 44 s vs 30 s. (8) Second texture 1850 Hz level 0.045 vs 2900 Hz level 0.045. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs old-growth forest."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 66.74/100.11 Hz vs 77.78/116.67 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.031/0.09 vs 0.085/0.09. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 2.6/wet 0.1. (7) Fade-in 44 s vs 28 s. (8) Second texture 1850 Hz level 0.045 vs 560 Hz level 0.055. (9) Macro arc 65 min steady vs 50 min steady. (10) Series pelican pond vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 2650 Hz Q 7 level 0.15. (2) Drone root 66.74/100.11 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.031/0.09 vs 0.06/0.22. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 3.4/wet 0.24. (7) Fade-in 44 s vs 30 s. (8) Second texture 1850 Hz level 0.045 vs 4300 Hz level 0.1. (9) Macro arc 65 min steady vs 50 min settling. (10) Series pelican pond vs open plains."
+  ],
+  [
+   "distinct_from_seashell_cove",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 680 Hz Q 1.0 level 0.14. (2) Drone root 66.74/100.11 Hz vs 246.94/370.41 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs swell_wash(7). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.19/LP980, white 0.016/LP2900. (5) Pulse 0.031/0.09 vs 0.042/0.07. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 2.35/wet 0.11. (7) Fade-in 44 s vs 36 s. (8) Second texture 1850 Hz level 0.045 vs 1650 Hz level 0.045. (9) Macro arc 65 min steady vs 25 min loop. (10) Series pelican pond vs seashell cove."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 3800 Hz Q 7 level 0.05. (2) Drone root 66.74/100.11 Hz vs 110.0/164.81 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.031/0.09 vs 0.06/0.14. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 3.8/wet 0.22. (7) Fade-in 44 s vs 25 s. (8) Second texture 1850 Hz level 0.045 vs 900 Hz level 0.12. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs winter forest."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 4100 Hz Q 5 level 0.11. (2) Drone root 66.74/100.11 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.031/0.09 vs 0.045/0.12. (6) Space open_air decay 3.1/wet 0.15 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 44 s vs 35 s. (8) Second texture 1850 Hz level 0.045 vs 750 Hz level 0.08. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs night meadow."
+  ],
+  [
+   "distinct_from_velvet_dunes",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 720 Hz Q 1.1 level 0.165. (2) Drone root 66.74/100.11 Hz vs 55.0/82.5 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs wind_gust(6). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.19/LP430, brown 0.16/LP105, white 0.014/LP1950. (5) Pulse 0.031/0.09 vs 0.022/0.1. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 5.6/wet 0.16. (7) Fade-in 44 s vs 60 s. (8) Second texture 1850 Hz level 0.045 vs 2850 Hz level 0.03. (9) Macro arc 65 min steady vs 80 min steady. (10) Series pelican pond vs velvet dunes."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 66.74/100.11 Hz vs 77.78/116.54 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs leaf_drip(18) + crickets(6). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.031/0.09 vs 0.035/0.15. (6) Space open_air decay 3.1/wet 0.15 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 44 s vs 50 s. (8) Second texture 1850 Hz level 0.045 vs 2050 Hz level 0.055. (9) Macro arc 65 min steady vs 60 min steady. (10) Series pelican pond vs willow marsh."
+  ],
+  [
+   "distinct_from_budapest_parliament_at_night",
+   "(1) Signature: pond-water-through-reeds band 540 Hz Q 1.5 level 0.19 vs 460 Hz Q 1.3 level 0.2. (2) Drone root 66.74/100.11 Hz vs 71.84/107.76 Hz. (3) Events leaves_rustle(9) + swell_wash(6) + leaf_drip(7) vs swell_wash(14) + deep_swell(3) + wind_gust(4). (4) Bed stack pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100 vs pink 0.185/LP520, brown 0.175/LP190, grey 0.014/LP2600. (5) Pulse 0.031/0.09 vs 0.037/0.11. (6) Space open_air decay 3.1/wet 0.15 vs open_air decay 3.4/wet 0.17. (7) Fade-in 44 s vs 48 s. (8) Second texture 1850 Hz level 0.045 vs 1350 Hz level 0.038. (9) Macro arc 65 min steady vs 70 min steady. (10) Series pelican pond vs budapest parliament at night."
+  ]
+ ],
+ "space": {
+  "damping": 0.42,
+  "decay": 3.1,
+  "distance": 0.5,
+  "reverb_size": "open_air",
+  "stereo_width_master": 0.88,
+  "wet": 0.15
+ },
+ "tagline": "A white pelican on still green water — reeds, dappled shade, built for sleep.",
+ "textures": [
+  {
+   "Q": 1.5,
+   "center": 540,
+   "drift_range": 110,
+   "drift_speed": 0.012,
+   "level": 0.19,
+   "pan": 0.0,
+   "pan_drift": 0.03
+  },
+  {
+   "Q": 2.8,
+   "center": 1850,
+   "drift_range": 260,
+   "drift_speed": 0.009,
+   "level": 0.045,
+   "pan": 0.04,
+   "pan_drift": 0.02
+  }
+ ],
+ "viewer_position": "Standing in dappled shade on the leafy bank at the pond's edge — one white pelican gliding at the center of calm reflective water, reed beds and dense green trees closing the pond in every direction.",
+ "world_name": "Pelican Pond",
+ "world_seed": 2026121226
+}
