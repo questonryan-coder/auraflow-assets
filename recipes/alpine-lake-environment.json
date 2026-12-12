@@ -1,0 +1,266 @@
+{
+ "art": "alpine-lake-art.webp (flat cover still, center 16:9 crop of pano-alpine-lake.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.016,
+   "level": 0.16,
+   "lowpass_cutoff": 210,
+   "slope": 18,
+   "stereo_width": 0.62,
+   "type": "brown",
+   "warmth": 4
+  },
+  {
+   "drift_rate": 0.022,
+   "level": 0.21,
+   "lowpass_cutoff": 540,
+   "slope": 12,
+   "stereo_width": 0.74,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.045,
+   "level": 0.014,
+   "lowpass_cutoff": 2900,
+   "slope": 6,
+   "stereo_width": 0.85,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #23 (adult), Dec 12, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama kept with original edges (rolled-join eyeball clean at all three bands), upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A clear alpine lake in morning light, ringed by pine slopes and rocky peaks. The same still basin runs in every direction — glassy water mirroring the mountains, smooth shoreline stones, tall pines along the far shore, and in one direction the tallest peak stands over its own perfect reflection. The sound is that shoreline itself: gentle lake water lapping against stones, soft morning mountain air moving through the pines, a few distant dawn birds, nothing sudden. It is clear and steady, built for focus. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.004,
+   "base_freq": 84.15,
+   "brightness": 240,
+   "detune_cents": -2,
+   "level": 0.04,
+   "ratio_to_root": 1,
+   "walk_range": 0.3,
+   "walk_speed": 0.008,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.032,
+   "amp_lfo_rate": 0.0055,
+   "base_freq": 126.23,
+   "brightness": 340,
+   "detune_cents": 2,
+   "level": 0.024,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.25,
+   "walk_speed": 0.007,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 12,
+   "intensity_max": 0.03,
+   "intensity_min": 0.013,
+   "reverb_send": 0.3,
+   "stereo_spread": 0.65,
+   "type": "swell_wash"
+  },
+  {
+   "density": 4,
+   "intensity_max": 0.018,
+   "intensity_min": 0.008,
+   "reverb_send": 0.36,
+   "stereo_spread": 0.7,
+   "type": "dawn_bird_sparse"
+  },
+  {
+   "density": 9,
+   "intensity_max": 0.016,
+   "intensity_min": 0.007,
+   "reverb_send": 0.28,
+   "stereo_spread": 0.6,
+   "type": "leaves_rustle"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — lake water lapping stones, morning mountain air and a low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 48,
+  "brightness_drift": 0.025,
+  "event_density_drift": 0.05,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 38,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "alpine",
+  "lake",
+  "focus"
+ ],
+ "panorama": {
+  "file": "pano-alpine-lake.webp",
+  "height": 3840,
+  "note": "Fast build #23 (adult), Dec 12, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 2 (generation 2 rejected: hard vertical seam visible at the rolled join through the shoreline stones and reflection, join step 52.92 vs 5.86 interior median). Generation 1: same alpine lake basin in every direction, tallest peak reflected in still water, waterline on the vertical middle, no latitude remap. Seam: join column step 35.60 vs 4.01 interior median (upper 34.78 vs 1.51, middle 41.76 vs 7.64, lower 30.28 vs 2.46) — the number reflects detailed edge content (pines and shoreline stones meeting as one rocky point at the wrap), not a brightness step: rolled-join eyeball at native contrast CLEAN at upper/middle/lower bands, no vertical line, no brightness step, no geometry break, no cut-off objects; the two edges compose one natural rocky point. Eyeball governs, so original edges kept untouched (never heal a clean join). Final gate-passed PNG: work/alpine-lake-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX. Centered open: tallest peak + reflection at u_center 0.5089, homeYaw 3.1977 rad."
+ },
+ "pillars": [
+  "focus"
+ ],
+ "pulse": {
+  "depth": 0.1,
+  "rate": 0.062,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-6ZXT-53D7-KCCF-ADNR-BIB7-GEQ2-C5RP-12CV-2FVA-62S5-X7LP-ANZX-KRON-4KTN-369O-SO44",
+ "seed_status": "Assigned Dec 12, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "alpine lake",
+ "shipped_date": "2026-12-12",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "Gentle lake water lapping shoreline stones is the scene signature and the loudest designed layer: a soft mid wash texture (band centered 740 Hz, Q 2.2, level 0.18) breathing at the 0.062 pulse rate over a pink morning-air bed (level 0.21, lowpass 540 Hz), a brown basin bed underneath (0.16, lowpass 210 Hz), and a whisper of white high air (0.014, lowpass 2900 Hz). A second texture (2350 Hz, level 0.045) is the bright morning air through the pines. A two-note drone (84.15 Hz + 126.23 Hz) sits far underneath. Events are the shoreline itself: small swell_wash laps against the stones (12), sparse distant dawn_bird_sparse (4), and soft leaves_rustle in the pines (9), all slow-attack. No rain, no crickets, no gusts, no sudden onsets — a clear, steady Focus room tone."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 1450 Hz Q 2 level 0.15. (2) Drone root 84.15/126.23 Hz vs 102.0/153.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.062/0.1 vs 0.11/0.13. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 3.0/wet 0.12. (7) Fade-in 38 s vs 20 s. (8) Second texture 2350 Hz level 0.045 vs 340 Hz level 0.06. (9) Macro arc 48 min steady vs 45 min steady. (10) Series alpine lake vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 84.15/126.23 Hz vs 103.83/155.56 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.062/0.1 vs 0.07/0.12. (6) Space open_air decay 4.2/wet 0.19 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 38 s vs 35 s. (8) Second texture 2350 Hz level 0.045 vs 480 Hz level 0.06. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 420 Hz Q 4 level 0.16. (2) Drone root 84.15/126.23 Hz vs 73.42/110.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs swell_wash(18) + deep_swell(6). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.062/0.1 vs 0.04/0.18. (6) Space open_air decay 4.2/wet 0.19 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 38 s vs 40 s. (8) Second texture 2350 Hz level 0.045 vs 180 Hz level 0.1. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs open ocean."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 84.15/126.23 Hz vs 261.63/392.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(10). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.062/0.1 vs 0.06/0.08. (6) Space open_air decay 4.2/wet 0.19 vs garden decay 1.8/wet 0.12. (7) Fade-in 38 s vs 25 s. (8) Second texture 2350 Hz level 0.045 vs 1250 Hz level 0.07. (9) Macro arc 48 min steady vs 25 min loop. (10) Series alpine lake vs cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 84.15/126.23 Hz vs 233.08/349.23 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(6). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.062/0.1 vs 0.04/0.06. (6) Space open_air decay 4.2/wet 0.19 vs garden decay 2.1/wet 0.1. (7) Fade-in 38 s vs 28 s. (8) Second texture 2350 Hz level 0.045 vs 760 Hz level 0.06. (9) Macro arc 48 min steady vs 25 min loop. (10) Series alpine lake vs clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 520 Hz Q 10 level 0.1. (2) Drone root 84.15/126.23 Hz vs 196.0/294.0/392.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.062/0.1 vs 0.1/0.15. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 2.0/wet 0.12. (7) Fade-in 38 s vs 26 s. (8) Second texture 2350 Hz level 0.045 vs 1500 Hz level 0.055. (9) Macro arc 48 min steady vs 34 min deepening. (10) Series alpine lake vs junior."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 84.15/126.23 Hz vs 94.5/141.75 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.062/0.1 vs 0.095/0.11. (6) Space open_air decay 4.2/wet 0.19 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 38 s vs 32 s. (8) Second texture 2350 Hz level 0.045 vs 640 Hz level 0.05. (9) Macro arc 48 min steady vs 50 min steady. (10) Series alpine lake vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 4300 Hz Q 6 level 0.14. (2) Drone root 84.15/126.23 Hz vs 196.0/293.66 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(8). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.062/0.1 vs 0.05/0.1. (6) Space open_air decay 4.2/wet 0.19 vs garden decay 2.4/wet 0.14. (7) Fade-in 38 s vs 30 s. (8) Second texture 2350 Hz level 0.045 vs 1100 Hz level 0.08. (9) Macro arc 48 min steady vs 25 min landing. (10) Series alpine lake vs backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 5200 Hz Q 5 level 0.14. (2) Drone root 84.15/126.23 Hz vs 116.54/174.61 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaf_drip(9). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.062/0.1 vs 0.085/0.09. (6) Space open_air decay 4.2/wet 0.19 vs open_field decay 2.6/wet 0.1. (7) Fade-in 38 s vs 28 s. (8) Second texture 2350 Hz level 0.045 vs 260 Hz level 0.05. (9) Macro arc 48 min steady vs 50 min steady. (10) Series alpine lake vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_homestead",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 290 Hz Q 9 level 0.2. (2) Drone root 84.15/126.23 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.062/0.1 vs 0.09/0.24. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 3.1/wet 0.26. (7) Fade-in 38 s vs 34 s. (8) Second texture 2350 Hz level 0.045 vs 760 Hz level 0.12. (9) Macro arc 48 min steady vs 75 min deepening. (10) Series alpine lake vs cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 1750 Hz Q 6 level 0.16. (2) Drone root 84.15/126.23 Hz vs 88.0/174.08 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.062/0.1 vs 0.09/0.18. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 4.8/wet 0.3. (7) Fade-in 38 s vs 25 s. (8) Second texture 2350 Hz level 0.045 vs 5200 Hz level 0.11. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs jungle gorge."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 84.15/126.23 Hz vs 220.0/330.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(5). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.062/0.1 vs 0.035/0.05. (6) Space open_air decay 4.2/wet 0.19 vs garden decay 1.95/wet 0.09. (7) Fade-in 38 s vs 32 s. (8) Second texture 2350 Hz level 0.045 vs 540 Hz level 0.05. (9) Macro arc 48 min steady vs 25 min landing. (10) Series alpine lake vs lantern path."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 620 Hz Q 2 level 0.13. (2) Drone root 84.15/126.23 Hz vs 90.0/135.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.062/0.1 vs 0.15/0.1. (6) Space open_air decay 4.2/wet 0.19 vs open_field decay 3.4/wet 0.14. (7) Fade-in 38 s vs 25 s. (8) Second texture 2350 Hz level 0.045 vs 210 Hz level 0.05. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs lavender fields."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 980 Hz Q 3 level 0.13. (2) Drone root 84.15/126.23 Hz vs 65.41/98.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(12) + crickets(8). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.062/0.1 vs 0.055/0.09. (6) Space open_air decay 4.2/wet 0.19 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 38 s vs 45 s. (8) Second texture 2350 Hz level 0.045 vs 3600 Hz level 0.05. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs moonlit meadow."
+  ],
+  [
+   "distinct_from_moonrise_ocean",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 300 Hz Q 1.6 level 0.17. (2) Drone root 84.15/126.23 Hz vs 61.74/92.5 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs swell_wash(9) + deep_swell(4). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400. (5) Pulse 0.062/0.1 vs 0.028/0.12. (6) Space open_air decay 4.2/wet 0.19 vs open_ocean decay 6.4/wet 0.24. (7) Fade-in 38 s vs 55 s. (8) Second texture 2350 Hz level 0.045 vs 1150 Hz level 0.04. (9) Macro arc 48 min steady vs 75 min steady. (10) Series alpine lake vs moonrise ocean."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 84.15/126.23 Hz vs 92.5/138.59 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.062/0.1 vs 0.065/0.1. (6) Space open_air decay 4.2/wet 0.19 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 38 s vs 32 s. (8) Second texture 2350 Hz level 0.045 vs 640 Hz level 0.06. (9) Macro arc 48 min steady vs 55 min steady. (10) Series alpine lake vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 84.15/126.23 Hz vs 82.41/123.47 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaf_drip(26) + stream_babble(8). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.062/0.1 vs 0.03/0.08. (6) Space open_air decay 4.2/wet 0.19 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 38 s vs 30 s. (8) Second texture 2350 Hz level 0.045 vs 950 Hz level 0.07. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs forest rain."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 1250 Hz Q 5 level 0.14. (2) Drone root 84.15/126.23 Hz vs 98.0/147.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.062/0.1 vs 0.05/0.11. (6) Space open_air decay 4.2/wet 0.19 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 38 s vs 30 s. (8) Second texture 2350 Hz level 0.045 vs 2900 Hz level 0.045. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs old-growth forest."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 84.15/126.23 Hz vs 77.78/116.67 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.062/0.1 vs 0.085/0.09. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 2.6/wet 0.1. (7) Fade-in 38 s vs 28 s. (8) Second texture 2350 Hz level 0.045 vs 560 Hz level 0.055. (9) Macro arc 48 min steady vs 50 min steady. (10) Series alpine lake vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 2650 Hz Q 7 level 0.15. (2) Drone root 84.15/126.23 Hz vs 73.42/110.0 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.062/0.1 vs 0.06/0.22. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 3.4/wet 0.24. (7) Fade-in 38 s vs 30 s. (8) Second texture 2350 Hz level 0.045 vs 4300 Hz level 0.1. (9) Macro arc 48 min steady vs 50 min settling. (10) Series alpine lake vs open plains."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 3800 Hz Q 7 level 0.05. (2) Drone root 84.15/126.23 Hz vs 110.0/164.81 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.062/0.1 vs 0.06/0.14. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 3.8/wet 0.22. (7) Fade-in 38 s vs 25 s. (8) Second texture 2350 Hz level 0.045 vs 900 Hz level 0.12. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs winter forest."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 4100 Hz Q 5 level 0.11. (2) Drone root 84.15/126.23 Hz vs 87.31/130.81 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.062/0.1 vs 0.045/0.12. (6) Space open_air decay 4.2/wet 0.19 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 38 s vs 35 s. (8) Second texture 2350 Hz level 0.045 vs 750 Hz level 0.08. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs night meadow."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 84.15/126.23 Hz vs 77.78/116.54 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaf_drip(18) + crickets(6). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.062/0.1 vs 0.035/0.15. (6) Space open_air decay 4.2/wet 0.19 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 38 s vs 50 s. (8) Second texture 2350 Hz level 0.045 vs 2050 Hz level 0.055. (9) Macro arc 48 min steady vs 60 min steady. (10) Series alpine lake vs willow marsh."
+  ],
+  [
+   "distinct_from_juniper_hollow",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 2350 Hz Q 2.2 level 0.16. (2) Drone root 84.15/126.23 Hz vs 69.3/103.95 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs leaves_rustle(11) + dawn_bird_sparse(4) + wind_gust(5). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.19/LP780, brown 0.17/LP260, grey 0.022/LP3200. (5) Pulse 0.062/0.1 vs 0.075/0.1. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 2.9/wet 0.13. (7) Fade-in 38 s vs 24 s. (8) Second texture 2350 Hz level 0.045 vs 720 Hz level 0.05. (9) Macro arc 48 min steady vs 55 min steady. (10) Series alpine lake vs juniper hollow."
+  ],
+  [
+   "distinct_from_velvet_dunes",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 720 Hz Q 1.1 level 0.165. (2) Drone root 84.15/126.23 Hz vs 55.0/82.5 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs wind_gust(6). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.19/LP430, brown 0.16/LP105, white 0.014/LP1950. (5) Pulse 0.062/0.1 vs 0.022/0.1. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 5.6/wet 0.16. (7) Fade-in 38 s vs 60 s. (8) Second texture 2350 Hz level 0.045 vs 2850 Hz level 0.03. (9) Macro arc 48 min steady vs 80 min steady. (10) Series alpine lake vs velvet dunes."
+  ],
+  [
+   "distinct_from_seashell_cove",
+   "(1) Signature: lake-lapping band 740 Hz Q 2.2 level 0.18 vs 680 Hz Q 1.0 level 0.14. (2) Drone root 84.15/126.23 Hz vs 246.94/370.41 Hz. (3) Events swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9) vs swell_wash(7). (4) Bed stack brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900 vs pink 0.19/LP980, white 0.016/LP2900. (5) Pulse 0.062/0.1 vs 0.042/0.07. (6) Space open_air decay 4.2/wet 0.19 vs open_air decay 2.35/wet 0.11. (7) Fade-in 38 s vs 36 s. (8) Second texture 2350 Hz level 0.045 vs 1650 Hz level 0.045. (9) Macro arc 48 min steady vs 25 min loop. (10) Series alpine lake vs seashell cove."
+  ]
+ ],
+ "space": {
+  "damping": 0.44,
+  "decay": 4.2,
+  "distance": 0.5,
+  "reverb_size": "open_air",
+  "stereo_width_master": 0.87,
+  "wet": 0.19
+ },
+ "tagline": "A still alpine lake at morning — rocky peaks and pine slopes mirrored in glassy water.",
+ "textures": [
+  {
+   "Q": 2.2,
+   "center": 740,
+   "drift_range": 110,
+   "drift_speed": 0.011,
+   "level": 0.18,
+   "pan": 0.0,
+   "pan_drift": 0.035
+  },
+  {
+   "Q": 3,
+   "center": 2350,
+   "drift_range": 260,
+   "drift_speed": 0.016,
+   "level": 0.045,
+   "pan": 0.05,
+   "pan_drift": 0.03
+  }
+ ],
+ "viewer_position": "Standing on the stony shore of a clear alpine lake in morning light — glassy reflective water ahead, pine-covered slopes and rocky peaks all around the basin, the tallest peak and its reflection centered in the opening view.",
+ "world_name": "Alpine Lake",
+ "world_seed": 2026121223
+}

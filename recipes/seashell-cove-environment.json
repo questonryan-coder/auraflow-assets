@@ -1,0 +1,142 @@
+{
+  "art": "seashell-cove-art.webp (flat cover still, center 16:9 crop of pano-seashell-cove.webp) \u2014 produced centrally at publish",
+  "beds": [
+    {
+      "drift_rate": 0.055,
+      "level": 0.19,
+      "lowpass_cutoff": 980,
+      "slope": 12,
+      "stereo_width": 0.68,
+      "type": "pink",
+      "warmth": 4
+    },
+    {
+      "drift_rate": 0.08,
+      "level": 0.016,
+      "lowpass_cutoff": 2900,
+      "slope": 6,
+      "stereo_width": 0.86,
+      "type": "white",
+      "warmth": 1
+    }
+  ],
+  "conversion": "Fast Junior build #24, Dec 12, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time) and the Junior aura definition (junior-aura-definition-2026-11-26.md): single-pass panorama + this own recipe, presence sweep passed 12/12 on the chosen generation (gen 2; gen 1 rejected at seam heal), Junior gate J1-J15 applied (see work/GATE-NOTES.md / BUILD-RECORD.md in the build folder). Joins the fresh Junior shelf. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+  "description": "A small friendly cove in warm daylight. Pale sand scattered with little seashells curves to shallow, clear, calm water that laps gently and sparkles, soft grassy low dunes sit behind the sand, and small white clouds drift in a bright blue sky. The same small familiar place holds in every direction \u2014 bright, gentle, and easy to take in. The sound is tiny soft waves washing over sand, slow and kind \u2014 nothing sudden, nothing dark, nothing that startles. Built for wonder. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+  "drones": [
+    {
+      "amp_lfo_depth": 0.02,
+      "amp_lfo_rate": 0.004,
+      "base_freq": 246.94,
+      "brightness": 560,
+      "detune_cents": -2,
+      "level": 0.02,
+      "ratio_to_root": 1,
+      "walk_range": 0.22,
+      "walk_speed": 0.006,
+      "waveform": "sine"
+    },
+    {
+      "amp_lfo_depth": 0.016,
+      "amp_lfo_rate": 0.0055,
+      "base_freq": 370.41,
+      "brightness": 700,
+      "detune_cents": 2,
+      "level": 0.011,
+      "ratio_to_root": 1.5,
+      "walk_range": 0.18,
+      "walk_speed": 0.0045,
+      "waveform": "sine"
+    }
+  ],
+  "events": [
+    {
+      "density": 7,
+      "intensity_max": 0.014,
+      "intensity_min": 0.006,
+      "reverb_send": 0.16,
+      "stereo_spread": 0.62,
+      "type": "swell_wash"
+    }
+  ],
+  "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 tiny gentle waves on sand, soft shore air and a warm mid drone rendered from synthesis; never claimed as a real place.",
+  "junior": true,
+  "macro_evolution": {
+    "arc_duration_min": 25,
+    "brightness_drift": 0.025,
+    "event_density_drift": 0.035,
+    "morph_rate": 4,
+    "note": "Junior Wonder world (J12): Wonder worlds may loop \u2014 no Bedtime landing. The session holds its bright, gentle daylight steady within the Junior motion and sound ceilings; it never startles, dims to darkness, or loops back up in energy.",
+    "session_arc": "loop"
+  },
+  "master": {
+    "auto_fade_out": "off",
+    "ceiling": -1,
+    "fade_in_s": 36,
+    "loudness_target": -23
+  },
+  "mood_macros": [
+    "cove",
+    "daylight",
+    "wonder"
+  ],
+  "panorama": {
+    "file": "pano-seashell-cove.webp",
+    "height": 3840,
+    "note": "Fast Junior build #24, Dec 12, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), gen 2 of 2 (gen 1 rejected: seam heal artifacts remained visible on eyeball). Wrap: raw join column-steps upper 14.04 / mid 10.5 / lower 14.72 vs interior baselines 1.34 / 3.36 / 5.17 \u2014 content steps (small clouds, dune grass, shells at the edges), edge brightness means matched (L 155.1/R 162.1 upper, 194.8/195.9 mid, 211.2/210.9 lower). Rolled-join eyeball CLEAN at upper/mid/lower bands at native contrast: sky continuous with no brightness step or line, dune grass and sand spit flow across, shells continuous. Original edges kept \u2014 no heal applied (a heal on a clean join can draw a visible line). Centered gentle open: hero composition (shell-scattered sand curving to shallow sparkling water, low dunes beyond) via homeYaw 3.14 rad (u_center 0.50). Upscale/host/publish run centrally. Honest 8K media at publish; NOT Femto-Q MAX. Full-rotation presence sweep 12/12 on the chosen generation: every sector the same coherent small shallow cove in bright daylight, no dark regions, no banned content."
+  },
+  "pillars": [
+    "wonder"
+  ],
+  "pulse": {
+    "depth": 0.07,
+    "rate": 0.042,
+    "shape": "ease",
+    "target": "beds"
+  },
+  "rotation_s": 900,
+  "schema_version": 1,
+  "seed_code": "AF2-2DEW-PDXR-CLKQ-XNGI-2C8G-C1P9-XJMR-ZD38-XG68-JNP0-V912-IPKG-CQG3-7YRR-0F3A-QBAJ",
+  "seed_status": "Issued Dec 12, 2026 for the fast-build release (owner directive: release now, MAX coming soon). Registration into the site seed registry happens with the Bolt publish, main agent.",
+  "series": "seashell cove",
+  "shipped_date": "2026-12-12",
+  "sound_design_notes": [
+    [
+      "bed_signature",
+      "Tiny gentle waves on sand are the kindest signature and the loudest designed layer (band texture centered 680 Hz, level 0.14, slow overlapping raised-cosine wash swells \u2014 a continuous wash, never a sudden splash). Under them a pink shore-air bed (level 0.19, lowpass 980 Hz) with a trace of white air (0.016, LP 2900). NO brown bed and no low rumble at any level (Junior J8); lowest elements are the pink bed and a warm mid drone (246.94 Hz + 370.41 Hz) far underneath \u2014 no sub-bass. Second texture 1650 Hz / 0.045 soft water sparkle. Only events are sparse soft swell_wash swells x7 (0.006-0.014) with slow attacks (Junior J7: rendered bed passes the zero-transient scan; documented slow crest-control mastering \u2014 2 s RMS gain riding \u2014 is part of the render). Pulse 0.042/0.07, fade-in 36 s, open_air space decay 2.35 s, master at or below -23 LUFS, rotation 900 s, Wonder loop arc. >=5 significant differences from EVERY prior fast world in ~/workspace/auraflow-assets/recipes/ (23 recipes): vs Amber Wheatfield (10): signature 680 waves vs 1450, bed stack pink980/0.19+white2900/0.016 no-brown vs [('brown', 240, 0.26), ('pink', 700, 0.18), ('white', 3400, 0.02)], drone root 246.94 vs 102.0, second texture 1650, events swell_wash x7 only vs [('wind_gust', 12), ('leaves_rustle', 14), ('crickets', 5)], pulse 0.042/0.07 vs 0.11/0.13, fade-in 36 vs 20, space open_air 2.35 vs open_air 3.0, -23 LUFS/900s junior vs adult, pillar wonder vs ['focus'] | vs Aspen Grove (10): signature 680 waves vs 3200, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 440, 0.26), ('brown', 210, 0.16), ('white', 4200, 0.012)], drone root 246.94 vs 103.83, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 20), ('leaf_drip', 12)], pulse 0.042/0.07 vs 0.07/0.12, fade-in 36 vs 35, space open_air 2.35 vs tall_forest 3.7, -23 LUFS/900s junior vs adult, pillar wonder vs ['study'] | vs Blue Hour Tide (10): signature 680 waves vs 420, bed stack pink980/0.19+white2900/0.016 no-brown vs [('brown', 160, 0.3), ('pink', 380, 0.16), ('white', 1800, 0.01)], drone root 246.94 vs 73.42, second texture 1650, events swell_wash x7 only vs [('swell_wash', 18), ('deep_swell', 6)], pulse 0.042/0.07 vs 0.04/0.18, fade-in 36 vs 40, space open_air 2.35 vs open_ocean 5.2, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Butterfly Garden (8): signature 680 waves vs 3400, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 1100, 0.24), ('white', 2600, 0.02)], drone root 246.94 vs 261.63, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 10)], pulse 0.042/0.07 vs 0.06/0.08, fade-in 36 vs 25, space open_air 2.35 vs garden 1.8 | vs Clover Patch (9): signature 680 waves vs 1950, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 850, 0.2), ('white', 2100, 0.015)], drone root 246.94 vs 233.08, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 6)], pulse 0.042/0.07 vs 0.04/0.06, fade-in 36 vs 28, space open_air 2.35 vs garden 2.1, pillar wonder vs ['calm'] | vs Cozy Acre Cottage (10): signature 680 waves vs 520, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 1900, 0.3), ('white', 3900, 0.14)], drone root 246.94 vs 196.0, second texture 1650, events swell_wash x7 only vs [('stream_babble', 84), ('leaves_rustle', 38), ('fire_crackle', 22), ('page_turn', 7)], pulse 0.042/0.07 vs 0.1/0.15, fade-in 36 vs 26, space open_air 2.35 vs open_air 2.0, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Eucalyptus Hollow (10): signature 680 waves vs 2750, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 640, 0.21), ('brown', 175, 0.15), ('grey', 3800, 0.018)], drone root 246.94 vs 94.5, second texture 1650, events swell_wash x7 only vs [('dawn_bird_sparse', 5), ('leaves_rustle', 16)], pulse 0.042/0.07 vs 0.095/0.11, fade-in 36 vs 32, space open_air 2.35 vs tall_forest 3.9, -23 LUFS/900s junior vs adult, pillar wonder vs ['focus'] | vs Firefly Garden (9): signature 680 waves vs 4300, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 900, 0.22), ('white', 2400, 0.02)], drone root 246.94 vs 196.0, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 8)], pulse 0.042/0.07 vs 0.05/0.1, fade-in 36 vs 30, space open_air 2.35 vs garden 2.4, pillar wonder vs ['bedtime'] | vs Frosty Orchard (10): signature 680 waves vs 5200, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 380, 0.2), ('brown', 150, 0.13), ('white', 6000, 0.03)], drone root 246.94 vs 116.54, second texture 1650, events swell_wash x7 only vs [('leaf_drip', 9)], pulse 0.042/0.07 vs 0.085/0.09, fade-in 36 vs 28, space open_air 2.35 vs open_field 2.6, -23 LUFS/900s junior vs adult, pillar wonder vs ['study'] | vs Homestead (10): signature 680 waves vs 290, bed stack pink980/0.19+white2900/0.016 no-brown vs [('brown', 340, 0.38), ('pink', 1150, 0.24), ('white', 3400, 0.1)], drone root 246.94 vs 58.27, second texture 1650, events swell_wash x7 only vs [('fire_crackle', 185), ('stream_babble', 64), ('leaves_rustle', 30), ('owl', 7)], pulse 0.042/0.07 vs 0.09/0.24, fade-in 36 vs 34, space open_air 2.35 vs open_air 3.1, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Jungle Cascade (10): signature 680 waves vs 1750, bed stack pink980/0.19+white2900/0.016 no-brown vs [('white', 2600, 0.34), ('pink', 880, 0.2), ('brown', 300, 0.12)], drone root 246.94 vs 88.0, second texture 1650, events swell_wash x7 only vs [('stream_babble', 90), ('leaf_drip', 36), ('leaves_rustle', 40), ('jungle_bird_phrase', 7), ('crickets', 30)], pulse 0.042/0.07 vs 0.09/0.18, fade-in 36 vs 25, space open_air 2.35 vs open_air 4.8, -23 LUFS/900s junior vs adult, pillar wonder vs ['study'] | vs Lantern Path (9): signature 680 waves vs 3650, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 720, 0.18), ('white', 1800, 0.012)], drone root 246.94 vs 220.0, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 5)], pulse 0.042/0.07 vs 0.035/0.05, fade-in 36 vs 32, space open_air 2.35 vs garden 1.95, pillar wonder vs ['bedtime'] | vs Lavender Fields (10): signature 680 waves vs 620, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 500, 0.24), ('brown', 140, 0.14), ('white', 2600, 0.015)], drone root 246.94 vs 90.0, second texture 1650, events swell_wash x7 only vs [('wind_gust', 8), ('leaves_rustle', 10)], pulse 0.042/0.07 vs 0.15/0.1, fade-in 36 vs 25, space open_air 2.35 vs open_field 3.4, -23 LUFS/900s junior vs adult, pillar wonder vs ['focus'] | vs Moonlit Meadow (10): signature 680 waves vs 980, bed stack pink980/0.19+white2900/0.016 no-brown vs [('brown', 240, 0.22), ('pink', 840, 0.18), ('white', 3400, 0.03)], drone root 246.94 vs 65.41, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 12), ('crickets', 8)], pulse 0.042/0.07 vs 0.055/0.09, fade-in 36 vs 45, space open_air 2.35 vs open_meadow 2.8, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Moonrise Ocean (10): signature 680 waves vs 300, bed stack pink980/0.19+white2900/0.016 no-brown vs [('brown', 120, 0.22), ('pink', 300, 0.2), ('white', 1400, 0.008)], drone root 246.94 vs 61.74, second texture 1650, events swell_wash x7 only vs [('swell_wash', 9), ('deep_swell', 4)], pulse 0.042/0.07 vs 0.028/0.12, fade-in 36 vs 55, space open_air 2.35 vs open_ocean 6.4, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Oakwood Clearing (10): signature 680 waves vs 1580, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 610, 0.23), ('brown', 180, 0.15), ('white', 4400, 0.018)], drone root 246.94 vs 92.5, second texture 1650, events swell_wash x7 only vs [('leaves_rustle', 16), ('dawn_bird_sparse', 5)], pulse 0.042/0.07 vs 0.065/0.1, fade-in 36 vs 32, space open_air 2.35 vs tall_forest 3.9, -23 LUFS/900s junior vs adult, pillar wonder vs ['study'] | vs Pinewood Rain (10): signature 680 waves vs 2400, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 560, 0.24), ('brown', 170, 0.18)], drone root 246.94 vs 82.41, second texture 1650, events swell_wash x7 only vs [('leaf_drip', 26), ('stream_babble', 8)], pulse 0.042/0.07 vs 0.03/0.08, fade-in 36 vs 30, space open_air 2.35 vs tall_forest 4.1, -23 LUFS/900s junior vs adult, pillar wonder vs ['study'] | vs Redwood Cathedral (10): signature 680 waves vs 1250, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 480, 0.22), ('brown', 220, 0.18), ('white', 3600, 0.028)], drone root 246.94 vs 98.0, second texture 1650, events swell_wash x7 only vs [('creek_burble', 30), ('dawn_bird_sparse', 4), ('wind_gust', 12)], pulse 0.042/0.07 vs 0.05/0.11, fade-in 36 vs 30, space open_air 2.35 vs tall_forest 4.6, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Sagebrush Basin (10): signature 680 waves vs 1850, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 950, 0.2), ('brown', 300, 0.22), ('white', 4800, 0.035)], drone root 246.94 vs 77.78, second texture 1650, events swell_wash x7 only vs [('wind_gust', 7), ('dawn_bird_sparse', 3)], pulse 0.042/0.07 vs 0.085/0.09, fade-in 36 vs 28, space open_air 2.35 vs open_air 2.6, -23 LUFS/900s junior vs adult, pillar wonder vs ['focus'] | vs Savanna Sunset (10): signature 680 waves vs 2650, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 3400, 0.36), ('brown', 380, 0.16), ('grey', 5600, 0.09)], drone root 246.94 vs 73.42, second texture 1650, events swell_wash x7 only vs [('wind_gust', 24), ('dove_coo', 8), ('weaver_settle', 13), ('crickets', 52)], pulse 0.042/0.07 vs 0.06/0.22, fade-in 36 vs 30, space open_air 2.35 vs open_air 3.4, -23 LUFS/900s junior vs adult, pillar wonder vs ['study'] | vs Snowfall Pines (10): signature 680 waves vs 3800, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 700, 0.3), ('brown', 280, 0.14), ('white', 5200, 0.05)], drone root 246.94 vs 110.0, second texture 1650, events swell_wash x7 only vs [('wind_gust', 22), ('leaves_rustle', 14)], pulse 0.042/0.07 vs 0.06/0.14, fade-in 36 vs 25, space open_air 2.35 vs open_air 3.8, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Starfall Meadow (10): signature 680 waves vs 4100, bed stack pink980/0.19+white2900/0.016 no-brown vs [('pink', 620, 0.26), ('brown', 200, 0.12), ('white', 2600, 0.02)], drone root 246.94 vs 87.31, second texture 1650, events swell_wash x7 only vs [('wind_gust', 16), ('leaves_rustle', 10)], pulse 0.042/0.07 vs 0.045/0.12, fade-in 36 vs 35, space open_air 2.35 vs open_meadow 3.2, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep'] | vs Willow Marsh (10): signature 680 waves vs 860, bed stack pink980/0.19+white2900/0.016 no-brown vs [('brown', 190, 0.24), ('pink', 520, 0.2), ('white', 3000, 0.015)], drone root 246.94 vs 77.78, second texture 1650, events swell_wash x7 only vs [('leaf_drip', 18), ('crickets', 6)], pulse 0.042/0.07 vs 0.035/0.15, fade-in 36 vs 50, space open_air 2.35 vs open_meadow 4.4, -23 LUFS/900s junior vs adult, pillar wonder vs ['sleep']"
+    ]
+  ],
+  "space": {
+    "damping": 0.47,
+    "decay": 2.35,
+    "distance": 0.31,
+    "reverb_size": "open_air",
+    "stereo_width_master": 0.78,
+    "wet": 0.11
+  },
+  "tagline": "A small sunny cove \u2014 shell-scattered sand, shallow sparkling water, and low grassy dunes.",
+  "textures": [
+    {
+      "Q": 1.0,
+      "center": 680,
+      "drift_range": 45,
+      "drift_speed": 0.03,
+      "level": 0.14,
+      "note": "tiny gentle waves washing over sand \u2014 the kindest signature, loudest designed layer",
+      "pan": 0.0,
+      "pan_drift": 0.07
+    },
+    {
+      "Q": 1.6,
+      "center": 1650,
+      "drift_range": 90,
+      "drift_speed": 0.025,
+      "level": 0.045,
+      "note": "soft water sparkle over the wave wash",
+      "pan": 0.03,
+      "pan_drift": 0.05
+    }
+  ],
+  "viewer_position": "Standing on pale shell-scattered sand in a small shallow cove in warm daylight \u2014 clear calm water lapping gently ahead, soft low grassy dunes behind, bright blue sky with small clouds.",
+  "world_name": "Seashell Cove",
+  "world_seed": 2026121224
+}
