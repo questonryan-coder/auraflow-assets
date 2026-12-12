@@ -1,0 +1,230 @@
+{
+ "art": "oakwood-clearing-art.webp (flat cover still, center 16:9 crop of pano-oakwood-clearing.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.018,
+   "level": 0.23,
+   "lowpass_cutoff": 610,
+   "slope": 12,
+   "stereo_width": 0.7,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.013,
+   "level": 0.15,
+   "lowpass_cutoff": 180,
+   "slope": 24,
+   "stereo_width": 0.54,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.045,
+   "level": 0.018,
+   "lowpass_cutoff": 4400,
+   "slope": 6,
+   "stereo_width": 0.86,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #18 (adult), Dec 11, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time): single-pass panorama, full quality gate passed at source resolution (presence sweep 12/12, rolled-join eyeball clean at all three bands, original edges kept); the 8K upscale chain and hosting run centrally after this build. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A sunlit oak woodland clearing in the afternoon in every direction \u2014 mature oak trunks and broad green canopies all around, grass and fallen oak leaves underfoot, and warm dappled light moving slowly across the floor. The sound is the clearing itself: a broad oak-canopy leaf wash overhead, soft rustles drifting through the branches, and a few sparse distant birds far off in the trees. Nothing startles and the pace never changes \u2014 built to study inside. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.004,
+   "base_freq": 92.5,
+   "brightness": 260,
+   "detune_cents": -2,
+   "level": 0.042,
+   "ratio_to_root": 1,
+   "walk_range": 0.4,
+   "walk_speed": 0.008,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.03,
+   "amp_lfo_rate": 0.006,
+   "base_freq": 138.59,
+   "brightness": 360,
+   "detune_cents": 2,
+   "level": 0.024,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.3,
+   "walk_speed": 0.007,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 16,
+   "intensity_max": 0.02,
+   "intensity_min": 0.006,
+   "reverb_send": 0.24,
+   "stereo_spread": 0.75,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 5,
+   "intensity_max": 0.014,
+   "intensity_min": 0.005,
+   "reverb_send": 0.3,
+   "stereo_spread": 0.8,
+   "type": "dawn_bird_sparse"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 oak-canopy leaf-wash texture, woodland air and leaf-litter beds and a low warm drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 55,
+  "brightness_drift": 0.025,
+  "event_density_drift": 0.05,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 32,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "oakwood",
+  "afternoon",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-oakwood-clearing.webp",
+  "height": 3840,
+  "note": "Fast build #18 (adult), Dec 11, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap); generation 1 of 2, no regeneration needed. Gate at source: presence sweep 12/12 one coherent sunlit oak clearing; seam join column step 39.98 vs 13.65 interior median (upper 46.39 vs 11.51, middle 42.09 vs 16.57, lower 31.50 vs 13.03 \u2014 detailed canopy/leaf-litter texture baseline), rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, so ORIGINAL edges kept (no heal). Final gate-passed PNG: work/oakwood-clearing-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "study"
+ ],
+ "pulse": {
+  "depth": 0.1,
+  "rate": 0.065,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-4Y6D-7YKX-SQ51-HJGD-DMXV-76WY-73CX-PS6N-W392-FOGU-6JIW-VGG1-62WR-1C0D-9RUK-5A14",
+ "seed_status": "Assigned Dec 11, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "oak woodland clearing",
+ "shipped_date": "2026-12-11",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The oak canopy itself is the scene signature and the loudest designed layer: a broad oak-leaf canopy wash texture (band centered 1580 Hz, Q 1.6, level 0.17) \u2014 afternoon air moving through mature oak leaves overhead \u2014 over a pink woodland-air bed (level 0.23, lowpass 610 Hz) and a brown leaf-litter floor bed (level 0.15, lowpass 180 Hz), with a trace of white sky air (0.018, lowpass 4400 Hz). A second low woodland-air texture (640 Hz, level 0.06) sits under the canopy wash. A warm two-note drone (92.50 Hz + 138.59 Hz) sits far underneath. Events are the clearing breathing: soft leaves_rustle swells through the branches and a few sparse distant dawn_bird_sparse calls far off in the trees. No rain, no thunder, no water, no wind gusts, no sudden onsets \u2014 a steady Study room tone in dappled light. The pulse runs at 0.065 rate / 0.10 depth and the fade-in is 32 s."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Amber Wheatfield's loudest texture 1450 Hz Q 2 level 0.15. (2) Drone root 92.50/138.59 Hz vs 102.0/153.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs wind_gust(12), leaves_rustle(14), crickets(5). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs brown 0.26@240, pink 0.18@700, white 0.02@3400. (5) Pulse 0.065 / 0.10 vs 0.11 / 0.13. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 3.0 / wet 0.12. (7) Second texture 640 Hz level 0.06 vs 340 Hz level 0.06. (8) Fade-in 32 s vs 20 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 45 min. (10) Pillar study / series oak woodland clearing vs focus / wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Aspen Grove's loudest texture 3200 Hz Q 3.5 level 0.15. (2) Drone root 92.50/138.59 Hz vs 103.83/155.56 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaves_rustle(20), leaf_drip(12). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.26@440, brown 0.16@210, white 0.012@4200. (5) Pulse 0.065 / 0.10 vs 0.07 / 0.12. (6) Space tall_forest decay 3.9 / wet 0.18 vs tall_forest decay 3.7 / wet 0.2. (7) Second texture 640 Hz level 0.06 vs 480 Hz level 0.06. (8) Fade-in 32 s vs 35 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs study / autumn aspen grove."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Blue Hour Tide's loudest texture 420 Hz Q 4 level 0.16. (2) Drone root 92.50/138.59 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs swell_wash(18), deep_swell(6). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs brown 0.3@160, pink 0.16@380, white 0.01@1800. (5) Pulse 0.065 / 0.10 vs 0.04 / 0.18. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_ocean decay 5.2 / wet 0.18. (7) Second texture 640 Hz level 0.06 vs 180 Hz level 0.1. (8) Fade-in 32 s vs 40 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs sleep / open ocean."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Butterfly Garden's loudest texture 3400 Hz Q 2.5 level 0.13. (2) Drone root 92.50/138.59 Hz vs 261.63/392.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaves_rustle(10). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.24@1100, white 0.02@2600. (5) Pulse 0.065 / 0.10 vs 0.06 / 0.08. (6) Space tall_forest decay 3.9 / wet 0.18 vs garden decay 1.8 / wet 0.12. (7) Second texture 640 Hz level 0.06 vs 1250 Hz level 0.07. (8) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -23 LUFS. (9) Macro steady 55 min vs loop 25 min. (10) Pillar study / series oak woodland clearing vs wonder / cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Clover Patch's loudest texture 1950 Hz Q 1.4 level 0.14. (2) Drone root 92.50/138.59 Hz vs 233.08/349.23 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaves_rustle(6). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.2@850, white 0.015@2100. (5) Pulse 0.065 / 0.10 vs 0.04 / 0.06. (6) Space tall_forest decay 3.9 / wet 0.18 vs garden decay 2.1 / wet 0.1. (7) Second texture 640 Hz level 0.06 vs 760 Hz level 0.06. (8) Fade-in 32 s vs 28 s; loudness -20 LUFS vs -23 LUFS. (9) Macro steady 55 min vs loop 25 min. (10) Pillar study / series oak woodland clearing vs calm / clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Cozy Acre Cottage's loudest texture 520 Hz Q 10 level 0.1. (2) Drone root 92.50/138.59 Hz vs 196.0/294.0/392.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs stream_babble(84), leaves_rustle(38), fire_crackle(22), page_turn(7). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.3@1900, white 0.14@3900. (5) Pulse 0.065 / 0.10 vs 0.1 / 0.15. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 2.0 / wet 0.12. (7) Second texture 640 Hz level 0.06 vs 1500 Hz level 0.055, 2900 Hz level 0.028. (8) Fade-in 32 s vs 26 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs deepening 34 min. (10) Pillar study / series oak woodland clearing vs sleep / junior."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Firefly Garden's loudest texture 4300 Hz Q 6 level 0.14. (2) Drone root 92.50/138.59 Hz vs 196.0/293.66 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaves_rustle(8). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.22@900, white 0.02@2400. (5) Pulse 0.065 / 0.10 vs 0.05 / 0.1. (6) Space tall_forest decay 3.9 / wet 0.18 vs garden decay 2.4 / wet 0.14. (7) Second texture 640 Hz level 0.06 vs 1100 Hz level 0.08. (8) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -23 LUFS. (9) Macro steady 55 min vs landing 25 min. (10) Pillar study / series oak woodland clearing vs bedtime / backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Frosty Orchard's loudest texture 5200 Hz Q 5 level 0.14. (2) Drone root 92.50/138.59 Hz vs 116.54/174.61 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaf_drip(9). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.2@380, brown 0.13@150, white 0.03@6000. (5) Pulse 0.065 / 0.10 vs 0.085 / 0.09. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_field decay 2.6 / wet 0.1. (7) Second texture 640 Hz level 0.06 vs 260 Hz level 0.05. (8) Fade-in 32 s vs 28 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 50 min. (10) Pillar study / series oak woodland clearing vs study / frosty winter orchard."
+  ],
+  [
+   "distinct_from_homestead",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Homestead's loudest texture 290 Hz Q 9 level 0.2. (2) Drone root 92.50/138.59 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs fire_crackle(185), stream_babble(64), leaves_rustle(30), owl(7). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs brown 0.38@340, pink 0.24@1150, white 0.1@3400. (5) Pulse 0.065 / 0.10 vs 0.09 / 0.24. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 3.1 / wet 0.26. (7) Second texture 640 Hz level 0.06 vs 760 Hz level 0.12, 1750 Hz level 0.06, 3100 Hz level 0.03. (8) Fade-in 32 s vs 34 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs deepening 75 min. (10) Pillar study / series oak woodland clearing vs sleep / cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Jungle Cascade's loudest texture 1750 Hz Q 6 level 0.16. (2) Drone root 92.50/138.59 Hz vs 88.0/174.08 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs stream_babble(90), leaf_drip(36), leaves_rustle(40), jungle_bird_phrase(7), crickets(30). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs white 0.34@2600, pink 0.2@880, brown 0.12@300. (5) Pulse 0.065 / 0.10 vs 0.09 / 0.18. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 4.8 / wet 0.3. (7) Second texture 640 Hz level 0.06 vs 5200 Hz level 0.11, 700 Hz level 0.08. (8) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs study / jungle gorge."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Lavender Fields's loudest texture 620 Hz Q 2 level 0.13. (2) Drone root 92.50/138.59 Hz vs 90.0/135.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs wind_gust(8), leaves_rustle(10). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.24@500, brown 0.14@140, white 0.015@2600. (5) Pulse 0.065 / 0.10 vs 0.15 / 0.1. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_field decay 3.4 / wet 0.14. (7) Second texture 640 Hz level 0.06 vs 210 Hz level 0.05. (8) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs focus / lavender fields."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Moonlit Meadow's loudest texture 980 Hz Q 3 level 0.13. (2) Drone root 92.50/138.59 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaves_rustle(12), crickets(8). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs brown 0.22@240, pink 0.18@840, white 0.03@3400. (5) Pulse 0.065 / 0.10 vs 0.055 / 0.09. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_meadow decay 2.8 / wet 0.12. (7) Second texture 640 Hz level 0.06 vs 3600 Hz level 0.05. (8) Fade-in 32 s vs 45 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs sleep / moonlit meadow."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Pinewood Rain's loudest texture 2400 Hz Q 2.5 level 0.17. (2) Drone root 92.50/138.59 Hz vs 82.41/123.47 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaf_drip(26), stream_babble(8). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.24@560, brown 0.18@170. (5) Pulse 0.065 / 0.10 vs 0.03 / 0.08. (6) Space tall_forest decay 3.9 / wet 0.18 vs tall_forest decay 4.1 / wet 0.24. (7) Second texture 640 Hz level 0.06 vs 950 Hz level 0.07. (8) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs study / forest rain."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Redwood Cathedral's loudest texture 1250 Hz Q 5 level 0.14. (2) Drone root 92.50/138.59 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs creek_burble(30), dawn_bird_sparse(4), wind_gust(12). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.22@480, brown 0.18@220, white 0.028@3600. (5) Pulse 0.065 / 0.10 vs 0.05 / 0.11. (6) Space tall_forest decay 3.9 / wet 0.18 vs tall_forest decay 4.6 / wet 0.26. (7) Second texture 640 Hz level 0.06 vs 2900 Hz level 0.045. (8) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs sleep / old-growth forest."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Sagebrush Basin's loudest texture 1850 Hz Q 1.8 level 0.16. (2) Drone root 92.50/138.59 Hz vs 77.78/116.67 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs wind_gust(7), dawn_bird_sparse(3). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.2@950, brown 0.22@300, white 0.035@4800. (5) Pulse 0.065 / 0.10 vs 0.085 / 0.09. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 2.6 / wet 0.1. (7) Second texture 640 Hz level 0.06 vs 560 Hz level 0.055. (8) Fade-in 32 s vs 28 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 50 min. (10) Pillar study / series oak woodland clearing vs focus / high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Savanna Sunset's loudest texture 2650 Hz Q 7 level 0.15. (2) Drone root 92.50/138.59 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs wind_gust(24), dove_coo(8), weaver_settle(13), crickets(52). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.36@3400, brown 0.16@380, grey 0.09@5600. (5) Pulse 0.065 / 0.10 vs 0.06 / 0.22. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 3.4 / wet 0.24. (7) Second texture 640 Hz level 0.06 vs 4300 Hz level 0.1, 1250 Hz level 0.07. (8) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs settling 50 min. (10) Pillar study / series oak woodland clearing vs study / open plains."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Snowfall Pines's loudest texture 900 Hz Q 4 level 0.12. (2) Drone root 92.50/138.59 Hz vs 110.0/164.81 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs wind_gust(22), leaves_rustle(14). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.3@700, brown 0.14@280, white 0.05@5200. (5) Pulse 0.065 / 0.10 vs 0.06 / 0.14. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_air decay 3.8 / wet 0.22. (7) Second texture 640 Hz level 0.06 vs 3800 Hz level 0.05. (8) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs sleep / winter forest."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Starfall Meadow's loudest texture 4100 Hz Q 5 level 0.11. (2) Drone root 92.50/138.59 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs wind_gust(16), leaves_rustle(10). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs pink 0.26@620, brown 0.12@200, white 0.02@2600. (5) Pulse 0.065 / 0.10 vs 0.045 / 0.12. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_meadow decay 3.2 / wet 0.16. (7) Second texture 640 Hz level 0.06 vs 750 Hz level 0.08. (8) Fade-in 32 s vs 35 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs sleep / night meadow."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: oak-canopy leaf wash 1580 Hz Q 1.6 level 0.17 loudest vs Willow Marsh's loudest texture 860 Hz Q 2.0 level 0.16. (2) Drone root 92.50/138.59 Hz vs 77.78/116.54 Hz. (3) Events leaves_rustle(16) + dawn_bird_sparse(5) vs leaf_drip(18), crickets(6). (4) Bed stack pink 0.23@610 + brown 0.15@180 + white 0.018@4400 vs brown 0.24@190, pink 0.2@520, white 0.015@3000. (5) Pulse 0.065 / 0.10 vs 0.035 / 0.15. (6) Space tall_forest decay 3.9 / wet 0.18 vs open_meadow decay 4.4 / wet 0.22. (7) Second texture 640 Hz level 0.06 vs 2050 Hz level 0.055. (8) Fade-in 32 s vs 50 s; loudness -20 LUFS vs -20 LUFS. (9) Macro steady 55 min vs steady 60 min. (10) Pillar study / series oak woodland clearing vs sleep / willow marsh."
+  ]
+ ],
+ "space": {
+  "damping": 0.47,
+  "decay": 3.9,
+  "distance": 0.46,
+  "reverb_size": "tall_forest",
+  "stereo_width_master": 0.83,
+  "wet": 0.18
+ },
+ "tagline": "A sunlit oak clearing in the afternoon \u2014 mature oaks all around, fallen leaves underfoot, dappled light everywhere.",
+ "textures": [
+  {
+   "Q": 1.6,
+   "center": 1580,
+   "drift_range": 140,
+   "drift_speed": 0.014,
+   "level": 0.17,
+   "pan": 0.0,
+   "pan_drift": 0.05
+  },
+  {
+   "Q": 2.4,
+   "center": 640,
+   "drift_range": 60,
+   "drift_speed": 0.01,
+   "level": 0.06,
+   "pan": -0.05,
+   "pan_drift": 0.03
+  }
+ ],
+ "viewer_position": "Standing in a sunlit oak woodland clearing in the afternoon \u2014 mature oak trunks and green canopies in every direction, grass and fallen leaves underfoot, dappled light across the floor.",
+ "world_name": "Oakwood Clearing",
+ "world_seed": 2026121118
+}

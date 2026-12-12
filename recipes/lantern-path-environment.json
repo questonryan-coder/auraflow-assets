@@ -1,0 +1,142 @@
+{
+  "art": "lantern-path-art.webp (flat cover still, center 16:9 crop of pano-lantern-path.webp) \u2014 produced centrally at publish",
+  "beds": [
+    {
+      "drift_rate": 0.045,
+      "level": 0.18,
+      "lowpass_cutoff": 720,
+      "slope": 12,
+      "stereo_width": 0.62,
+      "type": "pink",
+      "warmth": 5
+    },
+    {
+      "drift_rate": 0.07,
+      "level": 0.012,
+      "lowpass_cutoff": 1800,
+      "slope": 6,
+      "stereo_width": 0.82,
+      "type": "white",
+      "warmth": 1
+    }
+  ],
+  "conversion": "Fast Junior build #20, Dec 11, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time) and the Junior aura definition (junior-aura-definition-2026-11-26.md): single-pass panorama + this own recipe, presence sweep passed 12/12 on the source generation, Junior gate J1-J15 applied (see work/GATE-NOTES.md / BUILD-RECORD.md in the build folder). Joins the fresh Junior shelf. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+  "description": "A small garden path at gentle dusk. Warm paper lanterns glow along a short winding stone path, soft grass and round green bushes fill the garden, a low wooden fence rings it all, and the deep-blue twilight sky stays clearly lit by the lanterns. The same small familiar place holds in every direction \u2014 cozy, calm, and easy to take in. The sound is very soft evening crickets over a quiet garden hush, slow and kind \u2014 nothing sudden, nothing dark, nothing that startles. Built for bedtime. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+  "drones": [
+    {
+      "amp_lfo_depth": 0.022,
+      "amp_lfo_rate": 0.0035,
+      "base_freq": 220.0,
+      "brightness": 500,
+      "detune_cents": -2,
+      "level": 0.022,
+      "ratio_to_root": 1,
+      "walk_range": 0.25,
+      "walk_speed": 0.007,
+      "waveform": "sine"
+    },
+    {
+      "amp_lfo_depth": 0.018,
+      "amp_lfo_rate": 0.005,
+      "base_freq": 330.0,
+      "brightness": 640,
+      "detune_cents": 2,
+      "level": 0.012,
+      "ratio_to_root": 1.5,
+      "walk_range": 0.2,
+      "walk_speed": 0.005,
+      "waveform": "sine"
+    }
+  ],
+  "events": [
+    {
+      "density": 5,
+      "intensity_max": 0.013,
+      "intensity_min": 0.005,
+      "reverb_send": 0.12,
+      "stereo_spread": 0.55,
+      "type": "leaves_rustle"
+    }
+  ],
+  "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 soft evening crickets, garden hush and a warm mid drone rendered from synthesis; never claimed as a real place.",
+  "junior": true,
+  "macro_evolution": {
+    "arc_duration_min": 25,
+    "brightness_drift": 0.04,
+    "event_density_drift": 0.04,
+    "morph_rate": 2,
+    "note": "Junior Bedtime landing (J12): over the parent-set session (default 25 min) brightness dims gradually, rotation slows toward still, volume quiets toward silence, ending in a still, dim, silent hold. Never loops back up.",
+    "session_arc": "landing"
+  },
+  "master": {
+    "auto_fade_out": "off",
+    "ceiling": -1,
+    "fade_in_s": 32,
+    "loudness_target": -23
+  },
+  "mood_macros": [
+    "garden",
+    "dusk",
+    "bedtime"
+  ],
+  "panorama": {
+    "file": "pano-lantern-path.webp",
+    "height": 3840,
+    "note": "Fast Junior build #20, Dec 11, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap). Wrap: raw join column-steps upper 2.56 / mid 11.6 / lower 17.59 vs interior baselines 0.4 / 4.31 / 5.77 \u2014 content steps (fence/bush/grass at the edges), edge brightness means matched (L 84.6 / R 82.1 overall). Rolled-join eyeball CLEAN at upper/mid/lower bands at native contrast: sky smooth with no brightness step, fence planks continuous, grass and bushes flow across with no line. Original edges kept \u2014 no heal applied (a heal on a clean join can draw a visible line). Centered gentle open: hero composition (stone path with foreground lantern, round bush centered, lanterns receding) via homeYaw 4.52 rad (u_center 0.72). Upscale/host/publish run centrally. Honest 8K media at publish; NOT Femto-Q MAX. Full-rotation presence sweep 12/12 on the source generation: every sector the same coherent small lantern garden, cozy-lit twilight, no black regions."
+  },
+  "pillars": [
+    "bedtime"
+  ],
+  "pulse": {
+    "depth": 0.05,
+    "rate": 0.035,
+    "shape": "ease",
+    "target": "beds"
+  },
+  "rotation_s": 900,
+  "schema_version": 1,
+  "seed_code": "AF2-CI2O-Z0AT-N3PL-X5K1-BFMG-YSVS-9ZMZ-83E6-LY4Y-SJH6-DUR4-XDQK-UD24-ZDHE-XDVG-YRW9",
+  "seed_status": "Issued Dec 11, 2026 for the fast-build release (owner directive: release now, MAX coming soon). Registration into the site seed registry happens with the Bolt publish, main agent.",
+  "series": "lantern path",
+  "shipped_date": "2026-12-11",
+  "sound_design_notes": [
+    [
+      "bed_signature",
+      "Very soft evening crickets are the kindest signature and the loudest designed layer (band texture centered 3650 Hz, level 0.12, slow overlapping raised-cosine swells \u2014 a continuous wash, never a sudden call). Under them, a pink garden-air bed (level 0.18, lowpass 720 Hz) carries the hush, with only a trace of white air (0.012, LP 1800). NO brown bed and no low rumble at any level (Junior J8); the lowest elements are the pink bed and a warm mid drone (220 Hz + 330 Hz) far underneath \u2014 no sub-bass. Second texture 540 Hz / 0.05. The only events are sparse soft leaves_rustle swells x5 (0.005-0.013) with slow attacks (Junior J7: the rendered bed passes the zero-transient scan; a documented slow crest-control mastering step \u2014 2 s RMS gain riding \u2014 is part of the render). Pulse 0.035/0.05, fade-in 32 s, garden space decay 1.95 s, master at or below -23 LUFS, rotation 900 s, Bedtime landing arc. >=5 significant differences from EVERY prior fast world in ~/workspace/auraflow-assets/recipes/ (signature 3650/0.12; bed pink LP720/0.18 + white LP1800/0.012, no brown; drone root 220; second texture 540; events leaves_rustle x5 only; pulse 0.035/0.05; fade-in 32; space garden 1.95; -23 LUFS / 900 s / bedtime landing): vs Amber Wheatfield \u2014 signature (3650 crickets vs 1450 wheat), no brown bed, drone root (220 vs 102), events (leaves x5 vs wind_gust+leaves+crickets), pulse (0.035/0.05 vs 0.11/0.13), space (garden 1.95 vs open_air 3.0), fade (32 vs 20), -23/900/bedtime. vs Aspen Grove \u2014 signature (3650 vs 3200), no brown, drone (220 vs 103.83), events (x5 vs leaves x20+leaf_drip), pulse, space (garden 1.95 vs tall_forest 3.7), -23/900. vs Blue Hour Tide \u2014 signature (3650 vs ocean 420), no brown, drone (220 vs 73.42), events (leaves vs swell_wash+deep_swell), space (garden 1.95 vs open_ocean 5.2), fade (32 vs 40), -23/900. vs Butterfly Garden \u2014 signature (3650 vs birdsong 3400), bed LP/level (720/0.18 vs 1100/0.24), drone (220 vs 261.63), second texture (540 vs 1250), space decay (1.95 vs 1.8), fade (32 vs 25), pulse (0.035/0.05 vs 0.06/0.08), pillar/arc (bedtime landing vs wonder loop), events (5 vs 10). vs Clover Patch \u2014 signature (3650 crickets vs 1950 breeze), bed (720/0.18 vs 850/0.20), drone (220 vs 233.08), second texture (540 vs 760), space decay (1.95 vs 2.1), fade (32 vs 28), pulse (0.035/0.05 vs 0.04/0.06), pillar/arc (bedtime landing vs calm loop), events (5 vs 6). vs Cozy Acre Cottage \u2014 signature (3650 vs 520), bed stack/levels (pink 0.18+white 0.012 vs pink 0.30+white 0.14), drone (220 vs 196, two notes vs three), events (leaves x5 vs stream+leaves+fire+page), pulse, space (garden 1.95 vs open_air 2.0), loudness/rotation (-23/900 vs -20), arc (landing vs deepening). vs Firefly Garden \u2014 signature (3650 vs 4300 crickets), bed (720/0.18 vs 900/0.22), drone (220 vs 196), second texture (540 vs 1100), space decay (1.95 vs 2.4), fade (32 vs 30), pulse (0.035/0.05 vs 0.05/0.10), events (5 vs 8), signature level (0.12 vs 0.14). vs Frosty Orchard \u2014 signature (3650 vs 5200), no brown, drone (220 vs 116.54), events (leaves x5 vs leaf_drip x9), pulse, space (garden 1.95 vs open_field 2.6), -23/900/bedtime. vs Homestead \u2014 signature (3650 vs 290), no brown, drone (220 vs 58.27), events (leaves x5 vs fire+stream+leaves+owl), pulse, space, -23/900. vs Jungle Cascade \u2014 signature (3650 vs 1750), bed stack (pink+white trace vs white-led+brown), drone (220 vs 88), events (leaves x5 vs stream+drip+leaves+bird+crickets), pulse, space (garden 1.95 vs open_air 4.8), -23/900. vs Lavender Fields \u2014 signature (3650 vs 620), no brown, drone (220 vs 90), events (leaves x5 vs wind_gust+leaves), pulse (0.035/0.05 vs 0.15/0.10), space (garden 1.95 vs open_field 3.4), -23/900. vs Moonlit Meadow \u2014 signature (3650 vs 980), no brown, drone (220 vs 65.41), events (leaves x5 vs leaves+crickets), space (garden 1.95 vs open_meadow 2.8), fade (32 vs 45), -23/900 vs -20/600. vs Pinewood Rain \u2014 signature (3650 vs rain 2400), bed stack (pink+white vs pink+brown), drone (220 vs 82.41), events (leaves x5 vs leaf_drip+stream), pulse, space (garden 1.95 vs tall_forest 4.1), -23/900. vs Redwood Cathedral \u2014 signature (3650 vs 1250), no brown, drone (220 vs 98), events (leaves x5 vs creek+bird+wind_gust), space (garden 1.95 vs tall_forest 4.6), pulse, -23/900. vs Sagebrush Basin \u2014 signature (3650 vs 1850), no brown, drone (220 vs 77.78), events (leaves x5 vs wind_gust+bird), pulse, space (garden 1.95 vs open_air 2.6), -23/900. vs Savanna Sunset \u2014 signature (3650 vs 2650), bed stack (pink+white, no brown/grey), drone (220 vs 73.42), events (leaves x5 vs wind_gust+dove+weaver+crickets), pulse, space, -23/900. vs Snowfall Pines \u2014 signature (3650 vs snow hush 900), no brown, drone (220 vs 110), events (leaves x5 vs wind_gust+leaves), pulse (0.035/0.05 vs 0.06/0.14), space (garden 1.95 vs open_air 3.8), -23/900. vs Starfall Meadow \u2014 signature (3650 vs 4100 crickets), no brown, drone (220 vs 87.31), events (leaves x5 vs wind_gust+leaves), space (garden 1.95 vs open_meadow 3.2), fade (32 vs 35), -23/900 vs -20/600. vs Willow Marsh \u2014 signature (3650 vs 860), no brown, drone (220 vs 77.78), events (leaves x5 vs leaf_drip+crickets), pulse, space (garden 1.95 vs open_meadow 4.4), fade (32 vs 50), -23/900."
+    ]
+  ],
+  "space": {
+    "damping": 0.52,
+    "decay": 1.95,
+    "distance": 0.22,
+    "reverb_size": "garden",
+    "stereo_width_master": 0.72,
+    "wet": 0.09
+  },
+  "tagline": "A small garden path at dusk \u2014 warm paper lanterns, round bushes, and a low wooden fence.",
+  "textures": [
+    {
+      "Q": 2.2,
+      "center": 3650,
+      "drift_range": 70,
+      "drift_speed": 0.02,
+      "level": 0.12,
+      "note": "very soft evening crickets \u2014 the kindest signature, loudest designed layer",
+      "pan": 0.02,
+      "pan_drift": 0.06
+    },
+    {
+      "Q": 1.1,
+      "center": 540,
+      "drift_range": 18,
+      "drift_speed": 0.035,
+      "level": 0.05,
+      "note": "warm garden hush under the crickets",
+      "pan": -0.03,
+      "pan_drift": 0.05
+    }
+  ],
+  "viewer_position": "Standing on a short stone path in a small fenced garden at gentle dusk \u2014 warm paper lanterns glowing along the path in every direction, soft grass, round bushes, and a deep-blue lit twilight sky.",
+  "world_name": "Lantern Path",
+  "world_seed": 2026121120
+}

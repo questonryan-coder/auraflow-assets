@@ -1,0 +1,222 @@
+{
+ "art": "eucalyptus-hollow-art.webp (flat cover still, center 16:9 crop of pano-eucalyptus-hollow.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.032,
+   "level": 0.21,
+   "lowpass_cutoff": 640,
+   "slope": 12,
+   "stereo_width": 0.74,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.016,
+   "level": 0.15,
+   "lowpass_cutoff": 175,
+   "slope": 24,
+   "stereo_width": 0.55,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.058,
+   "level": 0.018,
+   "lowpass_cutoff": 3800,
+   "slope": 6,
+   "stereo_width": 0.86,
+   "type": "grey",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #17 (adult), Dec 11, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time): single-pass panorama, full quality gate passed at source resolution (presence sweep 12/12, rolled-join eyeball clean at all three bands, original edges kept); the 8K upscale chain and hosting run centrally after this build. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A eucalyptus grove in soft morning light in every direction \u2014 smooth pale trunks with peeling bark, ferns carpeting the floor, and gentle light shafts falling through the blue-green canopy. The sound is the grove itself: a dry eucalyptus-leaf canopy whisper moving slowly overhead over warm fern-floor and trunk beds, occasional soft leaf rustles, and a few sparse dawn birds far off between the trunks. Nothing startles and the pace never changes \u2014 built to focus inside. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.045,
+   "amp_lfo_rate": 0.0048,
+   "base_freq": 94.5,
+   "brightness": 300,
+   "detune_cents": -4,
+   "level": 0.04,
+   "ratio_to_root": 1,
+   "walk_range": 0.45,
+   "walk_speed": 0.009,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.032,
+   "amp_lfo_rate": 0.0068,
+   "base_freq": 141.75,
+   "brightness": 410,
+   "detune_cents": 4,
+   "level": 0.023,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.35,
+   "walk_speed": 0.0075,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 5,
+   "intensity_max": 0.016,
+   "intensity_min": 0.006,
+   "reverb_send": 0.28,
+   "stereo_spread": 0.75,
+   "type": "dawn_bird_sparse"
+  },
+  {
+   "density": 16,
+   "intensity_max": 0.028,
+   "intensity_min": 0.01,
+   "reverb_send": 0.2,
+   "stereo_spread": 0.68,
+   "type": "leaves_rustle"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 eucalyptus-leaf canopy whisper texture, fern-floor and grove beds and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 50,
+  "brightness_drift": 0.03,
+  "event_density_drift": 0.05,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 32,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "eucalyptus",
+  "morning",
+  "calm"
+ ],
+ "panorama": {
+  "file": "pano-eucalyptus-hollow.webp",
+  "height": 3840,
+  "note": "Fast build #17 (adult), Dec 11, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 2 (no regeneration needed). Gate at source: presence sweep 12/12 one coherent eucalyptus grove in soft morning light; seam join column step 24.21 vs 11.98 interior median (upper 36.75 vs 16.90, middle 17.85 vs 10.25, lower 18.05 vs 8.46 \u2014 high-texture bark/fern baseline), rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, so ORIGINAL edges kept (no heal). Final gate-passed PNG: work/eucalyptus-hollow-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "focus"
+ ],
+ "pulse": {
+  "depth": 0.11,
+  "rate": 0.095,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-0R42-HGDN-MFO4-RLP8-61HJ-1U7M-3HYK-2LFM-URC9-QTO1-ULEX-YAL2-9P2V-HSEM-FIS5-1FOO",
+ "seed_status": "Assigned Dec 11, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula; verified against the formula and unique against the ledger). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "eucalyptus grove",
+ "shipped_date": "2026-12-11",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The eucalyptus canopy itself is the scene signature and the loudest designed layer: a dry eucalyptus-leaf canopy whisper texture (band centered 2750 Hz, Q 1.6, level 0.17) moving slowly overhead, over a pink fern-floor bed (level 0.21, lowpass 640 Hz) and a brown trunk-and-earth bed (level 0.15, lowpass 175 Hz), with a grey morning-air trace (0.018, lowpass 3800 Hz) instead of the white trace most prior worlds use. A second fern-and-bark rustle texture (640 Hz, level 0.05) sits below the whisper. A warm two-note drone (94.5 Hz + 141.75 Hz) sits far underneath. Events are the grove waking: sparse dawn_bird_sparse phrases far off between the trunks and soft leaves_rustle swells in the canopy. No rain, no thunder, no crickets, no wind gusts, no drips, no sudden onsets \u2014 a steady Focus room tone. The pulse runs at 0.095 rate / 0.11 depth and the fade-in is 32 s. Only bed/event type strings that appear in prior recipes are used (beds pink/brown/grey; events dawn_bird_sparse/leaves_rustle)."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Snowfall Pines's loudest texture 900 Hz level 0.12. (2) Drone root 94.5/141.75 Hz vs 110.0/164.81 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs wind_gust (22), leaves_rustle (14). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.3@700, brown 0.14@280, white 0.05@5200. (5) Pulse 0.095/0.11 vs 0.06/0.14. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_air decay 3.8 / wet 0.22 / width 0.84. (7) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Snowfall Pines's texture set [(3800, 0.05), (900, 0.12)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['sleep'] / winter forest."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Redwood Cathedral's loudest texture 1250 Hz level 0.14. (2) Drone root 94.5/141.75 Hz vs 98.0/147.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs creek_burble (30), dawn_bird_sparse (4), wind_gust (12). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.22@480, brown 0.18@220, white 0.028@3600. (5) Pulse 0.095/0.11 vs 0.05/0.11. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs tall_forest decay 4.6 / wet 0.26 / width 0.8. (7) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Redwood Cathedral's texture set [(1250, 0.14), (2900, 0.045)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['sleep'] / old-growth forest."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Blue Hour Tide's loudest texture 420 Hz level 0.16. (2) Drone root 94.5/141.75 Hz vs 73.42/110.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs swell_wash (18), deep_swell (6). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs brown 0.3@160, pink 0.16@380, white 0.01@1800. (5) Pulse 0.095/0.11 vs 0.04/0.18. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_ocean decay 5.2 / wet 0.18 / width 0.9. (7) Fade-in 32 s vs 40 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Blue Hour Tide's texture set [(420, 0.16), (180, 0.1)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['sleep'] / open ocean."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Firefly Garden's loudest texture 4300 Hz level 0.14. (2) Drone root 94.5/141.75 Hz vs 196.0/293.66 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaves_rustle (8). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.22@900, white 0.02@2400. (5) Pulse 0.095/0.11 vs 0.05/0.1. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs garden decay 2.4 / wet 0.14 / width 0.8. (7) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -23 LUFS. (8) Second texture 640 Hz level 0.05 vs Firefly Garden's texture set [(4300, 0.14), (1100, 0.08)]. (9) Macro arc steady over 50 min vs landing over 25 min. (10) Pillar focus / series eucalyptus grove vs ['bedtime'] / backyard garden."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Lavender Fields's loudest texture 620 Hz level 0.13. (2) Drone root 94.5/141.75 Hz vs 90.0/135.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs wind_gust (8), leaves_rustle (10). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.24@500, brown 0.14@140, white 0.015@2600. (5) Pulse 0.095/0.11 vs 0.15/0.1. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_field decay 3.4 / wet 0.14 / width 0.85. (7) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Lavender Fields's texture set [(620, 0.13), (210, 0.05)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['focus'] / lavender fields."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Starfall Meadow's loudest texture 4100 Hz level 0.11. (2) Drone root 94.5/141.75 Hz vs 87.31/130.81 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs wind_gust (16), leaves_rustle (10). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.26@620, brown 0.12@200, white 0.02@2600. (5) Pulse 0.095/0.11 vs 0.045/0.12. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_meadow decay 3.2 / wet 0.16 / width 0.86. (7) Fade-in 32 s vs 35 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Starfall Meadow's texture set [(4100, 0.11), (750, 0.08)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['sleep'] / night meadow."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Pinewood Rain's loudest texture 2400 Hz level 0.17. (2) Drone root 94.5/141.75 Hz vs 82.41/123.47 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaf_drip (26), stream_babble (8). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.24@560, brown 0.18@170. (5) Pulse 0.095/0.11 vs 0.03/0.08. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs tall_forest decay 4.1 / wet 0.24 / width 0.86. (7) Fade-in 32 s vs 30 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Pinewood Rain's texture set [(2400, 0.17), (950, 0.07)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['study'] / forest rain."
+  ],
+  [
+   "distinct_from_blanket_fort",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Blanket Fort's loudest texture 520 Hz level 0.1. (2) Drone root 94.5/141.75 Hz vs 220.0/330.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs no events. (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.2@700, white 0.015@1800. (5) Pulse 0.095/0.11 vs 0.04/0.06. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs small_room decay 1.1 / wet 0.1 / width 0.7. (7) Fade-in 32 s vs 40 s; loudness -20 LUFS vs -23 LUFS. (8) Second texture 640 Hz level 0.05 vs Blanket Fort's texture set [(520, 0.1), (2600, 0.03)]. (9) Macro arc steady over 50 min vs landing over 25 min. (10) Pillar focus / series eucalyptus grove vs ['bedtime'] / blanket fort."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Aspen Grove's loudest texture 3200 Hz level 0.15. (2) Drone root 94.5/141.75 Hz vs 103.83/155.56 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaves_rustle (20), leaf_drip (12). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.26@440, brown 0.16@210, white 0.012@4200. (5) Pulse 0.095/0.11 vs 0.07/0.12. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs tall_forest decay 3.7 / wet 0.2 / width 0.82. (7) Fade-in 32 s vs 35 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Aspen Grove's texture set [(3200, 0.15), (480, 0.06)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['study'] / autumn aspen grove."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Moonlit Meadow's loudest texture 980 Hz level 0.13. (2) Drone root 94.5/141.75 Hz vs 65.41/98.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaves_rustle (12), crickets (8). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs brown 0.22@240, pink 0.18@840, white 0.03@3400. (5) Pulse 0.095/0.11 vs 0.055/0.09. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_meadow decay 2.8 / wet 0.12 / width 0.82. (7) Fade-in 32 s vs 45 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Moonlit Meadow's texture set [(980, 0.13), (3600, 0.05)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['sleep'] / moonlit meadow."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Amber Wheatfield's loudest texture 1450 Hz level 0.15. (2) Drone root 94.5/141.75 Hz vs 102.0/153.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs wind_gust (12), leaves_rustle (14), crickets (5). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs brown 0.26@240, pink 0.18@700, white 0.02@3400. (5) Pulse 0.095/0.11 vs 0.11/0.13. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_air decay 3.0 / wet 0.12 / width 0.88. (7) Fade-in 32 s vs 20 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Amber Wheatfield's texture set [(1450, 0.15), (340, 0.06)]. (9) Macro arc steady over 50 min vs steady over 45 min. (10) Pillar focus / series eucalyptus grove vs ['focus'] / wheat field."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Butterfly Garden's loudest texture 3400 Hz level 0.13. (2) Drone root 94.5/141.75 Hz vs 261.63/392.0 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaves_rustle (10). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.24@1100, white 0.02@2600. (5) Pulse 0.095/0.11 vs 0.06/0.08. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs garden decay 1.8 / wet 0.12 / width 0.8. (7) Fade-in 32 s vs 25 s; loudness -20 LUFS vs -23 LUFS. (8) Second texture 640 Hz level 0.05 vs Butterfly Garden's texture set [(3400, 0.13), (1250, 0.07)]. (9) Macro arc steady over 50 min vs loop over 25 min. (10) Pillar focus / series eucalyptus grove vs ['wonder'] / cottage garden."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Willow Marsh's loudest texture 860 Hz level 0.16. (2) Drone root 94.5/141.75 Hz vs 77.78/116.54 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaf_drip (18), crickets (6). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs brown 0.24@190, pink 0.2@520, white 0.015@3000. (5) Pulse 0.095/0.11 vs 0.035/0.15. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_meadow decay 4.4 / wet 0.22 / width 0.88. (7) Fade-in 32 s vs 50 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Willow Marsh's texture set [(860, 0.16), (2050, 0.055)]. (9) Macro arc steady over 50 min vs steady over 60 min. (10) Pillar focus / series eucalyptus grove vs ['sleep'] / willow marsh."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Sagebrush Basin's loudest texture 1850 Hz level 0.16. (2) Drone root 94.5/141.75 Hz vs 77.78/116.67 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs wind_gust (7), dawn_bird_sparse (3). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.2@950, brown 0.22@300, white 0.035@4800. (5) Pulse 0.095/0.11 vs 0.085/0.09. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_air decay 2.6 / wet 0.1 / width 0.9. (7) Fade-in 32 s vs 28 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Sagebrush Basin's texture set [(1850, 0.16), (560, 0.055)]. (9) Macro arc steady over 50 min vs steady over 50 min. (10) Pillar focus / series eucalyptus grove vs ['focus'] / high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Frosty Orchard's loudest texture 5200 Hz level 0.14. (2) Drone root 94.5/141.75 Hz vs 116.54/174.61 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaf_drip (9). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.2@380, brown 0.13@150, white 0.03@6000. (5) Pulse 0.095/0.11 vs 0.085/0.09. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs open_field decay 2.6 / wet 0.1 / width 0.78. (7) Fade-in 32 s vs 28 s; loudness -20 LUFS vs -20 LUFS. (8) Second texture 640 Hz level 0.05 vs Frosty Orchard's texture set [(5200, 0.14), (260, 0.05)]. (9) Macro arc steady over 50 min vs steady over 50 min. (10) Pillar focus / series eucalyptus grove vs ['study'] / frosty winter orchard."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: eucalyptus-leaf canopy whisper band 2750 Hz Q 1.6 level 0.17 loudest vs Clover Patch's loudest texture 1950 Hz level 0.14. (2) Drone root 94.5/141.75 Hz vs 233.08/349.23 Hz. (3) Events dawn_bird_sparse (5) + leaves_rustle (16) vs leaves_rustle (6). (4) Bed stack pink 0.21@640 + brown 0.15@175 + grey 0.018@3800 vs pink 0.2@850, white 0.015@2100. (5) Pulse 0.095/0.11 vs 0.04/0.06. (6) Space tall_forest decay 3.9 / wet 0.17 / width 0.84 vs garden decay 2.1 / wet 0.1 / width 0.76. (7) Fade-in 32 s vs 28 s; loudness -20 LUFS vs -23 LUFS. (8) Second texture 640 Hz level 0.05 vs Clover Patch's texture set [(1950, 0.14), (760, 0.06)]. (9) Macro arc steady over 50 min vs loop over 25 min. (10) Pillar focus / series eucalyptus grove vs ['calm'] / clover patch."
+  ],
+  [
+   "distinctness_scope",
+   "Documented against all 16 prior fast-lane worlds in the ledger (builds #1-#16), including Blanket Fort (#8, HELD, not live) \u2014 so the 15 live prior worlds plus the held one."
+  ]
+ ],
+ "space": {
+  "damping": 0.46,
+  "decay": 3.9,
+  "distance": 0.52,
+  "reverb_size": "tall_forest",
+  "stereo_width_master": 0.84,
+  "wet": 0.17
+ },
+ "tagline": "A eucalyptus grove in soft morning light \u2014 pale trunks, fern floor, and light shafts through the canopy.",
+ "textures": [
+  {
+   "Q": 1.6,
+   "center": 2750,
+   "drift_range": 140,
+   "drift_speed": 0.028,
+   "level": 0.17,
+   "pan": -0.04,
+   "pan_drift": 0.06
+  },
+  {
+   "Q": 2.4,
+   "center": 640,
+   "drift_range": 48,
+   "drift_speed": 0.019,
+   "level": 0.05,
+   "pan": 0.07,
+   "pan_drift": 0.035
+  }
+ ],
+ "viewer_position": "Standing inside a eucalyptus grove in soft morning light \u2014 smooth pale trunks in every direction, ferns underfoot, gentle light shafts through the blue-green canopy, morning haze between the far trunks.",
+ "world_name": "Eucalyptus Hollow",
+ "world_seed": 2026121117
+}

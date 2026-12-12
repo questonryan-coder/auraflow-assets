@@ -1,0 +1,242 @@
+{
+ "art": "moonrise-ocean-art.webp (flat cover still, center 16:9 crop of pano-moonrise-ocean.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.012,
+   "level": 0.22,
+   "lowpass_cutoff": 120,
+   "slope": 24,
+   "stereo_width": 0.56,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.018,
+   "level": 0.2,
+   "lowpass_cutoff": 300,
+   "slope": 12,
+   "stereo_width": 0.7,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.04,
+   "level": 0.008,
+   "lowpass_cutoff": 1400,
+   "slope": 6,
+   "stereo_width": 0.82,
+   "type": "white",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #19 (adult), Dec 11, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama, latitude-corrected so the horizon sits on the exact middle and healed at the wrap, upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "Open ocean at night under a rising full moon. The same calm sea runs in every direction, gentle swells rolling slow under a deep-blue starry sky, and in one direction the moon sits low over the horizon with its silver light path shimmering across the water toward you. The sound is that slow moonlit swell itself — a broad, low wash breathing over a deep dark ocean bed, sparse deep swells far underneath, nothing sudden. It holds still and quiet, built for sleep. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.045,
+   "amp_lfo_rate": 0.0035,
+   "base_freq": 61.74,
+   "brightness": 200,
+   "detune_cents": -2,
+   "level": 0.044,
+   "ratio_to_root": 1,
+   "walk_range": 0.35,
+   "walk_speed": 0.007,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.035,
+   "amp_lfo_rate": 0.005,
+   "base_freq": 92.5,
+   "brightness": 290,
+   "detune_cents": 2,
+   "level": 0.026,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.28,
+   "walk_speed": 0.006,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 9,
+   "intensity_max": 0.032,
+   "intensity_min": 0.014,
+   "reverb_send": 0.34,
+   "stereo_spread": 0.6,
+   "type": "swell_wash"
+  },
+  {
+   "density": 4,
+   "intensity_max": 0.02,
+   "intensity_min": 0.008,
+   "reverb_send": 0.4,
+   "stereo_spread": 0.45,
+   "type": "deep_swell"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — slow moonlit swell wash, deep ocean bed and a low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 75,
+  "brightness_drift": 0.01,
+  "event_density_drift": 0.02,
+  "morph_rate": 2,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 55,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "ocean",
+  "moonrise",
+  "sleep"
+ ],
+ "panorama": {
+  "file": "pano-moonrise-ocean.webp",
+  "height": 3840,
+  "note": "Fast build #19 (adult), Dec 11, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 2 (generation 2 rejected: hard vertical brightness step at the wrap, join step 18.59 vs 2.64 interior median, and the same low horizon). Generation 1's horizon sat at row ~649 of 1120, below the exact middle; corrected BEFORE upscale with a smooth monotonic latitude remap (horizon row 649 -> 560 exact middle, slope 1.0 at the horizon so the moon disc stays round, 53x53 px measured; sky compressed gently, water stretched gently). Seam: join column step 4.78 vs 1.68 interior median on the raw generation (upper 5.61 vs 1.97, middle 4.17 vs 1.12, lower 4.56 vs 1.73), a faint vertical line eyeballed in the middle band of the rolled join, so healed BEFORE upscale: full-width per-row brightness ramp from the smoothed edge-step estimate + raised-cosine mirror blend across the join (40 px half-width). Post-heal join step 0.00 in all three bands; rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, no line, no symmetry. Final gate-passed PNG: work/moonrise-ocean-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX. Centered open: moon + light path at u_center 0.7196, homeYaw 4.5216 rad."
+ },
+ "pillars": [
+  "sleep"
+ ],
+ "pulse": {
+  "depth": 0.12,
+  "rate": 0.028,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-FH9M-5X01-6ZCZ-ZNDZ-DH4P-542T-OE0Q-AIQM-H589-M657-OK94-R7CL-NKMP-DXGB-EMB1-WZAS",
+ "seed_status": "Assigned Dec 11, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "moonrise ocean",
+ "shipped_date": "2026-12-11",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The slow moonlit swell is the scene signature and the loudest designed layer: a broad low wash texture (band centered 300 Hz, Q 1.6, level 0.17) breathing at the 0.028 pulse rate — one long swell roughly every 36 s — over a dark brown deep-ocean bed (level 0.22, lowpass 120 Hz, the darkest bed in the catalog) and a pink mid bed (0.20, lowpass 300 Hz), with only a whisper of white night air (0.008, lowpass 1400 Hz). A faint glint texture (1150 Hz, level 0.04) sits above the wash like moonlight on wave crests. A deep two-note drone (61.74 Hz + 92.50 Hz) sits far underneath. Events are the water itself, sparse and slow: swell_wash (9) and rarer deep_swell (4), both with slow attacks. No birds, no wind gusts, no rain, no crickets, no sudden onsets — a steady Sleep room tone. Versus Blue Hour Tide, the other open-ocean world: this is the night sea after moonrise, not blue hour — signature lower and broader (300 Hz Q 1.6 vs 420 Hz Q 4), beds darker (LP120/300/1400 vs LP160/380/1800), events sparser (9+4 vs 18+6), drone root lower (61.74 vs 73.42 Hz), pulse slower (0.028 vs 0.04), fade-in longer (55 s vs 40 s), space deeper (decay 6.4/wet 0.24 vs 5.2/0.18)."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 1450 Hz Q 2 level 0.15. (2) Drone root 61.74/92.50 Hz vs 102.0/153.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.028/0.12 vs 0.11/0.13. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 3.0/wet 0.12. (7) Fade-in 55 s vs 20 s. (8) Second texture 1150 Hz level 0.04 vs 340 Hz level 0.06. (9) Macro arc 75 min steady vs 45 min steady. (10) Series moonrise ocean vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 61.74/92.50 Hz vs 103.83/155.56 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.028/0.12 vs 0.07/0.12. (6) Space open_ocean decay 6.4/wet 0.24 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 55 s vs 35 s. (8) Second texture 1150 Hz level 0.04 vs 480 Hz level 0.06. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 420 Hz Q 4 level 0.16. (2) Drone root 61.74/92.50 Hz vs 73.42/110.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs swell_wash(18) + deep_swell(6). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.028/0.12 vs 0.04/0.18. (6) Space open_ocean decay 6.4/wet 0.24 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 55 s vs 40 s. (8) Second texture 1150 Hz level 0.04 vs 180 Hz level 0.1. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs open ocean."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 61.74/92.50 Hz vs 261.63/392.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(10). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.028/0.12 vs 0.06/0.08. (6) Space open_ocean decay 6.4/wet 0.24 vs garden decay 1.8/wet 0.12. (7) Fade-in 55 s vs 25 s. (8) Second texture 1150 Hz level 0.04 vs 1250 Hz level 0.07. (9) Macro arc 75 min steady vs 25 min loop. (10) Series moonrise ocean vs cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 61.74/92.50 Hz vs 233.08/349.23 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(6). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.028/0.12 vs 0.04/0.06. (6) Space open_ocean decay 6.4/wet 0.24 vs garden decay 2.1/wet 0.1. (7) Fade-in 55 s vs 28 s. (8) Second texture 1150 Hz level 0.04 vs 760 Hz level 0.06. (9) Macro arc 75 min steady vs 25 min loop. (10) Series moonrise ocean vs clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 520 Hz Q 10 level 0.1. (2) Drone root 61.74/92.50 Hz vs 196.0/294.0/392.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.028/0.12 vs 0.1/0.15. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 2.0/wet 0.12. (7) Fade-in 55 s vs 26 s. (8) Second texture 1150 Hz level 0.04 vs 1500 Hz level 0.055. (9) Macro arc 75 min steady vs 34 min deepening. (10) Series moonrise ocean vs junior."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 4300 Hz Q 6 level 0.14. (2) Drone root 61.74/92.50 Hz vs 196.0/293.66 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(8). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.028/0.12 vs 0.05/0.1. (6) Space open_ocean decay 6.4/wet 0.24 vs garden decay 2.4/wet 0.14. (7) Fade-in 55 s vs 30 s. (8) Second texture 1150 Hz level 0.04 vs 1100 Hz level 0.08. (9) Macro arc 75 min steady vs 25 min landing. (10) Series moonrise ocean vs backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 5200 Hz Q 5 level 0.14. (2) Drone root 61.74/92.50 Hz vs 116.54/174.61 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaf_drip(9). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.028/0.12 vs 0.085/0.09. (6) Space open_ocean decay 6.4/wet 0.24 vs open_field decay 2.6/wet 0.1. (7) Fade-in 55 s vs 28 s. (8) Second texture 1150 Hz level 0.04 vs 260 Hz level 0.05. (9) Macro arc 75 min steady vs 50 min steady. (10) Series moonrise ocean vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_homestead",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 290 Hz Q 9 level 0.2. (2) Drone root 61.74/92.50 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events swell_wash(9) + deep_swell(4) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.028/0.12 vs 0.09/0.24. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 3.1/wet 0.26. (7) Fade-in 55 s vs 34 s. (8) Second texture 1150 Hz level 0.04 vs 760 Hz level 0.12. (9) Macro arc 75 min steady vs 75 min deepening. (10) Series moonrise ocean vs cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 1750 Hz Q 6 level 0.16. (2) Drone root 61.74/92.50 Hz vs 88.0/174.08 Hz. (3) Events swell_wash(9) + deep_swell(4) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.028/0.12 vs 0.09/0.18. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 4.8/wet 0.3. (7) Fade-in 55 s vs 25 s. (8) Second texture 1150 Hz level 0.04 vs 5200 Hz level 0.11. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs jungle gorge."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 620 Hz Q 2 level 0.13. (2) Drone root 61.74/92.50 Hz vs 90.0/135.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.028/0.12 vs 0.15/0.1. (6) Space open_ocean decay 6.4/wet 0.24 vs open_field decay 3.4/wet 0.14. (7) Fade-in 55 s vs 25 s. (8) Second texture 1150 Hz level 0.04 vs 210 Hz level 0.05. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs lavender fields."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 980 Hz Q 3 level 0.13. (2) Drone root 61.74/92.50 Hz vs 65.41/98.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(12) + crickets(8). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.028/0.12 vs 0.055/0.09. (6) Space open_ocean decay 6.4/wet 0.24 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 55 s vs 45 s. (8) Second texture 1150 Hz level 0.04 vs 3600 Hz level 0.05. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs moonlit meadow."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 61.74/92.50 Hz vs 82.41/123.47 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaf_drip(26) + stream_babble(8). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.028/0.12 vs 0.03/0.08. (6) Space open_ocean decay 6.4/wet 0.24 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 55 s vs 30 s. (8) Second texture 1150 Hz level 0.04 vs 950 Hz level 0.07. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs forest rain."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 1250 Hz Q 5 level 0.14. (2) Drone root 61.74/92.50 Hz vs 98.0/147.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.028/0.12 vs 0.05/0.11. (6) Space open_ocean decay 6.4/wet 0.24 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 55 s vs 30 s. (8) Second texture 1150 Hz level 0.04 vs 2900 Hz level 0.045. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs old-growth forest."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 61.74/92.50 Hz vs 77.78/116.67 Hz. (3) Events swell_wash(9) + deep_swell(4) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.028/0.12 vs 0.085/0.09. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 2.6/wet 0.1. (7) Fade-in 55 s vs 28 s. (8) Second texture 1150 Hz level 0.04 vs 560 Hz level 0.055. (9) Macro arc 75 min steady vs 50 min steady. (10) Series moonrise ocean vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 2650 Hz Q 7 level 0.15. (2) Drone root 61.74/92.50 Hz vs 73.42/110.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.028/0.12 vs 0.06/0.22. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 3.4/wet 0.24. (7) Fade-in 55 s vs 30 s. (8) Second texture 1150 Hz level 0.04 vs 4300 Hz level 0.1. (9) Macro arc 75 min steady vs 50 min settling. (10) Series moonrise ocean vs open plains."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 3800 Hz Q 7 level 0.05. (2) Drone root 61.74/92.50 Hz vs 110.0/164.81 Hz. (3) Events swell_wash(9) + deep_swell(4) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.028/0.12 vs 0.06/0.14. (6) Space open_ocean decay 6.4/wet 0.24 vs open_air decay 3.8/wet 0.22. (7) Fade-in 55 s vs 25 s. (8) Second texture 1150 Hz level 0.04 vs 900 Hz level 0.12. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs winter forest."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 4100 Hz Q 5 level 0.11. (2) Drone root 61.74/92.50 Hz vs 87.31/130.81 Hz. (3) Events swell_wash(9) + deep_swell(4) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.028/0.12 vs 0.045/0.12. (6) Space open_ocean decay 6.4/wet 0.24 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 55 s vs 35 s. (8) Second texture 1150 Hz level 0.04 vs 750 Hz level 0.08. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs night meadow."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 61.74/92.50 Hz vs 77.78/116.54 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaf_drip(18) + crickets(6). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.028/0.12 vs 0.035/0.15. (6) Space open_ocean decay 6.4/wet 0.24 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 55 s vs 50 s. (8) Second texture 1150 Hz level 0.04 vs 2050 Hz level 0.055. (9) Macro arc 75 min steady vs 60 min steady. (10) Series moonrise ocean vs willow marsh."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 61.74/92.50 Hz vs 94.5/141.75 Hz. (3) Events swell_wash(9) + deep_swell(4) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.028/0.12 vs 0.095/0.11. (6) Space open_ocean decay 6.4/wet 0.24 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 55 s vs 32 s. (8) Second texture 1150 Hz level 0.04 vs 640 Hz level 0.05. (9) Macro arc 75 min steady vs 50 min steady. (10) Series moonrise ocean vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 61.74/92.50 Hz vs 92.5/138.59 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.028/0.12 vs 0.065/0.1. (6) Space open_ocean decay 6.4/wet 0.24 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 55 s vs 32 s. (8) Second texture 1150 Hz level 0.04 vs 640 Hz level 0.06. (9) Macro arc 75 min steady vs 55 min steady. (10) Series moonrise ocean vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(1) Signature: slow moonlit swell band 300 Hz Q 1.6 level 0.17 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 61.74/92.50 Hz vs 220.0/330.0 Hz. (3) Events swell_wash(9) + deep_swell(4) vs leaves_rustle(5). (4) Bed stack brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.028/0.12 vs 0.035/0.05. (6) Space open_ocean decay 6.4/wet 0.24 vs garden decay 1.95/wet 0.09. (7) Fade-in 55 s vs 32 s. (8) Second texture 1150 Hz level 0.04 vs 540 Hz level 0.05. (9) Macro arc 75 min steady vs 25 min landing. (10) Series moonrise ocean vs lantern path."
+  ]
+ ],
+ "space": {
+  "damping": 0.32,
+  "decay": 6.4,
+  "distance": 0.62,
+  "reverb_size": "open_ocean",
+  "stereo_width_master": 0.92,
+  "wet": 0.24
+ },
+ "tagline": "Calm open ocean at night — a full moon low over the horizon, its silver path on gentle swells, stars overhead.",
+ "textures": [
+  {
+   "Q": 1.6,
+   "center": 300,
+   "drift_range": 45,
+   "drift_speed": 0.008,
+   "level": 0.17,
+   "pan": 0.0,
+   "pan_drift": 0.03
+  },
+  {
+   "Q": 3,
+   "center": 1150,
+   "drift_range": 90,
+   "drift_speed": 0.014,
+   "level": 0.04,
+   "pan": -0.04,
+   "pan_drift": 0.025
+  }
+ ],
+ "viewer_position": "Floating at sea level on calm open ocean at night — gentle swells in every direction, a straight horizon all around at eye level, deep-blue starry sky overhead, and the full moon low ahead with its moonlight path on the water.",
+ "world_name": "Moonrise Ocean",
+ "world_seed": 2026121119
+}
