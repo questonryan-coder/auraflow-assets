@@ -1,0 +1,142 @@
+{
+  "art": "daisy-hollow-art.webp (flat cover still, center 16:9 crop of pano-daisy-hollow.webp) \u2014 produced centrally at publish",
+  "beds": [
+    {
+      "drift_rate": 0.045,
+      "level": 0.17,
+      "lowpass_cutoff": 760,
+      "slope": 12,
+      "stereo_width": 0.62,
+      "type": "pink",
+      "warmth": 5
+    },
+    {
+      "drift_rate": 0.07,
+      "level": 0.014,
+      "lowpass_cutoff": 2300,
+      "slope": 6,
+      "stereo_width": 0.82,
+      "type": "white",
+      "warmth": 1
+    }
+  ],
+  "conversion": "Fast Junior build #30, Dec 13, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time) and the Junior aura definition (junior-aura-definition-2026-11-26.md): single-pass panorama + this own recipe, presence sweep passed 12/12 on generation 1, Junior gate J1-J15 applied (see work/GATE-NOTES.md / BUILD-RECORD.md in the build folder). Joins the fresh Junior shelf. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+  "description": "A small gentle hollow in warm morning light. White daisies and soft clover grass carpet the ground in every direction, low rounded green banks curve around the hollow, and a few friendly small round trees stand far away under a soft blue sky with small clouds. The same small familiar place holds all around \u2014 bright, calm, and easy to take in. The sound is a soft breeze moving through the daisies and clover, slow and kind \u2014 nothing sudden, nothing dark, nothing that startles. Built for calm. This world is presented as a demonstration release \u2014 its Femto-Q MAX completion is coming soon.",
+  "drones": [
+    {
+      "amp_lfo_depth": 0.018,
+      "amp_lfo_rate": 0.0035,
+      "base_freq": 174.61,
+      "brightness": 520,
+      "detune_cents": -2,
+      "level": 0.018,
+      "ratio_to_root": 1,
+      "walk_range": 0.2,
+      "walk_speed": 0.005,
+      "waveform": "sine"
+    },
+    {
+      "amp_lfo_depth": 0.014,
+      "amp_lfo_rate": 0.005,
+      "base_freq": 261.63,
+      "brightness": 640,
+      "detune_cents": 2,
+      "level": 0.01,
+      "ratio_to_root": 1.5,
+      "walk_range": 0.16,
+      "walk_speed": 0.004,
+      "waveform": "sine"
+    }
+  ],
+  "events": [
+    {
+      "density": 4,
+      "intensity_max": 0.011,
+      "intensity_min": 0.005,
+      "reverb_send": 0.14,
+      "stereo_spread": 0.58,
+      "type": "leaves_rustle"
+    }
+  ],
+  "honesty": "Evocative, not a recording. A composed procedural soundscape \u2014 soft breeze through daisies and clover, gentle morning air and a warm mid drone rendered from synthesis; never claimed as a real place.",
+  "junior": true,
+  "macro_evolution": {
+    "arc_duration_min": 25,
+    "brightness_drift": 0.02,
+    "event_density_drift": 0.03,
+    "morph_rate": 4,
+    "note": "Junior Calm world (J12): Calm worlds may loop within the Junior motion and sound ceilings \u2014 no Bedtime landing required. The session holds its bright, gentle morning steady; it never startles, dims to darkness, or loops back up in energy.",
+    "session_arc": "loop"
+  },
+  "master": {
+    "auto_fade_out": "off",
+    "ceiling": -1,
+    "fade_in_s": 34,
+    "loudness_target": -23
+  },
+  "mood_macros": [
+    "hollow",
+    "morning",
+    "calm"
+  ],
+  "panorama": {
+    "file": "pano-daisy-hollow.webp",
+    "height": 3840,
+    "note": "Fast Junior build #30, Dec 13, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), gen 1 of 1 used. Wrap: raw join column-steps upper 1.75 / mid 20.6 / lower 21.84 vs interior baselines 0.45 / 7.65 / 12.88 \u2014 content steps (clover bank and daisy texture at the edges), edge brightness means matched (L 196.1/R 195.5 upper, 128.1/131.3 mid, 59.4/64.1 lower). Rolled-join eyeball CLEAN at upper/mid/lower bands at native contrast: sky continuous with no brightness step or line, clover bank flows across, daisy-clover ground continuous. Original edges kept \u2014 no heal applied (a heal on a clean join can draw a visible line). Centered gentle open: hero composition (densest white daisy drift in the hollow center, low banks and distant round trees beyond) via homeYaw 3.14 rad (u_center 0.50). Upscale/host/publish run centrally. Honest 8K media at publish; NOT Femto-Q MAX. Full-rotation presence sweep 12/12: every sector the same coherent small daisy hollow in warm morning daylight, no dark regions, no banned content, no animals, no water."
+  },
+  "pillars": [
+    "calm"
+  ],
+  "pulse": {
+    "depth": 0.055,
+    "rate": 0.038,
+    "shape": "ease",
+    "target": "beds"
+  },
+  "rotation_s": 900,
+  "schema_version": 1,
+  "seed_code": "AF2-VYRL-DDHS-JEY2-NJ9S-2DBQ-66ZY-8ORQ-8ZUR-DBYC-8OES-B7XY-DZMT-HMQU-S6Q0-EPOC-YWWB",
+  "seed_status": "Issued Dec 13, 2026 for the fast-build release (owner directive: release now, MAX coming soon). Registration into the site seed registry happens with the Bolt publish, main agent.",
+  "series": "daisy hollow",
+  "shipped_date": "2026-12-13",
+  "sound_design_notes": [
+    [
+      "bed_signature",
+      "Soft breeze through daisies and clover is the kindest signature and the loudest designed layer (band texture centered 2900 Hz, level 0.15, slow wander \u2014 a continuous gentle rustle, never a sudden gust). Under it a pink morning-air bed (level 0.17, lowpass 760 Hz) with a trace of white air (0.014, LP 2300). NO brown bed and no low rumble at any level (Junior J8); lowest elements are the pink bed and a warm mid drone (174.61 Hz + 261.63 Hz) far underneath \u2014 no sub-bass. Second texture 880 Hz / 0.04 warm morning air. Only events are sparse soft leaves_rustle swells x4 (0.005-0.011) with slow attacks (Junior J7: rendered bed passes the zero-transient scan; documented slow crest-control mastering \u2014 1.5 s RMS gain riding, crests down only \u2014 is part of the render). Pulse 0.038/0.055, fade-in 34 s, garden space decay 2.25 s, master at or below -23 LUFS, rotation 900 s, Calm loop arc. >=5 significant differences from EVERY prior fast world in ~/workspace/auraflow-assets/recipes/ (29 recipes): vs Alpine Lake (10): signature 2900 daisy-breeze vs 740, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 210, 0.16), ('pink', 540, 0.21), ('white', 2900, 0.014)], drone root 174.61 vs 84.15, second texture 880, events leaves_rustle x4 only vs [('swell_wash', 12), ('dawn_bird_sparse', 4), ('leaves_rustle', 9)], pulse 0.038/0.055 vs 0.062/0.1, fade-in 34 vs 38, space garden 2.25 vs open_air 4.2, -23 LUFS/900s junior vs adult, pillar calm vs ['focus'] | vs Amber Wheatfield (10): signature 2900 daisy-breeze vs 1450, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 240, 0.26), ('pink', 700, 0.18), ('white', 3400, 0.02)], drone root 174.61 vs 102.0, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 12), ('leaves_rustle', 14), ('crickets', 5)], pulse 0.038/0.055 vs 0.11/0.13, fade-in 34 vs 20, space garden 2.25 vs open_air 3.0, -23 LUFS/900s junior vs adult, pillar calm vs ['focus'] | vs Aspen Grove (10): signature 2900 daisy-breeze vs 3200, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 440, 0.26), ('brown', 210, 0.16), ('white', 4200, 0.012)], drone root 174.61 vs 103.83, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 20), ('leaf_drip', 12)], pulse 0.038/0.055 vs 0.07/0.12, fade-in 34 vs 35, space garden 2.25 vs tall_forest 3.7, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Blue Hour Tide (10): signature 2900 daisy-breeze vs 420, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 160, 0.3), ('pink', 380, 0.16), ('white', 1800, 0.01)], drone root 174.61 vs 73.42, second texture 880, events leaves_rustle x4 only vs [('swell_wash', 18), ('deep_swell', 6)], pulse 0.038/0.055 vs 0.04/0.18, fade-in 34 vs 40, space garden 2.25 vs open_ocean 5.2, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Budapest Parliament at Night (10): signature 2900 daisy-breeze vs 460, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 520, 0.185), ('brown', 190, 0.175), ('grey', 2600, 0.014)], drone root 174.61 vs 71.84, second texture 880, events leaves_rustle x4 only vs [('swell_wash', 14), ('deep_swell', 3), ('wind_gust', 4)], pulse 0.038/0.055 vs 0.037/0.11, fade-in 34 vs 48, space garden 2.25 vs open_air 3.4, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Butterfly Garden (9): signature 2900 daisy-breeze vs 3400, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 1100, 0.24), ('white', 2600, 0.02)], drone root 174.61 vs 261.63, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 10)], pulse 0.038/0.055 vs 0.06/0.08, fade-in 34 vs 25, space garden 2.25 vs garden 1.8, pillar calm vs ['wonder'] | vs Clover Patch (8): signature 2900 daisy-breeze vs 1950, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 850, 0.2), ('white', 2100, 0.015)], drone root 174.61 vs 233.08, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 6)], pulse 0.038/0.055 vs 0.04/0.06, fade-in 34 vs 28, space garden 2.25 vs garden 2.1 | vs Cozy Acre Cottage (10): signature 2900 daisy-breeze vs 520, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 1900, 0.3), ('white', 3900, 0.14)], drone root 174.61 vs 196.0, second texture 880, events leaves_rustle x4 only vs [('stream_babble', 84), ('leaves_rustle', 38), ('fire_crackle', 22), ('page_turn', 7)], pulse 0.038/0.055 vs 0.1/0.15, fade-in 34 vs 26, space garden 2.25 vs open_air 2.0, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Eucalyptus Hollow (10): signature 2900 daisy-breeze vs 2750, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 640, 0.21), ('brown', 175, 0.15), ('grey', 3800, 0.018)], drone root 174.61 vs 94.5, second texture 880, events leaves_rustle x4 only vs [('dawn_bird_sparse', 5), ('leaves_rustle', 16)], pulse 0.038/0.055 vs 0.095/0.11, fade-in 34 vs 32, space garden 2.25 vs tall_forest 3.9, -23 LUFS/900s junior vs adult, pillar calm vs ['focus'] | vs Firefly Garden (9): signature 2900 daisy-breeze vs 4300, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 900, 0.22), ('white', 2400, 0.02)], drone root 174.61 vs 196.0, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 8)], pulse 0.038/0.055 vs 0.05/0.1, fade-in 34 vs 30, space garden 2.25 vs garden 2.4, pillar calm vs ['bedtime'] | vs Frosty Orchard (10): signature 2900 daisy-breeze vs 5200, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 380, 0.2), ('brown', 150, 0.13), ('white', 6000, 0.03)], drone root 174.61 vs 116.54, second texture 880, events leaves_rustle x4 only vs [('leaf_drip', 9)], pulse 0.038/0.055 vs 0.085/0.09, fade-in 34 vs 28, space garden 2.25 vs open_field 2.6, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Homestead (9): signature 2900 daisy-breeze vs 290, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 340, 0.38), ('pink', 1150, 0.24), ('white', 3400, 0.1)], drone root 174.61 vs 58.27, second texture 880, events leaves_rustle x4 only vs [('fire_crackle', 185), ('stream_babble', 64), ('leaves_rustle', 30), ('owl', 7)], pulse 0.038/0.055 vs 0.09/0.24, space garden 2.25 vs open_air 3.1, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Jungle Cascade (10): signature 2900 daisy-breeze vs 1750, bed stack pink760/0.17+white2300/0.014 no-brown vs [('white', 2600, 0.34), ('pink', 880, 0.2), ('brown', 300, 0.12)], drone root 174.61 vs 88.0, second texture 880, events leaves_rustle x4 only vs [('stream_babble', 90), ('leaf_drip', 36), ('leaves_rustle', 40), ('jungle_bird_phrase', 7), ('crickets', 30)], pulse 0.038/0.055 vs 0.09/0.18, fade-in 34 vs 25, space garden 2.25 vs open_air 4.8, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Juniper Hollow (10): signature 2900 daisy-breeze vs 2350, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 780, 0.19), ('brown', 260, 0.17), ('grey', 3200, 0.022)], drone root 174.61 vs 69.3, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 11), ('dawn_bird_sparse', 4), ('wind_gust', 5)], pulse 0.038/0.055 vs 0.075/0.1, fade-in 34 vs 24, space garden 2.25 vs open_air 2.9, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Lantern Path (9): signature 2900 daisy-breeze vs 3650, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 720, 0.18), ('white', 1800, 0.012)], drone root 174.61 vs 220.0, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 5)], pulse 0.038/0.055 vs 0.035/0.05, fade-in 34 vs 32, space garden 2.25 vs garden 1.95, pillar calm vs ['bedtime'] | vs Lavender Fields (10): signature 2900 daisy-breeze vs 620, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 500, 0.24), ('brown', 140, 0.14), ('white', 2600, 0.015)], drone root 174.61 vs 90.0, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 8), ('leaves_rustle', 10)], pulse 0.038/0.055 vs 0.15/0.1, fade-in 34 vs 25, space garden 2.25 vs open_field 3.4, -23 LUFS/900s junior vs adult, pillar calm vs ['focus'] | vs Moonlit Meadow (10): signature 2900 daisy-breeze vs 980, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 240, 0.22), ('pink', 840, 0.18), ('white', 3400, 0.03)], drone root 174.61 vs 65.41, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 12), ('crickets', 8)], pulse 0.038/0.055 vs 0.055/0.09, fade-in 34 vs 45, space garden 2.25 vs open_meadow 2.8, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Moonrise Ocean (10): signature 2900 daisy-breeze vs 300, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 120, 0.22), ('pink', 300, 0.2), ('white', 1400, 0.008)], drone root 174.61 vs 61.74, second texture 880, events leaves_rustle x4 only vs [('swell_wash', 9), ('deep_swell', 4)], pulse 0.038/0.055 vs 0.028/0.12, fade-in 34 vs 55, space garden 2.25 vs open_ocean 6.4, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Oakwood Clearing (10): signature 2900 daisy-breeze vs 1580, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 610, 0.23), ('brown', 180, 0.15), ('white', 4400, 0.018)], drone root 174.61 vs 92.5, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 16), ('dawn_bird_sparse', 5)], pulse 0.038/0.055 vs 0.065/0.1, fade-in 34 vs 32, space garden 2.25 vs tall_forest 3.9, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Pelican Pond (10): signature 2900 daisy-breeze vs 540, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 640, 0.17), ('brown', 165, 0.15), ('white', 3100, 0.012)], drone root 174.61 vs 66.74, second texture 880, events leaves_rustle x4 only vs [('leaves_rustle', 9), ('swell_wash', 6), ('leaf_drip', 7)], pulse 0.038/0.055 vs 0.031/0.09, fade-in 34 vs 44, space garden 2.25 vs open_air 3.1, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Pinewood Rain (10): signature 2900 daisy-breeze vs 2400, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 560, 0.24), ('brown', 170, 0.18)], drone root 174.61 vs 82.41, second texture 880, events leaves_rustle x4 only vs [('leaf_drip', 26), ('stream_babble', 8)], pulse 0.038/0.055 vs 0.03/0.08, fade-in 34 vs 30, space garden 2.25 vs tall_forest 4.1, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Redwood Cathedral (10): signature 2900 daisy-breeze vs 1250, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 480, 0.22), ('brown', 220, 0.18), ('white', 3600, 0.028)], drone root 174.61 vs 98.0, second texture 880, events leaves_rustle x4 only vs [('creek_burble', 30), ('dawn_bird_sparse', 4), ('wind_gust', 12)], pulse 0.038/0.055 vs 0.05/0.11, fade-in 34 vs 30, space garden 2.25 vs tall_forest 4.6, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Sagebrush Basin (10): signature 2900 daisy-breeze vs 1850, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 950, 0.2), ('brown', 300, 0.22), ('white', 4800, 0.035)], drone root 174.61 vs 77.78, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 7), ('dawn_bird_sparse', 3)], pulse 0.038/0.055 vs 0.085/0.09, fade-in 34 vs 28, space garden 2.25 vs open_air 2.6, -23 LUFS/900s junior vs adult, pillar calm vs ['focus'] | vs Savanna Sunset (10): signature 2900 daisy-breeze vs 2650, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 3400, 0.36), ('brown', 380, 0.16), ('grey', 5600, 0.09)], drone root 174.61 vs 73.42, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 24), ('dove_coo', 8), ('weaver_settle', 13), ('crickets', 52)], pulse 0.038/0.055 vs 0.06/0.22, fade-in 34 vs 30, space garden 2.25 vs open_air 3.4, -23 LUFS/900s junior vs adult, pillar calm vs ['study'] | vs Seashell Cove (9): signature 2900 daisy-breeze vs 680, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 980, 0.19), ('white', 2900, 0.016)], drone root 174.61 vs 246.94, second texture 880, events leaves_rustle x4 only vs [('swell_wash', 7)], pulse 0.038/0.055 vs 0.042/0.07, fade-in 34 vs 36, space garden 2.25 vs open_air 2.35, pillar calm vs ['wonder'] | vs Snowfall Pines (10): signature 2900 daisy-breeze vs 3800, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 700, 0.3), ('brown', 280, 0.14), ('white', 5200, 0.05)], drone root 174.61 vs 110.0, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 22), ('leaves_rustle', 14)], pulse 0.038/0.055 vs 0.06/0.14, fade-in 34 vs 25, space garden 2.25 vs open_air 3.8, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Starfall Meadow (10): signature 2900 daisy-breeze vs 4100, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 620, 0.26), ('brown', 200, 0.12), ('white', 2600, 0.02)], drone root 174.61 vs 87.31, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 16), ('leaves_rustle', 10)], pulse 0.038/0.055 vs 0.045/0.12, fade-in 34 vs 35, space garden 2.25 vs open_meadow 3.2, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Velvet Dunes (10): signature 2900 daisy-breeze vs 720, bed stack pink760/0.17+white2300/0.014 no-brown vs [('pink', 430, 0.19), ('brown', 105, 0.16), ('white', 1950, 0.014)], drone root 174.61 vs 55.0, second texture 880, events leaves_rustle x4 only vs [('wind_gust', 6)], pulse 0.038/0.055 vs 0.022/0.1, fade-in 34 vs 60, space garden 2.25 vs open_air 5.6, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep'] | vs Willow Marsh (10): signature 2900 daisy-breeze vs 860, bed stack pink760/0.17+white2300/0.014 no-brown vs [('brown', 190, 0.24), ('pink', 520, 0.2), ('white', 3000, 0.015)], drone root 174.61 vs 77.78, second texture 880, events leaves_rustle x4 only vs [('leaf_drip', 18), ('crickets', 6)], pulse 0.038/0.055 vs 0.035/0.15, fade-in 34 vs 50, space garden 2.25 vs open_meadow 4.4, -23 LUFS/900s junior vs adult, pillar calm vs ['sleep']"
+    ]
+  ],
+  "space": {
+    "damping": 0.44,
+    "decay": 2.25,
+    "distance": 0.28,
+    "reverb_size": "garden",
+    "stereo_width_master": 0.74,
+    "wet": 0.1
+  },
+  "tagline": "A small sunny hollow \u2014 white daisies, soft clover, and low green banks.",
+  "textures": [
+    {
+      "Q": 0.8,
+      "center": 2900,
+      "drift_range": 160,
+      "drift_speed": 0.028,
+      "level": 0.15,
+      "note": "soft breeze through daisies and clover \u2014 the kindest signature, loudest designed layer",
+      "pan": 0.0,
+      "pan_drift": 0.06
+    },
+    {
+      "Q": 1.2,
+      "center": 880,
+      "drift_range": 60,
+      "drift_speed": 0.022,
+      "level": 0.04,
+      "note": "warm morning air under the breeze",
+      "pan": -0.03,
+      "pan_drift": 0.04
+    }
+  ],
+  "viewer_position": "Standing in a small gentle hollow carpeted with white daisies and soft clover grass in warm morning daylight \u2014 low rounded green banks around, a few small round trees far away, soft blue sky with small clouds.",
+  "world_name": "Daisy Hollow",
+  "world_seed": 2026121330
+}

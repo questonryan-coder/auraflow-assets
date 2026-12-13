@@ -1,0 +1,278 @@
+{
+ "art": "twilight-estuary-art.webp (flat cover still, center 16:9 crop of pano-twilight-estuary.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.016,
+   "level": 0.2,
+   "lowpass_cutoff": 170,
+   "slope": 24,
+   "stereo_width": 0.58,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.022,
+   "level": 0.18,
+   "lowpass_cutoff": 460,
+   "slope": 12,
+   "stereo_width": 0.72,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.045,
+   "level": 0.016,
+   "lowpass_cutoff": 2400,
+   "slope": 6,
+   "stereo_width": 0.84,
+   "type": "grey",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #29 (adult), Dec 13, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama, latitude-corrected so the horizon sits on the exact middle and healed at the wrap (sky rows only), upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A calm enclosed estuary at deep twilight. Still shallow water and soft reed beds run in every direction under a deep blue-violet sky with early stars, one soft amber band of afterglow hugging the horizon and its reflection path lying mirror-still on the water. The sound is the estuary settling for the night: a soft reed hiss over glass-still water, a rare drop falling from a reed stem, faint dusk crickets far off, and a low warm drone underneath like the last light. Slow and hushed, built for sleep. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.0038,
+   "base_freq": 63.1,
+   "brightness": 210,
+   "detune_cents": -2,
+   "level": 0.042,
+   "ratio_to_root": 1,
+   "walk_range": 0.32,
+   "walk_speed": 0.006,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.032,
+   "amp_lfo_rate": 0.0052,
+   "base_freq": 94.65,
+   "brightness": 300,
+   "detune_cents": 2,
+   "level": 0.024,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.26,
+   "walk_speed": 0.0055,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 7,
+   "intensity_max": 0.016,
+   "intensity_min": 0.006,
+   "reverb_send": 0.3,
+   "stereo_spread": 0.55,
+   "type": "leaf_drip"
+  },
+  {
+   "density": 5,
+   "intensity_max": 0.011,
+   "intensity_min": 0.005,
+   "reverb_send": 0.24,
+   "stereo_spread": 0.7,
+   "type": "crickets"
+  },
+  {
+   "density": 3,
+   "intensity_max": 0.018,
+   "intensity_min": 0.007,
+   "reverb_send": 0.2,
+   "stereo_spread": 0.78,
+   "type": "wind_gust"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — still-water reed hiss, dusk beds and a low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 68,
+  "brightness_drift": 0.012,
+  "event_density_drift": 0.025,
+  "morph_rate": 2,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 46,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "estuary",
+  "twilight",
+  "sleep"
+ ],
+ "panorama": {
+  "file": "pano-twilight-estuary.webp",
+  "height": 3840,
+  "note": "Fast build #29 (adult), Dec 13, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 1 used (no regeneration needed). Horizon sat at row ~588 of 1120, below the exact middle; corrected BEFORE upscale with a smooth monotonic latitude remap (horizon row 588 -> 560 exact middle, slope 1.0 at the horizon, sky compressed gently, water stretched gently; no content added or removed). Seam: join column step 8.01 vs 3.01 interior median on the raw generation (upper 1.91 vs 0.18, middle 7.24 vs 3.06, lower 14.85 vs 5.06); rolled-join eyeball showed a faint vertical line in the SKY only — middle/lower reed and water content already continuous across the join. Healed BEFORE upscale: full-width per-row brightness ramp from the smoothed edge-step estimate + raised-cosine mirror blend in sky rows only (48 px half-width, row-weight 1 above y=460 tapering to 0 at y=540, above the horizon). Post-heal join step 6.78 overall — upper 0.00, middle 6.24, lower 14.09 (detailed reed texture at the join; eyeball clean, reeds and water continuous). Rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, no line, no ghost, no symmetry. Final gate-passed PNG: work/twilight-estuary-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX. Centered open: amber reflection path at u_center 0.4997, homeYaw 3.1397 rad."
+ },
+ "pillars": [
+  "sleep"
+ ],
+ "pulse": {
+  "depth": 0.14,
+  "rate": 0.033,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-1CR2-AWA4-4RAT-IU54-E9HW-KLB5-Q42R-MFD7-HJ2V-RDKP-D65V-P99J-82D8-52MM-TEOS-B5NW",
+ "seed_status": "Assigned Dec 13, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "twilight estuary",
+ "shipped_date": "2026-12-13",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The soft hiss of evening air through estuary reeds over glass-still water is the scene signature and the loudest designed layer: a reed-hiss texture (band centered 1320 Hz, Q 2.6, level 0.17) breathing at the slow 0.033 pulse rate over a brown still-water depth bed (level 0.20, lowpass 170 Hz), a pink dusk-air bed (0.18, lowpass 460 Hz), and a grey reed-tip whisper (0.016, lowpass 2400 Hz). A lower water-body texture (410 Hz, level 0.055) sits under the hiss like the shallow water itself. A warm two-note drone (63.10 Hz + 94.65 Hz) sits far underneath. Events are the estuary settling, sparse: leaf_drip (7) drops falling from reed stems, faint crickets (5) far off, and rare slow wind_gust (3) swaying the reeds. No waves, no swell, no rain, no birds, no sudden onsets — an enclosed Sleep hush. Versus Blue Hour Tide and Moonrise Ocean, the open-water worlds: this is an enclosed reed estuary with glass-still water, not open ocean — signature is reed hiss at 1320 Hz, not low swell wash (420/300 Hz), events are drips/crickets/reed sway, not swell_wash/deep_swell, space is open_meadow decay 3.8/wet 0.18, not open_ocean 5.2-6.4, and there is no moon hero. Versus Willow Marsh, the other reed world: twilight still water vs marsh shade — signature 1320 Hz Q 2.6 vs 860 Hz Q 2.0, events leaf_drip(7)+crickets(5)+wind_gust(3) vs leaf_drip(18)+crickets(6), drone root 63.10 vs 77.78 Hz, beds LP170/460/2400 grey vs LP190/520/3000 white, pulse 0.033/0.14 vs 0.035/0.15, space decay 3.8/wet 0.18 vs 4.4/0.22, fade-in 46 s vs 50 s, second texture 410 vs 2050 Hz. Versus Alpine Lake: enclosed twilight estuary vs open mountain lake — signature 1320 vs 740 Hz, no swell_wash/dawn birds, drone 63.10 vs 84.15 Hz, fade 46 vs 38 s."
+  ],
+  [
+   "distinct_from_alpine_lake",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 740 Hz Q 2.2 level 0.18. (2) Drone root 63.10/94.65 Hz vs 84.15/126.23 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900. (5) Pulse 0.033/0.14 vs 0.062/0.1. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 4.2/wet 0.19. (7) Fade-in 46 s vs 38 s. (8) Second texture 410 Hz level 0.055 vs 2350 Hz level 0.045. (9) Macro arc 68 min steady vs 48 min steady. (10) Series twilight estuary vs alpine lake."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 1450 Hz Q 2 level 0.15. (2) Drone root 63.10/94.65 Hz vs 102.0/153.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.033/0.14 vs 0.11/0.13. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 3.0/wet 0.12. (7) Fade-in 46 s vs 20 s. (8) Second texture 410 Hz level 0.055 vs 340 Hz level 0.06. (9) Macro arc 68 min steady vs 45 min steady. (10) Series twilight estuary vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 63.10/94.65 Hz vs 103.83/155.56 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.033/0.14 vs 0.07/0.12. (6) Space open_meadow decay 3.8/wet 0.18 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 46 s vs 35 s. (8) Second texture 410 Hz level 0.055 vs 480 Hz level 0.06. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 420 Hz Q 4 level 0.16. (2) Drone root 63.10/94.65 Hz vs 73.42/110.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs swell_wash(18) + deep_swell(6). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.033/0.14 vs 0.04/0.18. (6) Space open_meadow decay 3.8/wet 0.18 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 46 s vs 40 s. (8) Second texture 410 Hz level 0.055 vs 180 Hz level 0.1. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs open ocean."
+  ],
+  [
+   "distinct_from_budapest_parliament_at_night",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 460 Hz Q 1.3 level 0.2. (2) Drone root 63.10/94.65 Hz vs 71.84/107.76 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs swell_wash(14) + deep_swell(3) + wind_gust(4). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.185/LP520, brown 0.175/LP190, grey 0.014/LP2600. (5) Pulse 0.033/0.14 vs 0.037/0.11. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 3.4/wet 0.17. (7) Fade-in 46 s vs 48 s. (8) Second texture 410 Hz level 0.055 vs 1350 Hz level 0.038. (9) Macro arc 68 min steady vs 70 min steady. (10) Series twilight estuary vs budapest parliament at night."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 63.10/94.65 Hz vs 261.63/392.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(10). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.033/0.14 vs 0.06/0.08. (6) Space open_meadow decay 3.8/wet 0.18 vs garden decay 1.8/wet 0.12. (7) Fade-in 46 s vs 25 s. (8) Second texture 410 Hz level 0.055 vs 1250 Hz level 0.07. (9) Macro arc 68 min steady vs 25 min loop. (10) Series twilight estuary vs cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 63.10/94.65 Hz vs 233.08/349.23 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(6). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.033/0.14 vs 0.04/0.06. (6) Space open_meadow decay 3.8/wet 0.18 vs garden decay 2.1/wet 0.1. (7) Fade-in 46 s vs 28 s. (8) Second texture 410 Hz level 0.055 vs 760 Hz level 0.06. (9) Macro arc 68 min steady vs 25 min loop. (10) Series twilight estuary vs clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 520 Hz Q 10 level 0.1. (2) Drone root 63.10/94.65 Hz vs 196.0/294.0/392.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.033/0.14 vs 0.1/0.15. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 2.0/wet 0.12. (7) Fade-in 46 s vs 26 s. (8) Second texture 410 Hz level 0.055 vs 1500 Hz level 0.055. (9) Macro arc 68 min steady vs 34 min deepening. (10) Series twilight estuary vs junior."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 63.10/94.65 Hz vs 94.5/141.75 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.033/0.14 vs 0.095/0.11. (6) Space open_meadow decay 3.8/wet 0.18 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 46 s vs 32 s. (8) Second texture 410 Hz level 0.055 vs 640 Hz level 0.05. (9) Macro arc 68 min steady vs 50 min steady. (10) Series twilight estuary vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 4300 Hz Q 6 level 0.14. (2) Drone root 63.10/94.65 Hz vs 196.0/293.66 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(8). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.033/0.14 vs 0.05/0.1. (6) Space open_meadow decay 3.8/wet 0.18 vs garden decay 2.4/wet 0.14. (7) Fade-in 46 s vs 30 s. (8) Second texture 410 Hz level 0.055 vs 1100 Hz level 0.08. (9) Macro arc 68 min steady vs 25 min landing. (10) Series twilight estuary vs backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 5200 Hz Q 5 level 0.14. (2) Drone root 63.10/94.65 Hz vs 116.54/174.61 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaf_drip(9). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.033/0.14 vs 0.085/0.09. (6) Space open_meadow decay 3.8/wet 0.18 vs open_field decay 2.6/wet 0.1. (7) Fade-in 46 s vs 28 s. (8) Second texture 410 Hz level 0.055 vs 260 Hz level 0.05. (9) Macro arc 68 min steady vs 50 min steady. (10) Series twilight estuary vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_homestead",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 290 Hz Q 9 level 0.2. (2) Drone root 63.10/94.65 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.033/0.14 vs 0.09/0.24. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 3.1/wet 0.26. (7) Fade-in 46 s vs 34 s. (8) Second texture 410 Hz level 0.055 vs 760 Hz level 0.12. (9) Macro arc 68 min steady vs 75 min deepening. (10) Series twilight estuary vs cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 1750 Hz Q 6 level 0.16. (2) Drone root 63.10/94.65 Hz vs 88.0/174.08 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.033/0.14 vs 0.09/0.18. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 4.8/wet 0.3. (7) Fade-in 46 s vs 25 s. (8) Second texture 410 Hz level 0.055 vs 5200 Hz level 0.11. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs jungle gorge."
+  ],
+  [
+   "distinct_from_juniper_hollow",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 2350 Hz Q 2.2 level 0.16. (2) Drone root 63.10/94.65 Hz vs 69.3/103.95 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(11) + dawn_bird_sparse(4) + wind_gust(5). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.19/LP780, brown 0.17/LP260, grey 0.022/LP3200. (5) Pulse 0.033/0.14 vs 0.075/0.1. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 2.9/wet 0.13. (7) Fade-in 46 s vs 24 s. (8) Second texture 410 Hz level 0.055 vs 720 Hz level 0.05. (9) Macro arc 68 min steady vs 55 min steady. (10) Series twilight estuary vs juniper hollow."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 63.10/94.65 Hz vs 220.0/330.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(5). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.033/0.14 vs 0.035/0.05. (6) Space open_meadow decay 3.8/wet 0.18 vs garden decay 1.95/wet 0.09. (7) Fade-in 46 s vs 32 s. (8) Second texture 410 Hz level 0.055 vs 540 Hz level 0.05. (9) Macro arc 68 min steady vs 25 min landing. (10) Series twilight estuary vs lantern path."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 620 Hz Q 2 level 0.13. (2) Drone root 63.10/94.65 Hz vs 90.0/135.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.033/0.14 vs 0.15/0.1. (6) Space open_meadow decay 3.8/wet 0.18 vs open_field decay 3.4/wet 0.14. (7) Fade-in 46 s vs 25 s. (8) Second texture 410 Hz level 0.055 vs 210 Hz level 0.05. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs lavender fields."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 980 Hz Q 3 level 0.13. (2) Drone root 63.10/94.65 Hz vs 65.41/98.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(12) + crickets(8). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.033/0.14 vs 0.055/0.09. (6) Space open_meadow decay 3.8/wet 0.18 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 46 s vs 45 s. (8) Second texture 410 Hz level 0.055 vs 3600 Hz level 0.05. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs moonlit meadow."
+  ],
+  [
+   "distinct_from_moonrise_ocean",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 300 Hz Q 1.6 level 0.17. (2) Drone root 63.10/94.65 Hz vs 61.74/92.5 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs swell_wash(9) + deep_swell(4). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400. (5) Pulse 0.033/0.14 vs 0.028/0.12. (6) Space open_meadow decay 3.8/wet 0.18 vs open_ocean decay 6.4/wet 0.24. (7) Fade-in 46 s vs 55 s. (8) Second texture 410 Hz level 0.055 vs 1150 Hz level 0.04. (9) Macro arc 68 min steady vs 75 min steady. (10) Series twilight estuary vs moonrise ocean."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 63.10/94.65 Hz vs 92.5/138.59 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.033/0.14 vs 0.065/0.1. (6) Space open_meadow decay 3.8/wet 0.18 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 46 s vs 32 s. (8) Second texture 410 Hz level 0.055 vs 640 Hz level 0.06. (9) Macro arc 68 min steady vs 55 min steady. (10) Series twilight estuary vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_pelican_pond",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 540 Hz Q 1.5 level 0.19. (2) Drone root 63.10/94.65 Hz vs 66.74/100.11 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaves_rustle(9) + swell_wash(6) + leaf_drip(7). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100. (5) Pulse 0.033/0.14 vs 0.031/0.09. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 3.1/wet 0.15. (7) Fade-in 46 s vs 44 s. (8) Second texture 410 Hz level 0.055 vs 1850 Hz level 0.045. (9) Macro arc 68 min steady vs 65 min steady. (10) Series twilight estuary vs pelican pond."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 63.10/94.65 Hz vs 82.41/123.47 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaf_drip(26) + stream_babble(8). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.033/0.14 vs 0.03/0.08. (6) Space open_meadow decay 3.8/wet 0.18 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 46 s vs 30 s. (8) Second texture 410 Hz level 0.055 vs 950 Hz level 0.07. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs forest rain."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 1250 Hz Q 5 level 0.14. (2) Drone root 63.10/94.65 Hz vs 98.0/147.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.033/0.14 vs 0.05/0.11. (6) Space open_meadow decay 3.8/wet 0.18 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 46 s vs 30 s. (8) Second texture 410 Hz level 0.055 vs 2900 Hz level 0.045. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs old-growth forest."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 63.10/94.65 Hz vs 77.78/116.67 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.033/0.14 vs 0.085/0.09. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 2.6/wet 0.1. (7) Fade-in 46 s vs 28 s. (8) Second texture 410 Hz level 0.055 vs 560 Hz level 0.055. (9) Macro arc 68 min steady vs 50 min steady. (10) Series twilight estuary vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 2650 Hz Q 7 level 0.15. (2) Drone root 63.10/94.65 Hz vs 73.42/110.0 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.033/0.14 vs 0.06/0.22. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 3.4/wet 0.24. (7) Fade-in 46 s vs 30 s. (8) Second texture 410 Hz level 0.055 vs 4300 Hz level 0.1. (9) Macro arc 68 min steady vs 50 min settling. (10) Series twilight estuary vs open plains."
+  ],
+  [
+   "distinct_from_seashell_cove",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 680 Hz Q 1.0 level 0.14. (2) Drone root 63.10/94.65 Hz vs 246.94/370.41 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs swell_wash(7). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.19/LP980, white 0.016/LP2900. (5) Pulse 0.033/0.14 vs 0.042/0.07. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 2.35/wet 0.11. (7) Fade-in 46 s vs 36 s. (8) Second texture 410 Hz level 0.055 vs 1650 Hz level 0.045. (9) Macro arc 68 min steady vs 25 min loop. (10) Series twilight estuary vs seashell cove."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 3800 Hz Q 7 level 0.05. (2) Drone root 63.10/94.65 Hz vs 110.0/164.81 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.033/0.14 vs 0.06/0.14. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 3.8/wet 0.22. (7) Fade-in 46 s vs 25 s. (8) Second texture 410 Hz level 0.055 vs 900 Hz level 0.12. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs winter forest."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 4100 Hz Q 5 level 0.11. (2) Drone root 63.10/94.65 Hz vs 87.31/130.81 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.033/0.14 vs 0.045/0.12. (6) Space open_meadow decay 3.8/wet 0.18 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 46 s vs 35 s. (8) Second texture 410 Hz level 0.055 vs 750 Hz level 0.08. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs night meadow."
+  ],
+  [
+   "distinct_from_velvet_dunes",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 720 Hz Q 1.1 level 0.165. (2) Drone root 63.10/94.65 Hz vs 55.0/82.5 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs wind_gust(6). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs pink 0.19/LP430, brown 0.16/LP105, white 0.014/LP1950. (5) Pulse 0.033/0.14 vs 0.022/0.1. (6) Space open_meadow decay 3.8/wet 0.18 vs open_air decay 5.6/wet 0.16. (7) Fade-in 46 s vs 60 s. (8) Second texture 410 Hz level 0.055 vs 2850 Hz level 0.03. (9) Macro arc 68 min steady vs 80 min steady. (10) Series twilight estuary vs velvet dunes."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: still-water reed hiss band 1320 Hz Q 2.6 level 0.17 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 63.10/94.65 Hz vs 77.78/116.54 Hz. (3) Events leaf_drip(7) + crickets(5) + wind_gust(3) vs leaf_drip(18) + crickets(6). (4) Bed stack brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.033/0.14 vs 0.035/0.15. (6) Space open_meadow decay 3.8/wet 0.18 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 46 s vs 50 s. (8) Second texture 410 Hz level 0.055 vs 2050 Hz level 0.055. (9) Macro arc 68 min steady vs 60 min steady. (10) Series twilight estuary vs willow marsh."
+  ]
+ ],
+ "space": {
+  "damping": 0.38,
+  "decay": 3.8,
+  "distance": 0.54,
+  "reverb_size": "open_meadow",
+  "stereo_width_master": 0.9,
+  "wet": 0.18
+ },
+ "tagline": "Enclosed reed estuary at deep twilight — still water mirroring an amber afterglow under early stars.",
+ "textures": [
+  {
+   "Q": 2.6,
+   "center": 1320,
+   "drift_range": 140,
+   "drift_speed": 0.011,
+   "level": 0.17,
+   "pan": 0.0,
+   "pan_drift": 0.03
+  },
+  {
+   "Q": 1.5,
+   "center": 410,
+   "drift_range": 55,
+   "drift_speed": 0.008,
+   "level": 0.055,
+   "pan": -0.03,
+   "pan_drift": 0.02
+  }
+ ],
+ "viewer_position": "Standing at water level in a calm enclosed estuary at deep twilight — still shallow water and soft reed beds in every direction, deep blue-violet sky and early stars overhead, and one amber afterglow band ahead with its reflection path on the mirror-still water.",
+ "world_name": "Twilight Estuary",
+ "world_seed": 2026121329
+}

@@ -1,0 +1,278 @@
+{
+ "art": "alder-creek-art.webp (flat cover still, center 16:9 crop of pano-alder-creek.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.028,
+   "level": 0.16,
+   "lowpass_cutoff": 620,
+   "slope": 12,
+   "stereo_width": 0.78,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.011,
+   "level": 0.14,
+   "lowpass_cutoff": 210,
+   "slope": 24,
+   "stereo_width": 0.52,
+   "type": "brown",
+   "warmth": 6
+  },
+  {
+   "drift_rate": 0.045,
+   "level": 0.018,
+   "lowpass_cutoff": 5200,
+   "slope": 6,
+   "stereo_width": 0.88,
+   "type": "grey",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #28 (adult), Dec 13, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama, horizon already on the exact middle, healed at the wrap (per-row brightness ramp + narrow 10 px raised-cosine mirror blend; a 32 px blend was rejected for visible mirror symmetry in the canopy), upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A quiet alder forest interior in soft green filtered daylight, where a shallow clear creek winds through mossy banks over smooth stones. Bright alder leaves and ferns stand in every direction, and the creek bends through the foreground with light moving on the water. The sound is the creek itself: clear shallow water babbling over stones, soft rustles in the alder leaves, a rare distant bird, and a low warm drone far underneath like damp earth. Steady and clear-headed, built for study. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.04,
+   "amp_lfo_rate": 0.0045,
+   "base_freq": 79.55,
+   "brightness": 230,
+   "detune_cents": -3,
+   "level": 0.034,
+   "ratio_to_root": 1,
+   "walk_range": 0.32,
+   "walk_speed": 0.0065,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.03,
+   "amp_lfo_rate": 0.005,
+   "base_freq": 119.33,
+   "brightness": 330,
+   "detune_cents": 3,
+   "level": 0.019,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.26,
+   "walk_speed": 0.0055,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 18,
+   "intensity_max": 0.02,
+   "intensity_min": 0.008,
+   "reverb_send": 0.2,
+   "stereo_spread": 0.7,
+   "type": "creek_burble"
+  },
+  {
+   "density": 9,
+   "intensity_max": 0.02,
+   "intensity_min": 0.008,
+   "reverb_send": 0.16,
+   "stereo_spread": 0.78,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 3,
+   "intensity_max": 0.013,
+   "intensity_min": 0.005,
+   "reverb_send": 0.24,
+   "stereo_spread": 0.6,
+   "type": "dawn_bird_sparse"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — shallow creek babble texture, forest-air beds and a warm low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 52,
+  "brightness_drift": 0.022,
+  "event_density_drift": 0.04,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 27,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "alder",
+  "creek",
+  "study"
+ ],
+ "panorama": {
+  "file": "pano-alder-creek.webp",
+  "height": 3840,
+  "note": "Fast build #28 (adult), Dec 13, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 1 used (no regeneration needed). Horizon already on the exact middle (bright-canopy fraction 0.139 at row 500, 0.050 at 540, 0.035 at 560); no latitude remap. Seam: raw join column step 31.93 vs 13.20 interior median (upper 50.89 vs 15.10, middle 28.70 vs 15.78, lower 16.25 vs 8.48) — dense leaf/fern detail at the join; left edge ran ~15 brighter than right in upper/middle bands. Healed BEFORE upscale: full-width per-row brightness ramp from the smoothed edge-step estimate + narrow raised-cosine mirror blend (10 px half-width). A 32 px mirror blend was REJECTED: post-blend join 0.00 but the eyeball showed visible mirror symmetry in the canopy branches. Final heal post-blend join step 0.00 in all bands (interior medians upper 15.09, middle 15.77, lower 8.44); rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, no line, no ghost, no symmetry. Final gate-passed PNG: work/alder-creek-final.png, 2240x1120. The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX. Centered open: creek bend with light on water at u_center 0.5836, homeYaw 3.6670 rad."
+ },
+ "pillars": [
+  "study"
+ ],
+ "pulse": {
+  "depth": 0.09,
+  "rate": 0.058,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-VK1C-9IF0-DGE2-QK6E-B1BK-N9R0-CKFJ-40N2-RNQF-CU5A-VCOK-Q9RS-VMEJ-T9X1-KH3J-NR53",
+ "seed_status": "Assigned Dec 13, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "alder creek",
+ "shipped_date": "2026-12-13",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The shallow creek babbling over smooth stones is the scene signature and the loudest designed layer: a bright water-babble texture (band centered 1180 Hz, Q 1.9, level 0.17) breathing at the 0.058 pulse rate over a pink forest-air bed (level 0.16, lowpass 620 Hz), a brown damp-earth bed (0.14, lowpass 210 Hz), and a grey water-sparkle whisper (0.018, lowpass 5200 Hz). A high alder-leaf shimmer (3900 Hz, level 0.035) sits above the babble like light through leaves. A warm two-note drone (79.55 Hz + 119.33 Hz) sits far underneath. Events are the creek bank itself, sparse: creek_burble (18), leaves_rustle (9), and rarer dawn_bird_sparse (3) far off. No rain, no crickets, no wind gusts, no sudden onsets — a steady Study room tone. Versus Redwood Cathedral, the other creek world: bright shallow alder creek in daylight, not a dark redwood grove — signature broader (1180 Hz Q 1.9 vs 1250 Hz Q 5), beds lighter (LP620/210/5200 grey vs LP480/220/3600 white), events burble+rustle+bird (18+9+3 vs burble 30 + bird 4 + wind 12), drone root lower (79.55 vs 98.00 Hz), pulse slightly faster (0.058 vs 0.050), fade-in shorter (27 s vs 30 s), space closer (tall_forest decay 3.6/wet 0.21 vs 4.6/0.26), second texture 3900 vs 2900 Hz. Versus Pinewood Rain: no rain at all — creek babble leads where rain hiss led, events creek_burble(18)+leaves_rustle(9)+dawn_bird_sparse(3) vs leaf_drip(26)+stream_babble(8)."
+  ],
+  [
+   "distinct_from_alpine_lake",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 740 Hz Q 2.2 level 0.18. (2) Drone root 79.55/119.33 Hz vs 84.15/126.23 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900. (5) Pulse 0.058/0.09 vs 0.062/0.1. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 4.2/wet 0.19. (7) Fade-in 27 s vs 38 s. (8) Second texture 3900 Hz level 0.035 vs 2350 Hz level 0.045. (9) Macro arc 52 min steady vs 48 min steady. (10) Series alder creek vs alpine lake."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 1450 Hz Q 2 level 0.15. (2) Drone root 79.55/119.33 Hz vs 102.0/153.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.058/0.09 vs 0.11/0.13. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 3.0/wet 0.12. (7) Fade-in 27 s vs 20 s. (8) Second texture 3900 Hz level 0.035 vs 340 Hz level 0.06. (9) Macro arc 52 min steady vs 45 min steady. (10) Series alder creek vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 79.55/119.33 Hz vs 103.83/155.56 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.058/0.09 vs 0.07/0.12. (6) Space tall_forest decay 3.6/wet 0.21 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 27 s vs 35 s. (8) Second texture 3900 Hz level 0.035 vs 480 Hz level 0.06. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 420 Hz Q 4 level 0.16. (2) Drone root 79.55/119.33 Hz vs 73.42/110.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs swell_wash(18) + deep_swell(6). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.058/0.09 vs 0.04/0.18. (6) Space tall_forest decay 3.6/wet 0.21 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 27 s vs 40 s. (8) Second texture 3900 Hz level 0.035 vs 180 Hz level 0.1. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs open ocean."
+  ],
+  [
+   "distinct_from_budapest_parliament_at_night",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 460 Hz Q 1.3 level 0.2. (2) Drone root 79.55/119.33 Hz vs 71.84/107.76 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs swell_wash(14) + deep_swell(3) + wind_gust(4). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.185/LP520, brown 0.175/LP190, grey 0.014/LP2600. (5) Pulse 0.058/0.09 vs 0.037/0.11. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 3.4/wet 0.17. (7) Fade-in 27 s vs 48 s. (8) Second texture 3900 Hz level 0.035 vs 1350 Hz level 0.038. (9) Macro arc 52 min steady vs 70 min steady. (10) Series alder creek vs budapest parliament at night."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 79.55/119.33 Hz vs 261.63/392.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(10). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.058/0.09 vs 0.06/0.08. (6) Space tall_forest decay 3.6/wet 0.21 vs garden decay 1.8/wet 0.12. (7) Fade-in 27 s vs 25 s. (8) Second texture 3900 Hz level 0.035 vs 1250 Hz level 0.07. (9) Macro arc 52 min steady vs 25 min loop. (10) Series alder creek vs cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 79.55/119.33 Hz vs 233.08/349.23 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(6). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.058/0.09 vs 0.04/0.06. (6) Space tall_forest decay 3.6/wet 0.21 vs garden decay 2.1/wet 0.1. (7) Fade-in 27 s vs 28 s. (8) Second texture 3900 Hz level 0.035 vs 760 Hz level 0.06. (9) Macro arc 52 min steady vs 25 min loop. (10) Series alder creek vs clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 520 Hz Q 10 level 0.1. (2) Drone root 79.55/119.33 Hz vs 196.0/294.0/392.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.058/0.09 vs 0.1/0.15. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 2.0/wet 0.12. (7) Fade-in 27 s vs 26 s. (8) Second texture 3900 Hz level 0.035 vs 1500 Hz level 0.055. (9) Macro arc 52 min steady vs 34 min deepening. (10) Series alder creek vs junior."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 79.55/119.33 Hz vs 94.5/141.75 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.058/0.09 vs 0.095/0.11. (6) Space tall_forest decay 3.6/wet 0.21 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 27 s vs 32 s. (8) Second texture 3900 Hz level 0.035 vs 640 Hz level 0.05. (9) Macro arc 52 min steady vs 50 min steady. (10) Series alder creek vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 4300 Hz Q 6 level 0.14. (2) Drone root 79.55/119.33 Hz vs 196.0/293.66 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(8). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.058/0.09 vs 0.05/0.1. (6) Space tall_forest decay 3.6/wet 0.21 vs garden decay 2.4/wet 0.14. (7) Fade-in 27 s vs 30 s. (8) Second texture 3900 Hz level 0.035 vs 1100 Hz level 0.08. (9) Macro arc 52 min steady vs 25 min landing. (10) Series alder creek vs backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 5200 Hz Q 5 level 0.14. (2) Drone root 79.55/119.33 Hz vs 116.54/174.61 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaf_drip(9). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.058/0.09 vs 0.085/0.09. (6) Space tall_forest decay 3.6/wet 0.21 vs open_field decay 2.6/wet 0.1. (7) Fade-in 27 s vs 28 s. (8) Second texture 3900 Hz level 0.035 vs 260 Hz level 0.05. (9) Macro arc 52 min steady vs 50 min steady. (10) Series alder creek vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_homestead",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 290 Hz Q 9 level 0.2. (2) Drone root 79.55/119.33 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.058/0.09 vs 0.09/0.24. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 3.1/wet 0.26. (7) Fade-in 27 s vs 34 s. (8) Second texture 3900 Hz level 0.035 vs 760 Hz level 0.12. (9) Macro arc 52 min steady vs 75 min deepening. (10) Series alder creek vs cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 1750 Hz Q 6 level 0.16. (2) Drone root 79.55/119.33 Hz vs 88.0/174.08 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.058/0.09 vs 0.09/0.18. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 4.8/wet 0.3. (7) Fade-in 27 s vs 25 s. (8) Second texture 3900 Hz level 0.035 vs 5200 Hz level 0.11. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs jungle gorge."
+  ],
+  [
+   "distinct_from_juniper_hollow",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 2350 Hz Q 2.2 level 0.16. (2) Drone root 79.55/119.33 Hz vs 69.3/103.95 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(11) + dawn_bird_sparse(4) + wind_gust(5). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.19/LP780, brown 0.17/LP260, grey 0.022/LP3200. (5) Pulse 0.058/0.09 vs 0.075/0.1. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 2.9/wet 0.13. (7) Fade-in 27 s vs 24 s. (8) Second texture 3900 Hz level 0.035 vs 720 Hz level 0.05. (9) Macro arc 52 min steady vs 55 min steady. (10) Series alder creek vs juniper hollow."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 79.55/119.33 Hz vs 220.0/330.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(5). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.058/0.09 vs 0.035/0.05. (6) Space tall_forest decay 3.6/wet 0.21 vs garden decay 1.95/wet 0.09. (7) Fade-in 27 s vs 32 s. (8) Second texture 3900 Hz level 0.035 vs 540 Hz level 0.05. (9) Macro arc 52 min steady vs 25 min landing. (10) Series alder creek vs lantern path."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 620 Hz Q 2 level 0.13. (2) Drone root 79.55/119.33 Hz vs 90.0/135.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.058/0.09 vs 0.15/0.1. (6) Space tall_forest decay 3.6/wet 0.21 vs open_field decay 3.4/wet 0.14. (7) Fade-in 27 s vs 25 s. (8) Second texture 3900 Hz level 0.035 vs 210 Hz level 0.05. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs lavender fields."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 980 Hz Q 3 level 0.13. (2) Drone root 79.55/119.33 Hz vs 65.41/98.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(12) + crickets(8). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.058/0.09 vs 0.055/0.09. (6) Space tall_forest decay 3.6/wet 0.21 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 27 s vs 45 s. (8) Second texture 3900 Hz level 0.035 vs 3600 Hz level 0.05. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs moonlit meadow."
+  ],
+  [
+   "distinct_from_moonrise_ocean",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 300 Hz Q 1.6 level 0.17. (2) Drone root 79.55/119.33 Hz vs 61.74/92.5 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs swell_wash(9) + deep_swell(4). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400. (5) Pulse 0.058/0.09 vs 0.028/0.12. (6) Space tall_forest decay 3.6/wet 0.21 vs open_ocean decay 6.4/wet 0.24. (7) Fade-in 27 s vs 55 s. (8) Second texture 3900 Hz level 0.035 vs 1150 Hz level 0.04. (9) Macro arc 52 min steady vs 75 min steady. (10) Series alder creek vs moonrise ocean."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 79.55/119.33 Hz vs 92.5/138.59 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.058/0.09 vs 0.065/0.1. (6) Space tall_forest decay 3.6/wet 0.21 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 27 s vs 32 s. (8) Second texture 3900 Hz level 0.035 vs 640 Hz level 0.06. (9) Macro arc 52 min steady vs 55 min steady. (10) Series alder creek vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_pelican_pond",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 540 Hz Q 1.5 level 0.19. (2) Drone root 79.55/119.33 Hz vs 66.74/100.11 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaves_rustle(9) + swell_wash(6) + leaf_drip(7). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100. (5) Pulse 0.058/0.09 vs 0.031/0.09. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 3.1/wet 0.15. (7) Fade-in 27 s vs 44 s. (8) Second texture 3900 Hz level 0.035 vs 1850 Hz level 0.045. (9) Macro arc 52 min steady vs 65 min steady. (10) Series alder creek vs pelican pond."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 79.55/119.33 Hz vs 82.41/123.47 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaf_drip(26) + stream_babble(8). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.058/0.09 vs 0.03/0.08. (6) Space tall_forest decay 3.6/wet 0.21 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 27 s vs 30 s. (8) Second texture 3900 Hz level 0.035 vs 950 Hz level 0.07. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs forest rain."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 1250 Hz Q 5 level 0.14. (2) Drone root 79.55/119.33 Hz vs 98.0/147.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.058/0.09 vs 0.05/0.11. (6) Space tall_forest decay 3.6/wet 0.21 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 27 s vs 30 s. (8) Second texture 3900 Hz level 0.035 vs 2900 Hz level 0.045. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs old-growth forest."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 79.55/119.33 Hz vs 77.78/116.67 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.058/0.09 vs 0.085/0.09. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 2.6/wet 0.1. (7) Fade-in 27 s vs 28 s. (8) Second texture 3900 Hz level 0.035 vs 560 Hz level 0.055. (9) Macro arc 52 min steady vs 50 min steady. (10) Series alder creek vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 2650 Hz Q 7 level 0.15. (2) Drone root 79.55/119.33 Hz vs 73.42/110.0 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.058/0.09 vs 0.06/0.22. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 3.4/wet 0.24. (7) Fade-in 27 s vs 30 s. (8) Second texture 3900 Hz level 0.035 vs 4300 Hz level 0.1. (9) Macro arc 52 min steady vs 50 min settling. (10) Series alder creek vs open plains."
+  ],
+  [
+   "distinct_from_seashell_cove",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 680 Hz Q 1.0 level 0.14. (2) Drone root 79.55/119.33 Hz vs 246.94/370.41 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs swell_wash(7). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.19/LP980, white 0.016/LP2900. (5) Pulse 0.058/0.09 vs 0.042/0.07. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 2.35/wet 0.11. (7) Fade-in 27 s vs 36 s. (8) Second texture 3900 Hz level 0.035 vs 1650 Hz level 0.045. (9) Macro arc 52 min steady vs 25 min loop. (10) Series alder creek vs seashell cove."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 3800 Hz Q 7 level 0.05. (2) Drone root 79.55/119.33 Hz vs 110.0/164.81 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.058/0.09 vs 0.06/0.14. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 3.8/wet 0.22. (7) Fade-in 27 s vs 25 s. (8) Second texture 3900 Hz level 0.035 vs 900 Hz level 0.12. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs winter forest."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 4100 Hz Q 5 level 0.11. (2) Drone root 79.55/119.33 Hz vs 87.31/130.81 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.058/0.09 vs 0.045/0.12. (6) Space tall_forest decay 3.6/wet 0.21 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 27 s vs 35 s. (8) Second texture 3900 Hz level 0.035 vs 750 Hz level 0.08. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs night meadow."
+  ],
+  [
+   "distinct_from_velvet_dunes",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 720 Hz Q 1.1 level 0.165. (2) Drone root 79.55/119.33 Hz vs 55.0/82.5 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs wind_gust(6). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs pink 0.19/LP430, brown 0.16/LP105, white 0.014/LP1950. (5) Pulse 0.058/0.09 vs 0.022/0.1. (6) Space tall_forest decay 3.6/wet 0.21 vs open_air decay 5.6/wet 0.16. (7) Fade-in 27 s vs 60 s. (8) Second texture 3900 Hz level 0.035 vs 2850 Hz level 0.03. (9) Macro arc 52 min steady vs 80 min steady. (10) Series alder creek vs velvet dunes."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(1) Signature: shallow creek babble band 1180 Hz Q 1.9 level 0.17 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 79.55/119.33 Hz vs 77.78/116.54 Hz. (3) Events creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3) vs leaf_drip(18) + crickets(6). (4) Bed stack pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.058/0.09 vs 0.035/0.15. (6) Space tall_forest decay 3.6/wet 0.21 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 27 s vs 50 s. (8) Second texture 3900 Hz level 0.035 vs 2050 Hz level 0.055. (9) Macro arc 52 min steady vs 60 min steady. (10) Series alder creek vs willow marsh."
+  ]
+ ],
+ "space": {
+  "damping": 0.44,
+  "decay": 3.6,
+  "distance": 0.44,
+  "reverb_size": "tall_forest",
+  "stereo_width_master": 0.85,
+  "wet": 0.21
+ },
+ "tagline": "Bright alder forest with a shallow clear creek over smooth stones — soft green daylight and moving water in every direction.",
+ "textures": [
+  {
+   "Q": 1.9,
+   "center": 1180,
+   "drift_range": 170,
+   "drift_speed": 0.017,
+   "level": 0.17,
+   "pan": 0.0,
+   "pan_drift": 0.045
+  },
+  {
+   "Q": 2.8,
+   "center": 3900,
+   "drift_range": 220,
+   "drift_speed": 0.021,
+   "level": 0.035,
+   "pan": -0.04,
+   "pan_drift": 0.05
+  }
+ ],
+ "viewer_position": "Standing on a mossy bank in a quiet alder forest in soft green filtered daylight — bright alder leaves and ferns in every direction, a shallow clear creek winding over smooth stones at your feet, its bend catching the light ahead.",
+ "world_name": "Alder Creek",
+ "world_seed": 2026121328
+}
