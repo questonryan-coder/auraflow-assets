@@ -1,0 +1,347 @@
+{
+ "art": "cedar-hollow-art.webp (flat cover still, center 16:9 crop of pano-cedar-hollow.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.026,
+   "level": 0.175,
+   "lowpass_cutoff": 560,
+   "slope": 12,
+   "stereo_width": 0.72,
+   "type": "pink",
+   "warmth": 3
+  },
+  {
+   "drift_rate": 0.013,
+   "level": 0.155,
+   "lowpass_cutoff": 155,
+   "slope": 24,
+   "stereo_width": 0.54,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.047,
+   "level": 0.02,
+   "lowpass_cutoff": 2900,
+   "slope": 6,
+   "stereo_width": 0.84,
+   "type": "grey",
+   "warmth": 1
+  }
+ ],
+ "conversion": "Fast build #44 (adult), Dec 18, 2026 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama, wrap seam CLEAN on the rolled-join eyeball at all three bands (original edges kept, no heal), no latitude remap (forest interior, trunks vertical and parallel, ground plane level in every sector), upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "Inside a quiet cedar hollow — tall straight cedar trunks with reddish bark rising in every direction, a soft fern floor underfoot, and gentle daylight filtering down through the canopy. The sound is the hollow itself: leaves and fern fronds stirring in a slow forest breeze, soft gusts moving through the high branches, and a rare distant bird. Sheltered, green and steady, built for focus. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.042,
+   "amp_lfo_rate": 0.0034,
+   "base_freq": 76.5,
+   "brightness": 200,
+   "detune_cents": -2,
+   "level": 0.032,
+   "ratio_to_root": 1,
+   "walk_range": 0.26,
+   "walk_speed": 0.006,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.028,
+   "amp_lfo_rate": 0.0048,
+   "base_freq": 114.75,
+   "brightness": 285,
+   "detune_cents": 2,
+   "level": 0.017,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.21,
+   "walk_speed": 0.0052,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 18,
+   "intensity_max": 0.019,
+   "intensity_min": 0.008,
+   "reverb_send": 0.16,
+   "stereo_spread": 0.8,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 9,
+   "intensity_max": 0.024,
+   "intensity_min": 0.009,
+   "reverb_send": 0.15,
+   "stereo_spread": 0.82,
+   "type": "wind_gust"
+  },
+  {
+   "density": 3,
+   "intensity_max": 0.014,
+   "intensity_min": 0.006,
+   "reverb_send": 0.18,
+   "stereo_spread": 0.7,
+   "type": "dawn_bird_sparse"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — cedar-canopy leaf texture, forest beds and a low warm drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 51,
+  "brightness_drift": 0.028,
+  "event_density_drift": 0.05,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 26,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "cedar",
+  "hollow",
+  "forest-interior",
+  "focus"
+ ],
+ "panorama": {
+  "file": "pano-cedar-hollow.webp",
+  "height": 3840,
+  "note": "Fast build #44 (adult), Dec 18, 2026. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 1 used (no regeneration needed). Forest interior: no sky horizon line to remap — trunks vertical and parallel and the fern ground plane level in all 12 presence sectors, so NO latitude remap was applied. Seam: join column step 31.21 vs 16.45 interior median (upper 43.88 vs 21.70, middle 24.34 vs 15.04, lower 25.44 vs 12.59) — the number is elevated only because dense cedar/fern texture is high-frequency everywhere; the 8-column edge means match closely at every band (upper 134.0/143.1/117.4 vs 137.2/146.5/126.0; middle 83.4/90.1/50.9 vs 77.6/81.6/45.1; lower 72.5/80.6/37.6 vs 73.5/77.0/36.2), so there is no tonal step. Rolled-join eyeball CLEAN at upper/middle/lower bands at native contrast, including 2x join zooms — no visible line, brightness step, geometry break, ghost or mirror symmetry; trunks and fern texture run continuous through the join. Original edges kept (never heal a clean join); NO heal applied. Final gate-passed PNG: work/cedar-hollow-final.png, 2240x1120 (md5 in BUILD-RECORD.md). The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX. Centered open: hero composition (large foreground cedar trunk with a dappled light pool on the fern floor) at u_center 0.5643, homeYaw 3.5455 rad."
+ },
+ "pillars": [
+  "focus"
+ ],
+ "pulse": {
+  "depth": 0.12,
+  "rate": 0.088,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-2S4A-4B53-CA2A-18NO-G6HR-KESS-HSXC-T9B0-KPEI-L0V2-PZP0-GQSX-69EK-L1HX-VHI0-Q5SR",
+ "seed_status": "Assigned Dec 18, 2026 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula; verified identical to the centrally supplied code). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "cedar hollow",
+ "shipped_date": "2026-12-18",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "Wind moving through cedar canopy and fern fronds is the scene signature and the loudest designed layer: a forest leaf-rustle texture (band centered 1850 Hz, Q 1.9, level 0.182) breathing at the 0.088 pulse rate over a pink sheltered-forest air bed (level 0.175, lowpass 560 Hz), a brown forest-floor bed (0.155, lowpass 155 Hz), and a grey canopy-whisper bed (0.02, lowpass 2900 Hz). A lower trunk-and-hollow air texture (460 Hz, level 0.055) sits under it like air moving between the trunks. A low two-note drone (76.50 Hz + 114.75 Hz) sits far underneath. Events are the hollow itself: leaves_rustle (18) as canopy and ferns stir, slow wind_gust (9) through the high branches, and dawn_bird_sparse (3), rare and distant — no water, no rain, no crickets, no sudden onsets; a sheltered steady Focus room tone. Versus the other tall_forest worlds (Redwood Cathedral, Eucalyptus Hollow, Oakwood Clearing, Aspen Grove, Birchwood Light): this is a cedar hollow — signature 1850 Hz Q 1.9 level 0.182 sits between oakwood's 1580 and juniper's 2350 and apart from redwood 1250 / eucalyptus 2750 / aspen 3200 / birchwood 2950, drone root 76.50 Hz is the lowest forest root, events rustle+gust+sparse bird 18+9+3 with no creek, drips or dense bird layer, space tall_forest decay 4.3/wet 0.22, pulse 0.088, fade-in 26 s, second texture 460 Hz."
+  ],
+  [
+   "distinct_from_alder_creek",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1180 Hz Q 1.9 level 0.17. (2) Drone root 76.50/114.75 Hz vs 79.55/119.33 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200. (5) Pulse 0.088/0.12 vs 0.058/0.09. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 3.6/wet 0.21. (7) Fade-in 26 s vs 27 s. (8) Second texture 460 Hz level 0.055 vs 3900 Hz level 0.035. (9) Macro arc 51 min steady vs 52 min steady. (10) Series cedar hollow vs alder creek."
+  ],
+  [
+   "distinct_from_alpine_lake",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 740 Hz Q 2.2 level 0.18. (2) Drone root 76.50/114.75 Hz vs 84.15/126.23 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900. (5) Pulse 0.088/0.12 vs 0.062/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 4.2/wet 0.19. (7) Fade-in 26 s vs 38 s. (8) Second texture 460 Hz level 0.055 vs 2350 Hz level 0.045. (9) Macro arc 51 min steady vs 48 min steady. (10) Series cedar hollow vs alpine lake."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1450 Hz Q 2 level 0.15. (2) Drone root 76.50/114.75 Hz vs 102.0/153.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.088/0.12 vs 0.11/0.13. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 3.0/wet 0.12. (7) Fade-in 26 s vs 20 s. (8) Second texture 460 Hz level 0.055 vs 340 Hz level 0.06. (9) Macro arc 51 min steady vs 45 min steady. (10) Series cedar hollow vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 76.50/114.75 Hz vs 103.83/155.56 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.088/0.12 vs 0.07/0.12. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 26 s vs 35 s. (8) Second texture 460 Hz level 0.055 vs 480 Hz level 0.06. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_birchwood_light",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2950 Hz Q 2.1 level 0.175. (2) Drone root 76.50/114.75 Hz vs 88.8/133.2 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(14) + dawn_bird_sparse(6) + wind_gust(4). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.185/LP680, brown 0.145/LP195, grey 0.019/LP4100. (5) Pulse 0.088/0.12 vs 0.072/0.09. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 3.4/wet 0.16. (7) Fade-in 26 s vs 29 s. (8) Second texture 460 Hz level 0.055 vs 815 Hz level 0.048. (9) Macro arc 51 min steady vs 58 min steady. (10) Series cedar hollow vs birchwood light."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 420 Hz Q 4 level 0.16. (2) Drone root 76.50/114.75 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(18) + deep_swell(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.088/0.12 vs 0.04/0.18. (6) Space tall_forest decay 4.3/wet 0.22 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 26 s vs 40 s. (8) Second texture 460 Hz level 0.055 vs 180 Hz level 0.1. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs open ocean."
+  ],
+  [
+   "distinct_from_budapest_parliament_at_night",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 460 Hz Q 1.3 level 0.2. (2) Drone root 76.50/114.75 Hz vs 71.84/107.76 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(14) + deep_swell(3) + wind_gust(4). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.185/LP520, brown 0.175/LP190, grey 0.014/LP2600. (5) Pulse 0.088/0.12 vs 0.037/0.11. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 3.4/wet 0.17. (7) Fade-in 26 s vs 48 s. (8) Second texture 460 Hz level 0.055 vs 1350 Hz level 0.038. (9) Macro arc 51 min steady vs 70 min steady. (10) Series cedar hollow vs budapest parliament at night."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 76.50/114.75 Hz vs 261.63/392.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(10). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.088/0.12 vs 0.06/0.08. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 1.8/wet 0.12. (7) Fade-in 26 s vs 25 s. (8) Second texture 460 Hz level 0.055 vs 1250 Hz level 0.07. (9) Macro arc 51 min steady vs 25 min loop. (10) Series cedar hollow vs cottage garden."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 76.50/114.75 Hz vs 233.08/349.23 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.088/0.12 vs 0.04/0.06. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 2.1/wet 0.1. (7) Fade-in 26 s vs 28 s. (8) Second texture 460 Hz level 0.055 vs 760 Hz level 0.06. (9) Macro arc 51 min steady vs 25 min loop. (10) Series cedar hollow vs clover patch."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(9 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 520 Hz Q 10 level 0.1. (2) Drone root 76.50/114.75 Hz vs 196.0/294.0/392.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.088/0.12 vs 0.1/0.15. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 2.0/wet 0.12. (7) Fade-in 26 s vs 26 s. (8) Second texture 460 Hz level 0.055 vs 1500 Hz level 0.055. (9) Macro arc 51 min steady vs 34 min deepening. (10) Series cedar hollow vs junior."
+  ],
+  [
+   "distinct_from_daisy_hollow",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2900 Hz Q 0.8 level 0.15. (2) Drone root 76.50/114.75 Hz vs 174.61/261.63 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(4). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.17/LP760, white 0.014/LP2300. (5) Pulse 0.088/0.12 vs 0.038/0.055. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 2.25/wet 0.1. (7) Fade-in 26 s vs 34 s. (8) Second texture 460 Hz level 0.055 vs 880 Hz level 0.04. (9) Macro arc 51 min steady vs 25 min loop. (10) Series cedar hollow vs daisy hollow."
+  ],
+  [
+   "distinct_from_emerald_valley",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1420 Hz Q 1.8 level 0.172. (2) Drone root 76.50/114.75 Hz vs 82.4/123.6 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(10) + leaves_rustle(9) + dawn_bird_sparse(5). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.185/LP640, brown 0.17/LP165, grey 0.02/LP3100. (5) Pulse 0.088/0.12 vs 0.094/0.11. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 3.9/wet 0.12. (7) Fade-in 26 s vs 24 s. (8) Second texture 460 Hz level 0.055 vs 390 Hz level 0.055. (9) Macro arc 51 min steady vs 57 min steady. (10) Series cedar hollow vs emerald valley."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 76.50/114.75 Hz vs 94.5/141.75 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.088/0.12 vs 0.095/0.11. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 26 s vs 32 s. (8) Second texture 460 Hz level 0.055 vs 640 Hz level 0.05. (9) Macro arc 51 min steady vs 50 min steady. (10) Series cedar hollow vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 4300 Hz Q 6 level 0.14. (2) Drone root 76.50/114.75 Hz vs 196.0/293.66 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(8). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.088/0.12 vs 0.05/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 2.4/wet 0.14. (7) Fade-in 26 s vs 30 s. (8) Second texture 460 Hz level 0.055 vs 1100 Hz level 0.08. (9) Macro arc 51 min steady vs 25 min landing. (10) Series cedar hollow vs backyard garden."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 5200 Hz Q 5 level 0.14. (2) Drone root 76.50/114.75 Hz vs 116.54/174.61 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaf_drip(9). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.088/0.12 vs 0.085/0.09. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 2.6/wet 0.1. (7) Fade-in 26 s vs 28 s. (8) Second texture 460 Hz level 0.055 vs 260 Hz level 0.05. (9) Macro arc 51 min steady vs 50 min steady. (10) Series cedar hollow vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_golden_steppe",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2100 Hz Q 1.6 level 0.178. (2) Drone root 76.50/114.75 Hz vs 88.0/132.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(13) + leaves_rustle(11). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.19/LP780, brown 0.165/LP140, grey 0.022/LP3600. (5) Pulse 0.088/0.12 vs 0.078/0.13. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 4.1/wet 0.09. (7) Fade-in 26 s vs 28 s. (8) Second texture 460 Hz level 0.055 vs 520 Hz level 0.06. (9) Macro arc 51 min steady vs 53 min steady. (10) Series cedar hollow vs golden steppe."
+  ],
+  [
+   "distinct_from_granite_reservoir",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 560 Hz Q 1.4 level 0.19. (2) Drone root 76.50/114.75 Hz vs 89.55/134.33 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(8) + leaves_rustle(7) + dawn_bird_sparse(2). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.15/LP540, brown 0.13/LP175, grey 0.016/LP4600. (5) Pulse 0.088/0.12 vs 0.047/0.08. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 4.7/wet 0.17. (7) Fade-in 26 s vs 31 s. (8) Second texture 460 Hz level 0.055 vs 3350 Hz level 0.03. (9) Macro arc 51 min steady vs 48 min steady. (10) Series cedar hollow vs granite reservoir."
+  ],
+  [
+   "distinct_from_heather_moorland",
+   "(9 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1980 Hz Q 1.5 level 0.165. (2) Drone root 76.50/114.75 Hz vs 86.4/129.6 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(11) + leaves_rustle(8) + dawn_bird_sparse(4). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.195/LP720, brown 0.16/LP185, grey 0.017/LP3400. (5) Pulse 0.088/0.12 vs 0.082/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 3.6/wet 0.13. (7) Fade-in 26 s vs 26 s. (8) Second texture 460 Hz level 0.055 vs 470 Hz level 0.05. (9) Macro arc 51 min steady vs 54 min steady. (10) Series cedar hollow vs heather moorland."
+  ],
+  [
+   "distinct_from_homestead",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 290 Hz Q 9 level 0.2. (2) Drone root 76.50/114.75 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.088/0.12 vs 0.09/0.24. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 3.1/wet 0.26. (7) Fade-in 26 s vs 34 s. (8) Second texture 460 Hz level 0.055 vs 760 Hz level 0.12. (9) Macro arc 51 min steady vs 75 min deepening. (10) Series cedar hollow vs cozy interiors."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1750 Hz Q 6 level 0.16. (2) Drone root 76.50/114.75 Hz vs 88.0/174.08 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.088/0.12 vs 0.09/0.18. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 4.8/wet 0.3. (7) Fade-in 26 s vs 25 s. (8) Second texture 460 Hz level 0.055 vs 5200 Hz level 0.11. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs jungle gorge."
+  ],
+  [
+   "distinct_from_juniper_hollow",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2350 Hz Q 2.2 level 0.16. (2) Drone root 76.50/114.75 Hz vs 69.3/103.95 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(11) + dawn_bird_sparse(4) + wind_gust(5). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.19/LP780, brown 0.17/LP260, grey 0.022/LP3200. (5) Pulse 0.088/0.12 vs 0.075/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 2.9/wet 0.13. (7) Fade-in 26 s vs 24 s. (8) Second texture 460 Hz level 0.055 vs 720 Hz level 0.05. (9) Macro arc 51 min steady vs 55 min steady. (10) Series cedar hollow vs juniper hollow."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 76.50/114.75 Hz vs 220.0/330.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(5). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.088/0.12 vs 0.035/0.05. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 1.95/wet 0.09. (7) Fade-in 26 s vs 32 s. (8) Second texture 460 Hz level 0.055 vs 540 Hz level 0.05. (9) Macro arc 51 min steady vs 25 min landing. (10) Series cedar hollow vs lantern path."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 620 Hz Q 2 level 0.13. (2) Drone root 76.50/114.75 Hz vs 90.0/135.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.088/0.12 vs 0.15/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 3.4/wet 0.14. (7) Fade-in 26 s vs 25 s. (8) Second texture 460 Hz level 0.055 vs 210 Hz level 0.05. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs lavender fields."
+  ],
+  [
+   "distinct_from_mangrove_lagoon",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 640 Hz Q 1.6 level 0.185. (2) Drone root 76.50/114.75 Hz vs 64.2/96.3 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(7) + leaf_drip(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.175/LP470, brown 0.215/LP152, grey 0.013/LP1960. (5) Pulse 0.088/0.12 vs 0.024/0.115. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 4.35/wet 0.225. (7) Fade-in 26 s vs 54 s. (8) Second texture 460 Hz level 0.055 vs 2280 Hz level 0.036. (9) Macro arc 51 min steady vs 78 min steady. (10) Series cedar hollow vs mangrove lagoon."
+  ],
+  [
+   "distinct_from_midnight_lagoon",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 560 Hz Q 1.8 level 0.16. (2) Drone root 76.50/114.75 Hz vs 59.4/89.1 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(5) + crickets(4) + wind_gust(2). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.19/LP145, pink 0.17/LP390, grey 0.012/LP2100. (5) Pulse 0.088/0.12 vs 0.026/0.13. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 4.6/wet 0.2. (7) Fade-in 26 s vs 52 s. (8) Second texture 460 Hz level 0.055 vs 1750 Hz level 0.04. (9) Macro arc 51 min steady vs 72 min steady. (10) Series cedar hollow vs midnight lagoon."
+  ],
+  [
+   "distinct_from_moonbeam_garden",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 4720 Hz Q 0.9 level 0.16. (2) Drone root 76.50/114.75 Hz vs 207.65/311.13 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(3). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.15/LP680, white 0.013/LP2050. (5) Pulse 0.088/0.12 vs 0.029/0.045. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 2.6/wet 0.11. (7) Fade-in 26 s vs 39 s. (8) Second texture 460 Hz level 0.055 vs 1420 Hz level 0.038. (9) Macro arc 51 min steady vs 25 min landing. (10) Series cedar hollow vs moonbeam garden."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 980 Hz Q 3 level 0.13. (2) Drone root 76.50/114.75 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(12) + crickets(8). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.088/0.12 vs 0.055/0.09. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 26 s vs 45 s. (8) Second texture 460 Hz level 0.055 vs 3600 Hz level 0.05. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs moonlit meadow."
+  ],
+  [
+   "distinct_from_moonlit_tundra",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 385 Hz Q 1.35 level 0.175. (2) Drone root 76.50/114.75 Hz vs 57.3/85.95 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(3) + leaves_rustle(5). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.165/LP360, brown 0.205/LP128, grey 0.011/LP1750. (5) Pulse 0.088/0.12 vs 0.019/0.085. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 4.9/wet 0.12. (7) Fade-in 26 s vs 58 s. (8) Second texture 460 Hz level 0.055 vs 1420 Hz level 0.032. (9) Macro arc 51 min steady vs 84 min steady. (10) Series cedar hollow vs moonlit tundra."
+  ],
+  [
+   "distinct_from_moonrise_ocean",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 300 Hz Q 1.6 level 0.17. (2) Drone root 76.50/114.75 Hz vs 61.74/92.5 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(9) + deep_swell(4). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400. (5) Pulse 0.088/0.12 vs 0.028/0.12. (6) Space tall_forest decay 4.3/wet 0.22 vs open_ocean decay 6.4/wet 0.24. (7) Fade-in 26 s vs 55 s. (8) Second texture 460 Hz level 0.055 vs 1150 Hz level 0.04. (9) Macro arc 51 min steady vs 75 min steady. (10) Series cedar hollow vs moonrise ocean."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 76.50/114.75 Hz vs 92.5/138.59 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.088/0.12 vs 0.065/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 26 s vs 32 s. (8) Second texture 460 Hz level 0.055 vs 640 Hz level 0.06. (9) Macro arc 51 min steady vs 55 min steady. (10) Series cedar hollow vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_pebble_brook",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1600 Hz Q 0.8 level 0.18. (2) Drone root 76.50/114.75 Hz vs 164.81/247.22 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs creek_burble(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.16/LP780, white 0.014/LP2400. (5) Pulse 0.088/0.12 vs 0.044/0.05. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 1.65/wet 0.08. (7) Fade-in 26 s vs 29 s. (8) Second texture 460 Hz level 0.055 vs 715 Hz level 0.038. (9) Macro arc 51 min steady vs 25 min loop. (10) Series cedar hollow vs pebble brook."
+  ],
+  [
+   "distinct_from_pelican_pond",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 540 Hz Q 1.5 level 0.19. (2) Drone root 76.50/114.75 Hz vs 66.74/100.11 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(9) + swell_wash(6) + leaf_drip(7). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100. (5) Pulse 0.088/0.12 vs 0.031/0.09. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 3.1/wet 0.15. (7) Fade-in 26 s vs 44 s. (8) Second texture 460 Hz level 0.055 vs 1850 Hz level 0.045. (9) Macro arc 51 min steady vs 65 min steady. (10) Series cedar hollow vs pelican pond."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 76.50/114.75 Hz vs 82.41/123.47 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaf_drip(26) + stream_babble(8). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.088/0.12 vs 0.03/0.08. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 26 s vs 30 s. (8) Second texture 460 Hz level 0.055 vs 950 Hz level 0.07. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs forest rain."
+  ],
+  [
+   "distinct_from_poppy_prairie",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1680 Hz Q 1.7 level 0.17. (2) Drone root 76.50/114.75 Hz vs 79.5/119.25 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(9) + leaves_rustle(13) + dawn_bird_sparse(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.205/LP860, brown 0.145/LP215, white 0.019/LP3750. (5) Pulse 0.088/0.12 vs 0.098/0.11. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 3.1/wet 0.15. (7) Fade-in 26 s vs 22 s. (8) Second texture 460 Hz level 0.055 vs 590 Hz level 0.055. (9) Macro arc 51 min steady vs 52 min steady. (10) Series cedar hollow vs poppy prairie."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1250 Hz Q 5 level 0.14. (2) Drone root 76.50/114.75 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.088/0.12 vs 0.05/0.11. (6) Space tall_forest decay 4.3/wet 0.22 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 26 s vs 30 s. (8) Second texture 460 Hz level 0.055 vs 2900 Hz level 0.045. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs old-growth forest."
+  ],
+  [
+   "distinct_from_reedbed_morning",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1120 Hz Q 1.7 level 0.185. (2) Drone root 76.50/114.75 Hz vs 74.85/112.28 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(13) + dawn_bird_sparse(8) + wind_gust(4). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.175/LP590, brown 0.135/LP205, grey 0.015/LP3600. (5) Pulse 0.088/0.12 vs 0.068/0.095. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 4.15/wet 0.14. (7) Fade-in 26 s vs 41 s. (8) Second texture 460 Hz level 0.055 vs 2680 Hz level 0.038. (9) Macro arc 51 min steady vs 53 min steady. (10) Series cedar hollow vs reedbed morning."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 76.50/114.75 Hz vs 77.78/116.67 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.088/0.12 vs 0.085/0.09. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 2.6/wet 0.1. (7) Fade-in 26 s vs 28 s. (8) Second texture 460 Hz level 0.055 vs 560 Hz level 0.055. (9) Macro arc 51 min steady vs 50 min steady. (10) Series cedar hollow vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 2650 Hz Q 7 level 0.15. (2) Drone root 76.50/114.75 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.088/0.12 vs 0.06/0.22. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 3.4/wet 0.24. (7) Fade-in 26 s vs 30 s. (8) Second texture 460 Hz level 0.055 vs 4300 Hz level 0.1. (9) Macro arc 51 min steady vs 50 min settling. (10) Series cedar hollow vs open plains."
+  ],
+  [
+   "distinct_from_seashell_cove",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 680 Hz Q 1.0 level 0.14. (2) Drone root 76.50/114.75 Hz vs 246.94/370.41 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs swell_wash(7). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.19/LP980, white 0.016/LP2900. (5) Pulse 0.088/0.12 vs 0.042/0.07. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 2.35/wet 0.11. (7) Fade-in 26 s vs 36 s. (8) Second texture 460 Hz level 0.055 vs 1650 Hz level 0.045. (9) Macro arc 51 min steady vs 25 min loop. (10) Series cedar hollow vs seashell cove."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 3800 Hz Q 7 level 0.05. (2) Drone root 76.50/114.75 Hz vs 110.0/164.81 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.088/0.12 vs 0.06/0.14. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 3.8/wet 0.22. (7) Fade-in 26 s vs 25 s. (8) Second texture 460 Hz level 0.055 vs 900 Hz level 0.12. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs winter forest."
+  ],
+  [
+   "distinct_from_south_mountain",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1240 Hz Q 1.3 level 0.175. (2) Drone root 76.50/114.75 Hz vs 73.4/110.1 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(9) + leaves_rustle(6) + dawn_bird_sparse(3). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.185/LP640, brown 0.15/LP165, grey 0.014/LP2900. (5) Pulse 0.088/0.12 vs 0.067/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs open_field decay 3.9/wet 0.11. (7) Fade-in 26 s vs 30 s. (8) Second texture 460 Hz level 0.055 vs 380 Hz level 0.045. (9) Macro arc 51 min steady vs 48 min steady. (10) Series cedar hollow vs south mountain."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 4100 Hz Q 5 level 0.11. (2) Drone root 76.50/114.75 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.088/0.12 vs 0.045/0.12. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 26 s vs 35 s. (8) Second texture 460 Hz level 0.055 vs 750 Hz level 0.08. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs night meadow."
+  ],
+  [
+   "distinct_from_sunbeam_garden",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 3950 Hz Q 0.9 level 0.17. (2) Drone root 76.50/114.75 Hz vs 185.0/277.5 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaves_rustle(7). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.19/LP920, white 0.017/LP2850. (5) Pulse 0.088/0.12 vs 0.052/0.065. (6) Space tall_forest decay 4.3/wet 0.22 vs garden decay 2.15/wet 0.1. (7) Fade-in 26 s vs 33 s. (8) Second texture 460 Hz level 0.055 vs 1090 Hz level 0.042. (9) Macro arc 51 min steady vs 25 min loop. (10) Series cedar hollow vs sunbeam garden."
+  ],
+  [
+   "distinct_from_twilight_estuary",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 1320 Hz Q 2.6 level 0.17. (2) Drone root 76.50/114.75 Hz vs 63.1/94.65 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaf_drip(7) + crickets(5) + wind_gust(3). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400. (5) Pulse 0.088/0.12 vs 0.033/0.14. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 3.8/wet 0.18. (7) Fade-in 26 s vs 46 s. (8) Second texture 460 Hz level 0.055 vs 410 Hz level 0.055. (9) Macro arc 51 min steady vs 68 min steady. (10) Series cedar hollow vs twilight estuary."
+  ],
+  [
+   "distinct_from_velvet_dunes",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 720 Hz Q 1.1 level 0.165. (2) Drone root 76.50/114.75 Hz vs 55.0/82.5 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs wind_gust(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs pink 0.19/LP430, brown 0.16/LP105, white 0.014/LP1950. (5) Pulse 0.088/0.12 vs 0.022/0.1. (6) Space tall_forest decay 4.3/wet 0.22 vs open_air decay 5.6/wet 0.16. (7) Fade-in 26 s vs 60 s. (8) Second texture 460 Hz level 0.055 vs 2850 Hz level 0.03. (9) Macro arc 51 min steady vs 80 min steady. (10) Series cedar hollow vs velvet dunes."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(10 significant differences) (1) Signature: cedar canopy/fern rustle band 1850 Hz Q 1.9 level 0.182 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 76.50/114.75 Hz vs 77.78/116.54 Hz. (3) Events leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3) vs leaf_drip(18) + crickets(6). (4) Bed stack pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.088/0.12 vs 0.035/0.15. (6) Space tall_forest decay 4.3/wet 0.22 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 26 s vs 50 s. (8) Second texture 460 Hz level 0.055 vs 2050 Hz level 0.055. (9) Macro arc 51 min steady vs 60 min steady. (10) Series cedar hollow vs willow marsh."
+  ]
+ ],
+ "space": {
+  "damping": 0.44,
+  "decay": 4.3,
+  "distance": 0.5,
+  "reverb_size": "tall_forest",
+  "stereo_width_master": 0.85,
+  "wet": 0.22
+ },
+ "tagline": "Cedar Hollow — tall cedar trunks and a soft fern floor in gentle filtered daylight, in every direction.",
+ "textures": [
+  {
+   "Q": 1.9,
+   "center": 1850,
+   "drift_range": 220,
+   "drift_speed": 0.021,
+   "level": 0.182,
+   "pan": 0.0,
+   "pan_drift": 0.05
+  },
+  {
+   "Q": 1.1,
+   "center": 460,
+   "drift_range": 60,
+   "drift_speed": 0.013,
+   "level": 0.055,
+   "pan": -0.04,
+   "pan_drift": 0.03
+  }
+ ],
+ "viewer_position": "Standing inside a cedar forest hollow — tall cedar trunks rising all around, soft ferns covering the ground in every direction, and filtered daylight coming through the canopy overhead.",
+ "world_name": "Cedar Hollow",
+ "world_seed": 2026121844
+}
