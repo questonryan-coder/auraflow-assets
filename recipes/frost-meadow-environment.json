@@ -1,0 +1,578 @@
+{
+ "art": "frost-meadow-art.webp (flat cover still, center 16:9 crop of pano-frost-meadow.webp)",
+ "beds": [
+  {
+   "drift_rate": 0.017,
+   "level": 0.14,
+   "lowpass_cutoff": 300,
+   "slope": 12,
+   "stereo_width": 0.62,
+   "type": "pink",
+   "warmth": 4
+  },
+  {
+   "drift_rate": 0.011,
+   "level": 0.18,
+   "lowpass_cutoff": 85,
+   "slope": 24,
+   "stereo_width": 0.52,
+   "type": "brown",
+   "warmth": 5
+  },
+  {
+   "drift_rate": 0.038,
+   "level": 0.007,
+   "lowpass_cutoff": 1400,
+   "slope": 6,
+   "stereo_width": 0.74,
+   "type": "white",
+   "warmth": 2
+  }
+ ],
+ "conversion": "Fast build #104 (adult), Jan 2, 2027 under the owner's fast-catalog directive (volume first, MAX replaces over time; quality gate outranks count): single-pass panorama (generation 1 of 1 used as source; no regeneration needed or used), NO latitude remap (horizon straight and level in all 12 sectors on the eyeball, detector rows 604-607), seam healed BEFORE upscale with the proven full-width per-row brightness ramp + narrow raised-cosine mirror blend across the join (64 px sky/horizon rows, 48 px ground rows — the Blue Hour Tide / Saguaro v4 combination; raw join 15.36 vs 7.57 interior median, driven by a per-row illumination step — the moon-centered view crossing the wrap showed a visible vertical tone step in sky and grass; post-heal join 0.00 vs 7.57 interior median and the rolled-join eyeball invisible at upper/middle/lower bands at native contrast; one heal attempt, kept, no rejected attempts), centered open on the crescent moon (u_center 0.8571), upscaled via the direct 8K route + this own recipe, presence sweep passed on the source generation. Demonstration release; the Femto-Q MAX completion is built separately by the MAX lane and replaces this version when ready.",
+ "description": "A frost-covered open meadow at quiet night. Frost-white grass stretches underfoot in every direction, low ground mist drifts just above it, and the deep blue sky is full of stars with a slim crescent moon and soft moonlight washing the frost. A low tree line rests far away all around the horizon. The sound is the still cold air itself over a deep low bed, with rare slow breaths of wind through the frozen grass, built for sleep. This world is presented as a demonstration release — its Femto-Q MAX completion is coming soon.",
+ "drones": [
+  {
+   "amp_lfo_depth": 0.024,
+   "amp_lfo_rate": 0.0026,
+   "base_freq": 55.0,
+   "brightness": 150,
+   "detune_cents": -3,
+   "level": 0.03,
+   "ratio_to_root": 1,
+   "walk_range": 0.18,
+   "walk_speed": 0.0032,
+   "waveform": "sine"
+  },
+  {
+   "amp_lfo_depth": 0.018,
+   "amp_lfo_rate": 0.0039,
+   "base_freq": 82.41,
+   "brightness": 210,
+   "detune_cents": 3,
+   "level": 0.017,
+   "ratio_to_root": 1.5,
+   "walk_range": 0.14,
+   "walk_speed": 0.0029,
+   "waveform": "sine"
+  }
+ ],
+ "events": [
+  {
+   "density": 5,
+   "intensity_max": 0.011,
+   "intensity_min": 0.005,
+   "reverb_send": 0.2,
+   "stereo_spread": 0.72,
+   "type": "leaves_rustle"
+  },
+  {
+   "density": 3,
+   "intensity_max": 0.012,
+   "intensity_min": 0.005,
+   "reverb_send": 0.26,
+   "stereo_spread": 0.82,
+   "type": "wind_gust"
+  }
+ ],
+ "honesty": "Evocative, not a recording. A composed procedural soundscape — cold night air, soft wind through frosted grass and a deep low drone rendered from synthesis; never claimed as a real place.",
+ "macro_evolution": {
+  "arc_duration_min": 70,
+  "brightness_drift": 0.01,
+  "event_density_drift": 0.03,
+  "morph_rate": 3,
+  "session_arc": "steady"
+ },
+ "master": {
+  "auto_fade_out": "off",
+  "ceiling": -1,
+  "fade_in_s": 62,
+  "loudness_target": -20
+ },
+ "mood_macros": [
+  "meadow",
+  "night",
+  "sleep"
+ ],
+ "panorama": {
+  "file": "pano-frost-meadow.webp",
+  "height": 3840,
+  "note": "Fast build #104 (adult), Jan 2, 2027. Born as a single-pass 2240x1120 generation (the image generator's native cap), generation 1 of 1 used as source (no regeneration needed or used). Presence sweep 12/12 — the same frost-covered open meadow at quiet night in every sector (frost-white grass underfoot, low ground mist, deep blue starry sky, soft moonlight, distant low tree line evenly all around, horizon straight and level — per-sector gradient detector rows 604-607), nothing floating/duplicated/mirrored on the eyeball (mirror-test diffs at +/-10/50/150/300 px = 16.84/15.51/18.36/25.56 vs 33.05/32.35/33.47/32.90 unrelated — lower at the join offsets because the frost-grass texture is statistically uniform and the sky/mist are smooth; the sector eyeball shows distinct, non-repeated grass and mist patterns in every sector, no mirrored copy), one crescent moon only (columns 1907-1932), no people/animals/buildings/paths/text/logos. NO latitude remap. Seam: raw join step 15.36 vs 7.57 interior median (upper 6.41 vs 4.25, middle 11.32 vs 3.06, lower 28.30 vs 15.16) — the rolled-join crops alone read clean, but the moon-centered view crossing the wrap showed a genuine visible vertical tone step in sky and grass, so a heal was required and the eyeball governed. Heal KEPT (v1): full-width per-row brightness ramp (edge diff smoothed over 201 rows) + narrow raised-cosine mirror blend across the join (64 px sky/horizon, 48 px ground) — post-heal join 0.00 vs 7.57 interior median (all bands 0.00), rolled-join EYEBALL invisible at upper/middle/lower bands at native contrast, the tone step in the moon-centered view gone; a faint local symmetry in the grass inside the 48 px lower blend zone is visible only in the zoomed join crop, not at normal scale. No rejected heal attempts. Centered open on the crescent moon: hero_x 1920, u_center 0.8571, homeYaw 5.3856 rad. Final gate-passed PNG: work/frost-meadow-final.png, 2240x1120 (md5 in BUILD-RECORD.md). The 8K upscale chain (direct route to the 7680x3840 master) and hosting run centrally after this build; honest 8K media, NOT Femto-Q MAX."
+ },
+ "pillars": [
+  "sleep"
+ ],
+ "pulse": {
+  "depth": 0.14,
+  "rate": 0.025,
+  "shape": "ease",
+  "target": "beds"
+ },
+ "schema_version": 1,
+ "seed_code": "AF2-8CHR-K2KV-OUFH-2Q2K-97DR-UL21-6W3X-3BJK-ED1N-OQ4P-905N-IDC5-8IFF-7FUA-32VP-3WQ9",
+ "seed_status": "Assigned Jan 2, 2027 by the central builder (deterministic AF2 code from world_seed + world name per the fast-lane formula; verified identical to the centrally supplied code). Registration into the site seed registry happens with the Bolt publish, main agent.",
+ "series": "frost meadow night",
+ "shipped_date": "2027-01-02",
+ "sound_design_notes": [
+  [
+   "bed_signature",
+   "The still cold air of the frost meadow itself is the scene signature and the loudest designed layer: a low frost-air band texture (centered 240 Hz, Q 1.8, level 0.19) — air barely moving over frozen grass — breathing at the slow 0.025 pulse rate, with a faint high frost-air shimmer texture (3400 Hz, level 0.007) under it, over a deep brown bed (level 0.18, lowpass 85 Hz) with a pink air bed above it (0.14, lowpass 300 Hz) and only a trace of white air hiss (0.007, lowpass 1400 Hz). A low two-note drone (55.00 Hz + 82.41 Hz) sits far underneath. Events are the frozen meadow itself: leaves_rustle (5) as rare soft rustles of frosted grass, and wind_gust (3) as rare slower breaths over the field — no birds, no crickets, no water, no sudden onsets; a deep, still Sleep room tone."
+  ],
+  [
+   "distinct_from_alder_creek",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1180 Hz Q 1.9 level 0.17. (2) Drone root 55.00/82.41 Hz vs 79.55/119.33 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs creek_burble(18) + leaves_rustle(9) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.16/LP620, brown 0.14/LP210, grey 0.018/LP5200. (5) Pulse 0.025/0.14 vs 0.058/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.6/wet 0.21. (7) Fade-in 62 s vs 27 s. (8) Second texture 3400 Hz level 0.007 vs 3900 Hz level 0.035. (9) Macro arc 70 min steady vs 52 min steady. (10) Series frost meadow night vs alder creek."
+  ],
+  [
+   "distinct_from_alpine_lake",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 740 Hz Q 2.2 level 0.18. (2) Drone root 55.00/82.41 Hz vs 84.15/126.23 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(12) + dawn_bird_sparse(4) + leaves_rustle(9). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.16/LP210, pink 0.21/LP540, white 0.014/LP2900. (5) Pulse 0.025/0.14 vs 0.062/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 4.2/wet 0.19. (7) Fade-in 62 s vs 38 s. (8) Second texture 3400 Hz level 0.007 vs 2350 Hz level 0.045. (9) Macro arc 70 min steady vs 48 min steady. (10) Series frost meadow night vs alpine lake."
+  ],
+  [
+   "distinct_from_amber_canyon",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 980 Hz Q 1.3 level 0.195. (2) Drone root 55.00/82.41 Hz vs 68.0/102.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(14) + leaves_rustle(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.182/LP610, brown 0.158/LP132, white 0.018/LP2400. (5) Pulse 0.025/0.14 vs 0.074/0.105. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.2/wet 0.15. (7) Fade-in 62 s vs 19 s. (8) Second texture 3400 Hz level 0.007 vs 310 Hz level 0.048. (9) Macro arc 70 min steady vs 41 min steady. (10) Series frost meadow night vs amber canyon."
+  ],
+  [
+   "distinct_from_amber_wheatfield",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1450 Hz Q 2 level 0.15. (2) Drone root 55.00/82.41 Hz vs 102.0/153.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(12) + leaves_rustle(14) + crickets(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.26/LP240, pink 0.18/LP700, white 0.02/LP3400. (5) Pulse 0.025/0.14 vs 0.11/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.0/wet 0.12. (7) Fade-in 62 s vs 20 s. (8) Second texture 3400 Hz level 0.007 vs 340 Hz level 0.06. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs wheat field."
+  ],
+  [
+   "distinct_from_aspen_grove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3200 Hz Q 3.5 level 0.15. (2) Drone root 55.00/82.41 Hz vs 103.83/155.56 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(20) + leaf_drip(12). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.26/LP440, brown 0.16/LP210, white 0.012/LP4200. (5) Pulse 0.025/0.14 vs 0.07/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.7/wet 0.2. (7) Fade-in 62 s vs 35 s. (8) Second texture 3400 Hz level 0.007 vs 480 Hz level 0.06. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs autumn aspen grove."
+  ],
+  [
+   "distinct_from_autumn_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1150 Hz Q 1.1 level 0.175. (2) Drone root 55.00/82.41 Hz vs 110.0/164.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(5) + leaf_drip(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.105/LP800, brown 0.065/LP280, white 0.012/LP2400. (5) Pulse 0.025/0.14 vs 0.032/0.07. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 2.8/wet 0.17. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 420 Hz level 0.042. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs autumn hollow."
+  ],
+  [
+   "distinct_from_bamboo_grove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1250 Hz Q 1.6 level 0.175. (2) Drone root 55.00/82.41 Hz vs 220.0/330.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(9) + wind_gust(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.115/LP700, white 0.01/LP3000. (5) Pulse 0.025/0.14 vs 0.055/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.4/wet 0.14. (7) Fade-in 62 s vs 22 s. (8) Second texture 3400 Hz level 0.007 vs 3400 Hz level 0.02. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs bamboo grove."
+  ],
+  [
+   "distinct_from_basalt_creek",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 950 Hz Q 0.9 level 0.185. (2) Drone root 55.00/82.41 Hz vs 98.0/196.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs stream_babble(6) + leaf_drip(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.075/LP300, pink 0.115/LP950, grey 0.014/LP2600. (5) Pulse 0.025/0.14 vs 0.038/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.1/wet 0.19. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 340 Hz level 0.038. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs basalt creek."
+  ],
+  [
+   "distinct_from_basalt_plateau",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 560 Hz Q 1.2 level 0.2. (2) Drone root 55.00/82.41 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(6) + leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.13/LP500, brown 0.11/LP110, white 0.02/LP1600. (5) Pulse 0.025/0.14 vs 0.037/0.08. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.6/wet 0.16. (7) Fade-in 62 s vs 46 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.012. (9) Macro arc 70 min steady vs 55 min steady. (10) Series frost meadow night vs basalt plateau."
+  ],
+  [
+   "distinct_from_berry_patch",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1150 Hz Q 1.2 level 0.15. (2) Drone root 55.00/82.41 Hz vs 185.0/277.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP700, white 0.012/LP2500. (5) Pulse 0.025/0.14 vs 0.042/0.045. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.85/wet 0.09. (7) Fade-in 62 s vs 33 s. (8) Second texture 3400 Hz level 0.007 vs 680 Hz level 0.04. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs berry patch."
+  ],
+  [
+   "distinct_from_birchwood_light",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2950 Hz Q 2.1 level 0.175. (2) Drone root 55.00/82.41 Hz vs 88.8/133.2 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(14) + dawn_bird_sparse(6) + wind_gust(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.185/LP680, brown 0.145/LP195, grey 0.019/LP4100. (5) Pulse 0.025/0.14 vs 0.072/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.4/wet 0.16. (7) Fade-in 62 s vs 29 s. (8) Second texture 3400 Hz level 0.007 vs 815 Hz level 0.048. (9) Macro arc 70 min steady vs 58 min steady. (10) Series frost meadow night vs birchwood light."
+  ],
+  [
+   "distinct_from_blue_hour_tide",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 420 Hz Q 4 level 0.16. (2) Drone root 55.00/82.41 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(18) + deep_swell(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.3/LP160, pink 0.16/LP380, white 0.01/LP1800. (5) Pulse 0.025/0.14 vs 0.04/0.18. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.2/wet 0.18. (7) Fade-in 62 s vs 40 s. (8) Second texture 3400 Hz level 0.007 vs 180 Hz level 0.1. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs open ocean."
+  ],
+  [
+   "distinct_from_bristlecone_ridge",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 880 Hz Q 1.2 level 0.2. (2) Drone root 55.00/82.41 Hz vs 110.0/165.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(6) + leaves_rustle(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP500, brown 0.09/LP110, white 0.02/LP1800. (5) Pulse 0.025/0.14 vs 0.045/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 2.9/wet 0.11. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 3200 Hz level 0.012. (9) Macro arc 70 min steady vs 55 min steady. (10) Series frost meadow night vs bristlecone ridge."
+  ],
+  [
+   "distinct_from_budapest_parliament_at_night",
+   "(9 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 460 Hz Q 1.3 level 0.2. (2) Drone root 55.00/82.41 Hz vs 71.84/107.76 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(14) + deep_swell(3) + wind_gust(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.185/LP520, brown 0.175/LP190, grey 0.014/LP2600. (5) Pulse 0.025/0.14 vs 0.037/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.4/wet 0.17. (7) Fade-in 62 s vs 48 s. (8) Second texture 3400 Hz level 0.007 vs 1350 Hz level 0.038. (9) Macro arc 70 min steady vs 70 min steady. (10) Series frost meadow night vs budapest parliament at night."
+  ],
+  [
+   "distinct_from_bunny_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3850 Hz Q 0.9 level 0.16. (2) Drone root 55.00/82.41 Hz vs 174.61/261.63 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.17/LP860, white 0.013/LP2250. (5) Pulse 0.025/0.14 vs 0.041/0.055. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.85/wet 0.09. (7) Fade-in 62 s vs 33 s. (8) Second texture 3400 Hz level 0.007 vs 640 Hz level 0.034. (9) Macro arc 70 min steady vs 25 min landing. (10) Series frost meadow night vs bunny meadow."
+  ],
+  [
+   "distinct_from_butterfly_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3400 Hz Q 2.5 level 0.13. (2) Drone root 55.00/82.41 Hz vs 261.63/392.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(10). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.24/LP1100, white 0.02/LP2600. (5) Pulse 0.025/0.14 vs 0.06/0.08. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.8/wet 0.12. (7) Fade-in 62 s vs 25 s. (8) Second texture 3400 Hz level 0.007 vs 1250 Hz level 0.07. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs cottage garden."
+  ],
+  [
+   "distinct_from_button_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1350 Hz Q 1.4 level 0.148. (2) Drone root 55.00/82.41 Hz vs 196.0/294.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(9). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.135/LP1040, white 0.013/LP2800. (5) Pulse 0.025/0.14 vs 0.041/0.042. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.0/wet 0.09. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 720 Hz level 0.028. (9) Macro arc 70 min steady vs 35 min loop. (10) Series frost meadow night vs button garden."
+  ],
+  [
+   "distinct_from_cattail_marsh",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 680 Hz Q 2.6 level 0.185. (2) Drone root 55.00/82.41 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs dawn_bird_sparse(9) + swell_wash(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.09/LP240, pink 0.14/LP480, grey 0.02/LP3200. (5) Pulse 0.025/0.14 vs 0.055/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.9/wet 0.16. (7) Fade-in 62 s vs 33 s. (8) Second texture 3400 Hz level 0.007 vs 1750 Hz level 0.028. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs freshwater marsh."
+  ],
+  [
+   "distinct_from_cedar_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1850 Hz Q 1.9 level 0.182. (2) Drone root 55.00/82.41 Hz vs 76.5/114.75 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(18) + wind_gust(9) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.175/LP560, brown 0.155/LP155, grey 0.02/LP2900. (5) Pulse 0.025/0.14 vs 0.088/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.3/wet 0.22. (7) Fade-in 62 s vs 26 s. (8) Second texture 3400 Hz level 0.007 vs 460 Hz level 0.055. (9) Macro arc 70 min steady vs 51 min steady. (10) Series frost meadow night vs cedar hollow."
+  ],
+  [
+   "distinct_from_clover_patch",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1950 Hz Q 1.4 level 0.14. (2) Drone root 55.00/82.41 Hz vs 233.08/349.23 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.2/LP850, white 0.015/LP2100. (5) Pulse 0.025/0.14 vs 0.04/0.06. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.1/wet 0.1. (7) Fade-in 62 s vs 28 s. (8) Second texture 3400 Hz level 0.007 vs 760 Hz level 0.06. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs clover patch."
+  ],
+  [
+   "distinct_from_coral_coast",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 385 Hz Q 1.9 level 0.18. (2) Drone root 55.00/82.41 Hz vs 61.74/92.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(12) + deep_swell(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.26/LP130, pink 0.14/LP340, white 0.008/LP1600. (5) Pulse 0.025/0.14 vs 0.032/0.15. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.5/wet 0.2. (7) Fade-in 62 s vs 44 s. (8) Second texture 3400 Hz level 0.007 vs 150 Hz level 0.09. (9) Macro arc 70 min steady vs 65 min steady. (10) Series frost meadow night vs coral coast."
+  ],
+  [
+   "distinct_from_coral_dunes",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 620 Hz Q 1.2 level 0.19. (2) Drone root 55.00/82.41 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(8). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP520, brown 0.11/LP110, white 0.009/LP2600. (5) Pulse 0.025/0.14 vs 0.032/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 2.8/wet 0.08. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 2600 Hz level 0.012. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs coral desert dawn."
+  ],
+  [
+   "distinct_from_cozy_acre_cottage",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 520 Hz Q 10 level 0.1. (2) Drone root 55.00/82.41 Hz vs 196.0/294.0/392.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs stream_babble(84) + leaves_rustle(38) + fire_crackle(22) + page_turn(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.3/LP1900, white 0.14/LP3900. (5) Pulse 0.025/0.14 vs 0.1/0.15. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 2.0/wet 0.12. (7) Fade-in 62 s vs 26 s. (8) Second texture 3400 Hz level 0.007 vs 1500 Hz level 0.055. (9) Macro arc 70 min steady vs 34 min deepening. (10) Series frost meadow night vs junior."
+  ],
+  [
+   "distinct_from_cypress_bayou",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 505 Hz Q 2.3 level 0.19. (2) Drone root 55.00/82.41 Hz vs 58.9/88.35 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(5) + leaf_drip(8). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.16/LP410, brown 0.23/LP138, grey 0.015/LP2250. (5) Pulse 0.025/0.14 vs 0.021/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.6/wet 0.24. (7) Fade-in 62 s vs 57 s. (8) Second texture 3400 Hz level 0.007 vs 1950 Hz level 0.032. (9) Macro arc 70 min steady vs 82 min steady. (10) Series frost meadow night vs cypress bayou."
+  ],
+  [
+   "distinct_from_daisy_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2900 Hz Q 0.8 level 0.15. (2) Drone root 55.00/82.41 Hz vs 174.61/261.63 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.17/LP760, white 0.014/LP2300. (5) Pulse 0.025/0.14 vs 0.038/0.055. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.25/wet 0.1. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 880 Hz level 0.04. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs daisy hollow."
+  ],
+  [
+   "distinct_from_desert_bloom",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1320 Hz Q 1.5 level 0.188. (2) Drone root 55.00/82.41 Hz vs 71.25/106.88 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(15) + wind_gust(11) + dawn_bird_sparse(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.19/LP740, brown 0.15/LP185, white 0.017/LP3300. (5) Pulse 0.025/0.14 vs 0.082/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 2.9/wet 0.13. (7) Fade-in 62 s vs 24 s. (8) Second texture 3400 Hz level 0.007 vs 520 Hz level 0.05. (9) Macro arc 70 min steady vs 47 min steady. (10) Series frost meadow night vs desert bloom."
+  ],
+  [
+   "distinct_from_dewdrop_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 680 Hz Q 1.0 level 0.145. (2) Drone root 55.00/82.41 Hz vs 130.81/196.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs dawn_bird_sparse(2) + leaves_rustle(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.13/LP620, white 0.012/LP2200. (5) Pulse 0.025/0.14 vs 0.036/0.032. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.55/wet 0.08. (7) Fade-in 62 s vs 32 s. (8) Second texture 3400 Hz level 0.007 vs 2600 Hz level 0.038. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs dewdrop garden."
+  ],
+  [
+   "distinct_from_duckling_pond",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 880 Hz Q 0.9 level 0.165. (2) Drone root 55.00/82.41 Hz vs 130.81/196.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(4) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.155/LP880, white 0.013/LP2500. (5) Pulse 0.025/0.14 vs 0.052/0.042. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.9/wet 0.09. (7) Fade-in 62 s vs 33 s. (8) Second texture 3400 Hz level 0.007 vs 620 Hz level 0.034. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs duckling pond."
+  ],
+  [
+   "distinct_from_emerald_valley",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1420 Hz Q 1.8 level 0.172. (2) Drone root 55.00/82.41 Hz vs 82.4/123.6 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(10) + leaves_rustle(9) + dawn_bird_sparse(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.185/LP640, brown 0.17/LP165, grey 0.02/LP3100. (5) Pulse 0.025/0.14 vs 0.094/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.9/wet 0.12. (7) Fade-in 62 s vs 24 s. (8) Second texture 3400 Hz level 0.007 vs 390 Hz level 0.055. (9) Macro arc 70 min steady vs 57 min steady. (10) Series frost meadow night vs emerald valley."
+  ],
+  [
+   "distinct_from_eucalyptus_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2750 Hz Q 1.6 level 0.17. (2) Drone root 55.00/82.41 Hz vs 94.5/141.75 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs dawn_bird_sparse(5) + leaves_rustle(16). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.21/LP640, brown 0.15/LP175, grey 0.018/LP3800. (5) Pulse 0.025/0.14 vs 0.095/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.9/wet 0.17. (7) Fade-in 62 s vs 32 s. (8) Second texture 3400 Hz level 0.007 vs 640 Hz level 0.05. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs eucalyptus grove."
+  ],
+  [
+   "distinct_from_fern_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1620 Hz Q 2.6 level 0.198. (2) Drone root 55.00/82.41 Hz vs 62.0/93.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(19) + wind_gust(4) + leaf_drip(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.162/LP495, brown 0.142/LP118, white 0.019/LP3100. (5) Pulse 0.025/0.14 vs 0.055/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.6/wet 0.24. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 340 Hz level 0.056. (9) Macro arc 70 min steady vs 49 min steady. (10) Series frost meadow night vs fern hollow."
+  ],
+  [
+   "distinct_from_firefly_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 4300 Hz Q 6 level 0.14. (2) Drone root 55.00/82.41 Hz vs 196.0/293.66 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(8). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.22/LP900, white 0.02/LP2400. (5) Pulse 0.025/0.14 vs 0.05/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.4/wet 0.14. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 1100 Hz level 0.08. (9) Macro arc 70 min steady vs 25 min landing. (10) Series frost meadow night vs backyard garden."
+  ],
+  [
+   "distinct_from_foxglove_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3350 Hz Q 2.6 level 0.175. (2) Drone root 55.00/82.41 Hz vs 164.81/247.22 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs dawn_bird_sparse(14) + leaves_rustle(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.115/LP620, white 0.018/LP2600. (5) Pulse 0.025/0.14 vs 0.055/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.4/wet 0.13. (7) Fade-in 62 s vs 22 s. (8) Second texture 3400 Hz level 0.007 vs 1180 Hz level 0.028. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs foxglove meadow."
+  ],
+  [
+   "distinct_from_frosty_orchard",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 5200 Hz Q 5 level 0.14. (2) Drone root 55.00/82.41 Hz vs 116.54/174.61 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaf_drip(9). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.2/LP380, brown 0.13/LP150, white 0.03/LP6000. (5) Pulse 0.025/0.14 vs 0.085/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 2.6/wet 0.1. (7) Fade-in 62 s vs 28 s. (8) Second texture 3400 Hz level 0.007 vs 260 Hz level 0.05. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs frosty winter orchard."
+  ],
+  [
+   "distinct_from_golden_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 900 Hz Q 1.2 level 0.17. (2) Drone root 55.00/82.41 Hz vs 196.0/294.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(5) + leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.13/LP550, white 0.012/LP2600. (5) Pulse 0.025/0.14 vs 0.045/0.07. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.6/wet 0.1. (7) Fade-in 62 s vs 26 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.024. (9) Macro arc 70 min steady vs 40 min steady. (10) Series frost meadow night vs golden meadow."
+  ],
+  [
+   "distinct_from_golden_steppe",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2100 Hz Q 1.6 level 0.178. (2) Drone root 55.00/82.41 Hz vs 88.0/132.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(13) + leaves_rustle(11). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.19/LP780, brown 0.165/LP140, grey 0.022/LP3600. (5) Pulse 0.025/0.14 vs 0.078/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 4.1/wet 0.09. (7) Fade-in 62 s vs 28 s. (8) Second texture 3400 Hz level 0.007 vs 520 Hz level 0.06. (9) Macro arc 70 min steady vs 53 min steady. (10) Series frost meadow night vs golden steppe."
+  ],
+  [
+   "distinct_from_granite_falls",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 680 Hz Q 1.6 level 0.215. (2) Drone root 55.00/82.41 Hz vs 58.27/87.31 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs stream_babble(14) + leaf_drip(22) + leaves_rustle(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.2/LP210, pink 0.16/LP480, white 0.022/LP2800. (5) Pulse 0.025/0.14 vs 0.055/0.14. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.9/wet 0.21. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 3400 Hz level 0.042. (9) Macro arc 70 min steady vs 52 min steady. (10) Series frost meadow night vs granite falls."
+  ],
+  [
+   "distinct_from_granite_reservoir",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 560 Hz Q 1.4 level 0.19. (2) Drone root 55.00/82.41 Hz vs 89.55/134.33 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(8) + leaves_rustle(7) + dawn_bird_sparse(2). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP540, brown 0.13/LP175, grey 0.016/LP4600. (5) Pulse 0.025/0.14 vs 0.047/0.08. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 4.7/wet 0.17. (7) Fade-in 62 s vs 31 s. (8) Second texture 3400 Hz level 0.007 vs 3350 Hz level 0.03. (9) Macro arc 70 min steady vs 48 min steady. (10) Series frost meadow night vs granite reservoir."
+  ],
+  [
+   "distinct_from_heather_moorland",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1980 Hz Q 1.5 level 0.165. (2) Drone root 55.00/82.41 Hz vs 86.4/129.6 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(11) + leaves_rustle(8) + dawn_bird_sparse(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.195/LP720, brown 0.16/LP185, grey 0.017/LP3400. (5) Pulse 0.025/0.14 vs 0.082/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.6/wet 0.13. (7) Fade-in 62 s vs 26 s. (8) Second texture 3400 Hz level 0.007 vs 470 Hz level 0.05. (9) Macro arc 70 min steady vs 54 min steady. (10) Series frost meadow night vs heather moorland."
+  ],
+  [
+   "distinct_from_hemlock_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 480 Hz Q 0.9 level 0.2. (2) Drone root 55.00/82.41 Hz vs 82.41/123.47 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaf_drip(9) + leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP420, brown 0.12/LP130, grey 0.05/LP900. (5) Pulse 0.025/0.14 vs 0.041/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.2/wet 0.2. (7) Fade-in 62 s vs 44 s. (8) Second texture 3400 Hz level 0.007 vs 3400 Hz level 0.014. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs hemlock hollow."
+  ],
+  [
+   "distinct_from_holly_grove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1250 Hz Q 1.2 level 0.17. (2) Drone root 55.00/82.41 Hz vs 146.83/220.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs creek_burble(5) + leaf_drip(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP1250, white 0.011/LP3200. (5) Pulse 0.025/0.14 vs 0.045/0.06. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 2.6/wet 0.22. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 480 Hz level 0.03. (9) Macro arc 70 min steady vs 40 min steady. (10) Series frost meadow night vs holly grove."
+  ],
+  [
+   "distinct_from_homestead",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 290 Hz Q 9 level 0.2. (2) Drone root 55.00/82.41 Hz vs 58.27/87.41/116.54/174.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs fire_crackle(185) + stream_babble(64) + leaves_rustle(30) + owl(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.38/LP340, pink 0.24/LP1150, white 0.1/LP3400. (5) Pulse 0.025/0.14 vs 0.09/0.24. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.1/wet 0.26. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 760 Hz level 0.12. (9) Macro arc 70 min steady vs 75 min deepening. (10) Series frost meadow night vs cozy interiors."
+  ],
+  [
+   "distinct_from_honey_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1150 Hz Q 1.8 level 0.19. (2) Drone root 55.00/82.41 Hz vs 96.4/144.6 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(16) + wind_gust(7) + dawn_bird_sparse(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.22/LP780, brown 0.15/LP190, white 0.017/LP3100. (5) Pulse 0.025/0.14 vs 0.086/0.14. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.3/wet 0.135. (7) Fade-in 62 s vs 23 s. (8) Second texture 3400 Hz level 0.007 vs 2600 Hz level 0.042. (9) Macro arc 70 min steady vs 44 min steady. (10) Series frost meadow night vs honey meadow."
+  ],
+  [
+   "distinct_from_indigo_bay",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 300 Hz Q 2.6 level 0.2. (2) Drone root 55.00/82.41 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(5) + deep_swell(2) + wind_gust(1). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.22/LP120, pink 0.14/LP350, white 0.01/LP1800. (5) Pulse 0.025/0.14 vs 0.02/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.2/wet 0.16. (7) Fade-in 62 s vs 42 s. (8) Second texture 3400 Hz level 0.007 vs 1900 Hz level 0.025. (9) Macro arc 70 min steady vs 58 min steady. (10) Series frost meadow night vs indigo bay."
+  ],
+  [
+   "distinct_from_jasmine_fields",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 740 Hz Q 1.4 level 0.19. (2) Drone root 55.00/82.41 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(5) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP420, brown 0.1/LP120, white 0.018/LP1500. (5) Pulse 0.025/0.14 vs 0.033/0.07. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.2/wet 0.14. (7) Fade-in 62 s vs 42 s. (8) Second texture 3400 Hz level 0.007 vs 2600 Hz level 0.011. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs jasmine fields."
+  ],
+  [
+   "distinct_from_jungle_cascade",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1750 Hz Q 6 level 0.16. (2) Drone root 55.00/82.41 Hz vs 88.0/174.08 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs stream_babble(90) + leaf_drip(36) + leaves_rustle(40) + jungle_bird_phrase(7) + crickets(30). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs white 0.34/LP2600, pink 0.2/LP880, brown 0.12/LP300. (5) Pulse 0.025/0.14 vs 0.09/0.18. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 4.8/wet 0.3. (7) Fade-in 62 s vs 25 s. (8) Second texture 3400 Hz level 0.007 vs 5200 Hz level 0.11. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs jungle gorge."
+  ],
+  [
+   "distinct_from_juniper_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2350 Hz Q 2.2 level 0.16. (2) Drone root 55.00/82.41 Hz vs 69.3/103.95 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(11) + dawn_bird_sparse(4) + wind_gust(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.19/LP780, brown 0.17/LP260, grey 0.022/LP3200. (5) Pulse 0.025/0.14 vs 0.075/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 2.9/wet 0.13. (7) Fade-in 62 s vs 24 s. (8) Second texture 3400 Hz level 0.007 vs 720 Hz level 0.05. (9) Macro arc 70 min steady vs 55 min steady. (10) Series frost meadow night vs juniper hollow."
+  ],
+  [
+   "distinct_from_juniper_ridge",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 620 Hz Q 1.1 level 0.19. (2) Drone root 55.00/82.41 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(7) + crickets(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.13/LP340, brown 0.12/LP95, white 0.006/LP2600. (5) Pulse 0.025/0.14 vs 0.03/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.8/wet 0.12. (7) Fade-in 62 s vs 38 s. (8) Second texture 3400 Hz level 0.007 vs 4800 Hz level 0.01. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs high desert ridge."
+  ],
+  [
+   "distinct_from_lantern_path",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3650 Hz Q 2.2 level 0.12. (2) Drone root 55.00/82.41 Hz vs 220.0/330.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.18/LP720, white 0.012/LP1800. (5) Pulse 0.025/0.14 vs 0.035/0.05. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.95/wet 0.09. (7) Fade-in 62 s vs 32 s. (8) Second texture 3400 Hz level 0.007 vs 540 Hz level 0.05. (9) Macro arc 70 min steady vs 25 min landing. (10) Series frost meadow night vs lantern path."
+  ],
+  [
+   "distinct_from_lavender_fields",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 620 Hz Q 2 level 0.13. (2) Drone root 55.00/82.41 Hz vs 90.0/135.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(8) + leaves_rustle(10). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.24/LP500, brown 0.14/LP140, white 0.015/LP2600. (5) Pulse 0.025/0.14 vs 0.15/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.4/wet 0.14. (7) Fade-in 62 s vs 25 s. (8) Second texture 3400 Hz level 0.007 vs 210 Hz level 0.05. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs lavender fields."
+  ],
+  [
+   "distinct_from_lunar_tide",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 380 Hz Q 3.0 level 0.21. (2) Drone root 55.00/82.41 Hz vs 70.5/105.75 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(7) + deep_swell(3) + wind_gust(1). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.24/LP150, pink 0.15/LP410, white 0.012/LP2000. (5) Pulse 0.025/0.14 vs 0.024/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 4.8/wet 0.15. (7) Fade-in 62 s vs 38 s. (8) Second texture 3400 Hz level 0.007 vs 2100 Hz level 0.03. (9) Macro arc 70 min steady vs 54 min steady. (10) Series frost meadow night vs lunar tide."
+  ],
+  [
+   "distinct_from_mangrove_lagoon",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 640 Hz Q 1.6 level 0.185. (2) Drone root 55.00/82.41 Hz vs 64.2/96.3 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(7) + leaf_drip(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.175/LP470, brown 0.215/LP152, grey 0.013/LP1960. (5) Pulse 0.025/0.14 vs 0.024/0.115. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.35/wet 0.225. (7) Fade-in 62 s vs 54 s. (8) Second texture 3400 Hz level 0.007 vs 2280 Hz level 0.036. (9) Macro arc 70 min steady vs 78 min steady. (10) Series frost meadow night vs mangrove lagoon."
+  ],
+  [
+   "distinct_from_marigold_fields",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 700 Hz Q 1.4 level 0.16. (2) Drone root 55.00/82.41 Hz vs 174.61/261.63 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(6) + dawn_bird_sparse(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP700, white 0.014/LP2800. (5) Pulse 0.025/0.14 vs 0.058/0.05. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 2.9/wet 0.12. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 2400 Hz level 0.028. (9) Macro arc 70 min steady vs 35 min steady. (10) Series frost meadow night vs marigold fields."
+  ],
+  [
+   "distinct_from_midnight_lagoon",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 560 Hz Q 1.8 level 0.16. (2) Drone root 55.00/82.41 Hz vs 59.4/89.1 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(5) + crickets(4) + wind_gust(2). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.19/LP145, pink 0.17/LP390, grey 0.012/LP2100. (5) Pulse 0.025/0.14 vs 0.026/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 4.6/wet 0.2. (7) Fade-in 62 s vs 52 s. (8) Second texture 3400 Hz level 0.007 vs 1750 Hz level 0.04. (9) Macro arc 70 min steady vs 72 min steady. (10) Series frost meadow night vs midnight lagoon."
+  ],
+  [
+   "distinct_from_midnight_prairie",
+   "(9 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 260 Hz Q 1.4 level 0.19. (2) Drone root 55.00/82.41 Hz vs 58.27/87.31 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs crickets(7) + leaves_rustle(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.24/LP110, pink 0.12/LP300, white 0.007/LP1400. (5) Pulse 0.025/0.14 vs 0.036/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 5.8/wet 0.19. (7) Fade-in 62 s vs 48 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.012. (9) Macro arc 70 min steady vs 70 min steady. (10) Series frost meadow night vs night prairie."
+  ],
+  [
+   "distinct_from_moonbeam_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 4720 Hz Q 0.9 level 0.16. (2) Drone root 55.00/82.41 Hz vs 207.65/311.13 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP680, white 0.013/LP2050. (5) Pulse 0.025/0.14 vs 0.029/0.045. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.6/wet 0.11. (7) Fade-in 62 s vs 39 s. (8) Second texture 3400 Hz level 0.007 vs 1420 Hz level 0.038. (9) Macro arc 70 min steady vs 25 min landing. (10) Series frost meadow night vs moonbeam garden."
+  ],
+  [
+   "distinct_from_moonlit_coast",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 165 Hz Q 2.4 level 0.24. (2) Drone root 55.00/82.41 Hz vs 49.0/73.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(8) + deep_swell(5) + wind_gust(2). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.28/LP105, pink 0.11/LP260, white 0.009/LP1700. (5) Pulse 0.025/0.14 vs 0.015/0.16. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 6.0/wet 0.13. (7) Fade-in 62 s vs 50 s. (8) Second texture 3400 Hz level 0.007 vs 980 Hz level 0.032. (9) Macro arc 70 min steady vs 66 min steady. (10) Series frost meadow night vs moonlit coast."
+  ],
+  [
+   "distinct_from_moonlit_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 980 Hz Q 3 level 0.13. (2) Drone root 55.00/82.41 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(12) + crickets(8). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.22/LP240, pink 0.18/LP840, white 0.03/LP3400. (5) Pulse 0.025/0.14 vs 0.055/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 2.8/wet 0.12. (7) Fade-in 62 s vs 45 s. (8) Second texture 3400 Hz level 0.007 vs 3600 Hz level 0.05. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs moonlit meadow."
+  ],
+  [
+   "distinct_from_moonlit_tundra",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 385 Hz Q 1.35 level 0.175. (2) Drone root 55.00/82.41 Hz vs 57.3/85.95 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(3) + leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.165/LP360, brown 0.205/LP128, grey 0.011/LP1750. (5) Pulse 0.025/0.14 vs 0.019/0.085. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 4.9/wet 0.12. (7) Fade-in 62 s vs 58 s. (8) Second texture 3400 Hz level 0.007 vs 1420 Hz level 0.032. (9) Macro arc 70 min steady vs 84 min steady. (10) Series frost meadow night vs moonlit tundra."
+  ],
+  [
+   "distinct_from_moonrise_ocean",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 300 Hz Q 1.6 level 0.17. (2) Drone root 55.00/82.41 Hz vs 61.74/92.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(9) + deep_swell(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.22/LP120, pink 0.2/LP300, white 0.008/LP1400. (5) Pulse 0.025/0.14 vs 0.028/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 6.4/wet 0.24. (7) Fade-in 62 s vs 55 s. (8) Second texture 3400 Hz level 0.007 vs 1150 Hz level 0.04. (9) Macro arc 70 min steady vs 75 min steady. (10) Series frost meadow night vs moonrise ocean."
+  ],
+  [
+   "distinct_from_mosswood_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2050 Hz Q 2.0 level 0.188. (2) Drone root 55.00/82.41 Hz vs 68.0/102.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(15) + wind_gust(7) + leaf_drip(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.168/LP480, brown 0.148/LP135, grey 0.022/LP2400. (5) Pulse 0.025/0.14 vs 0.074/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.0/wet 0.2. (7) Fade-in 62 s vs 24 s. (8) Second texture 3400 Hz level 0.007 vs 380 Hz level 0.058. (9) Macro arc 70 min steady vs 47 min steady. (10) Series frost meadow night vs mosswood hollow."
+  ],
+  [
+   "distinct_from_oakwood_clearing",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1580 Hz Q 1.6 level 0.17. (2) Drone root 55.00/82.41 Hz vs 92.5/138.59 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(16) + dawn_bird_sparse(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.23/LP610, brown 0.15/LP180, white 0.018/LP4400. (5) Pulse 0.025/0.14 vs 0.065/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.9/wet 0.18. (7) Fade-in 62 s vs 32 s. (8) Second texture 3400 Hz level 0.007 vs 640 Hz level 0.06. (9) Macro arc 70 min steady vs 55 min steady. (10) Series frost meadow night vs oak woodland clearing."
+  ],
+  [
+   "distinct_from_palm_oasis",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1650 Hz Q 1.9 level 0.185. (2) Drone root 55.00/82.41 Hz vs 175.0/262.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(8) + stream_babble(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.105/LP520, brown 0.055/LP240. (5) Pulse 0.025/0.14 vs 0.048/0.075. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.8/wet 0.11. (7) Fade-in 62 s vs 18 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.022. (9) Macro arc 70 min steady vs 40 min steady. (10) Series frost meadow night vs palm oasis."
+  ],
+  [
+   "distinct_from_pebble_brook",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1600 Hz Q 0.8 level 0.18. (2) Drone root 55.00/82.41 Hz vs 164.81/247.22 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs creek_burble(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.16/LP780, white 0.014/LP2400. (5) Pulse 0.025/0.14 vs 0.044/0.05. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.65/wet 0.08. (7) Fade-in 62 s vs 29 s. (8) Second texture 3400 Hz level 0.007 vs 715 Hz level 0.038. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs pebble brook."
+  ],
+  [
+   "distinct_from_pelican_pond",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 540 Hz Q 1.5 level 0.19. (2) Drone root 55.00/82.41 Hz vs 66.74/100.11 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(9) + swell_wash(6) + leaf_drip(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.17/LP640, brown 0.15/LP165, white 0.012/LP3100. (5) Pulse 0.025/0.14 vs 0.031/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.1/wet 0.15. (7) Fade-in 62 s vs 44 s. (8) Second texture 3400 Hz level 0.007 vs 1850 Hz level 0.045. (9) Macro arc 70 min steady vs 65 min steady. (10) Series frost meadow night vs pelican pond."
+  ],
+  [
+   "distinct_from_pinewood_rain",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2400 Hz Q 2.5 level 0.17. (2) Drone root 55.00/82.41 Hz vs 82.41/123.47 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaf_drip(26) + stream_babble(8). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.24/LP560, brown 0.18/LP170. (5) Pulse 0.025/0.14 vs 0.03/0.08. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.1/wet 0.24. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 950 Hz level 0.07. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs forest rain."
+  ],
+  [
+   "distinct_from_ponderosa_pines",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 560 Hz Q 1.0 level 0.2. (2) Drone root 55.00/82.41 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(4) + leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP480, brown 0.11/LP140, white 0.012/LP2400. (5) Pulse 0.025/0.14 vs 0.055/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.6/wet 0.16. (7) Fade-in 62 s vs 38 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.013. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs ponderosa pines."
+  ],
+  [
+   "distinct_from_pondside_nook",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1350 Hz Q 1.1 level 0.14. (2) Drone root 55.00/82.41 Hz vs 174.61/261.63 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.13/LP640, white 0.01/LP2650. (5) Pulse 0.025/0.14 vs 0.039/0.036. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.05/wet 0.1. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 920 Hz level 0.038. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs pondside nook."
+  ],
+  [
+   "distinct_from_poppy_prairie",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1680 Hz Q 1.7 level 0.17. (2) Drone root 55.00/82.41 Hz vs 79.5/119.25 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(9) + leaves_rustle(13) + dawn_bird_sparse(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.205/LP860, brown 0.145/LP215, white 0.019/LP3750. (5) Pulse 0.025/0.14 vs 0.098/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.1/wet 0.15. (7) Fade-in 62 s vs 22 s. (8) Second texture 3400 Hz level 0.007 vs 590 Hz level 0.055. (9) Macro arc 70 min steady vs 52 min steady. (10) Series frost meadow night vs poppy prairie."
+  ],
+  [
+   "distinct_from_prairie_dawn",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1420 Hz Q 2.2 level 0.194. (2) Drone root 55.00/82.41 Hz vs 58.0/87.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(17) + wind_gust(5) + dawn_bird_sparse(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.158/LP430, brown 0.138/LP105, white 0.017/LP2900. (5) Pulse 0.025/0.14 vs 0.062/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.6/wet 0.17. (7) Fade-in 62 s vs 26 s. (8) Second texture 3400 Hz level 0.007 vs 265 Hz level 0.054. (9) Macro arc 70 min steady vs 44 min steady. (10) Series frost meadow night vs prairie dawn."
+  ],
+  [
+   "distinct_from_puddle_path",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1380 Hz Q 0.8 level 0.175. (2) Drone root 55.00/82.41 Hz vs 155.56/233.08 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaf_drip(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.158/LP880, white 0.013/LP2450. (5) Pulse 0.025/0.14 vs 0.052/0.042. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.9/wet 0.09. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 690 Hz level 0.034. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs puddle path."
+  ],
+  [
+   "distinct_from_rainbow_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1080 Hz Q 1.1 level 0.152. (2) Drone root 55.00/82.41 Hz vs 123.47/185.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.118/LP600, white 0.01/LP2600. (5) Pulse 0.025/0.14 vs 0.037/0.028. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.6/wet 0.07. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 3350 Hz level 0.032. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs rainbow garden."
+  ],
+  [
+   "distinct_from_redwood_cathedral",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1250 Hz Q 5 level 0.14. (2) Drone root 55.00/82.41 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs creek_burble(30) + dawn_bird_sparse(4) + wind_gust(12). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.22/LP480, brown 0.18/LP220, white 0.028/LP3600. (5) Pulse 0.025/0.14 vs 0.05/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.6/wet 0.26. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.045. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs old-growth forest."
+  ],
+  [
+   "distinct_from_reedbed_morning",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1120 Hz Q 1.7 level 0.185. (2) Drone root 55.00/82.41 Hz vs 74.85/112.28 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(13) + dawn_bird_sparse(8) + wind_gust(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.175/LP590, brown 0.135/LP205, grey 0.015/LP3600. (5) Pulse 0.025/0.14 vs 0.068/0.095. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 4.15/wet 0.14. (7) Fade-in 62 s vs 41 s. (8) Second texture 3400 Hz level 0.007 vs 2680 Hz level 0.038. (9) Macro arc 70 min steady vs 53 min steady. (10) Series frost meadow night vs reedbed morning."
+  ],
+  [
+   "distinct_from_sagebrush_basin",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1850 Hz Q 1.8 level 0.16. (2) Drone root 55.00/82.41 Hz vs 77.78/116.67 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(7) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.2/LP950, brown 0.22/LP300, white 0.035/LP4800. (5) Pulse 0.025/0.14 vs 0.085/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 2.6/wet 0.1. (7) Fade-in 62 s vs 28 s. (8) Second texture 3400 Hz level 0.007 vs 560 Hz level 0.055. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs high-desert sagebrush basin."
+  ],
+  [
+   "distinct_from_saguaro_night",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 300 Hz Q 1.6 level 0.2. (2) Drone root 55.00/82.41 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs crickets(8) + wind_gust(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP350, brown 0.17/LP95, white 0.008/LP1600. (5) Pulse 0.025/0.14 vs 0.03/0.16. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 6.4/wet 0.12. (7) Fade-in 62 s vs 55 s. (8) Second texture 3400 Hz level 0.007 vs 2600 Hz level 0.009. (9) Macro arc 70 min steady vs 65 min steady. (10) Series frost meadow night vs sonoran desert night."
+  ],
+  [
+   "distinct_from_savanna_sunset",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 2650 Hz Q 7 level 0.15. (2) Drone root 55.00/82.41 Hz vs 73.42/110.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(24) + dove_coo(8) + weaver_settle(13) + crickets(52). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.36/LP3400, brown 0.16/LP380, grey 0.09/LP5600. (5) Pulse 0.025/0.14 vs 0.06/0.22. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.4/wet 0.24. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 4300 Hz level 0.1. (9) Macro arc 70 min steady vs 50 min settling. (10) Series frost meadow night vs open plains."
+  ],
+  [
+   "distinct_from_seashell_cove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 680 Hz Q 1.0 level 0.14. (2) Drone root 55.00/82.41 Hz vs 246.94/370.41 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.19/LP980, white 0.016/LP2900. (5) Pulse 0.025/0.14 vs 0.042/0.07. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 2.35/wet 0.11. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 1650 Hz level 0.045. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs seashell cove."
+  ],
+  [
+   "distinct_from_sequoia_grove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 440 Hz Q 1.2 level 0.19. (2) Drone root 55.00/82.41 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(5) + leaves_rustle(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP420, brown 0.13/LP120, white 0.01/LP2000. (5) Pulse 0.025/0.14 vs 0.048/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.2/wet 0.14. (7) Fade-in 62 s vs 42 s. (8) Second texture 3400 Hz level 0.007 vs 3400 Hz level 0.011. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs sequoia grove."
+  ],
+  [
+   "distinct_from_silent_fjord",
+   "(9 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 210 Hz Q 2.8 level 0.225. (2) Drone root 55.00/82.41 Hz vs 55.0/82.41 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(5) + deep_swell(4) + wind_gust(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.26/LP95, pink 0.12/LP290, white 0.007/LP1500. (5) Pulse 0.025/0.14 vs 0.019/0.13. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.6/wet 0.16. (7) Fade-in 62 s vs 42 s. (8) Second texture 3400 Hz level 0.007 vs 1320 Hz level 0.026. (9) Macro arc 70 min steady vs 58 min steady. (10) Series frost meadow night vs silent fjord."
+  ],
+  [
+   "distinct_from_silent_ocean",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 340 Hz Q 2.2 level 0.2. (2) Drone root 55.00/82.41 Hz vs 65.41/98.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(14) + deep_swell(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.26/LP130, pink 0.13/LP320, white 0.008/LP1500. (5) Pulse 0.025/0.14 vs 0.031/0.15. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 6.4/wet 0.21. (7) Fade-in 62 s vs 52 s. (8) Second texture 3400 Hz level 0.007 vs 150 Hz level 0.085. (9) Macro arc 70 min steady vs 75 min steady. (10) Series frost meadow night vs moonlit open sea."
+  ],
+  [
+   "distinct_from_silver_lake",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 290 Hz Q 2.0 level 0.2. (2) Drone root 55.00/82.41 Hz vs 66.2/99.3 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(9) + leaves_rustle(5) + wind_gust(2). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.21/LP175, pink 0.17/LP430, grey 0.016/LP2400. (5) Pulse 0.025/0.14 vs 0.03/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 4.4/wet 0.16. (7) Fade-in 62 s vs 42 s. (8) Second texture 3400 Hz level 0.007 vs 1750 Hz level 0.038. (9) Macro arc 70 min steady vs 58 min steady. (10) Series frost meadow night vs silver lake."
+  ],
+  [
+   "distinct_from_snowfall_pines",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3800 Hz Q 7 level 0.05. (2) Drone root 55.00/82.41 Hz vs 110.0/164.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(22) + leaves_rustle(14). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.3/LP700, brown 0.14/LP280, white 0.05/LP5200. (5) Pulse 0.025/0.14 vs 0.06/0.14. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.8/wet 0.22. (7) Fade-in 62 s vs 25 s. (8) Second texture 3400 Hz level 0.007 vs 900 Hz level 0.12. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs winter forest."
+  ],
+  [
+   "distinct_from_snuggle_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3950 Hz Q 2.6 level 0.128. (2) Drone root 55.00/82.41 Hz vs 146.83/220.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.105/LP520, white 0.008/LP2900. (5) Pulse 0.025/0.14 vs 0.031/0.024. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.85/wet 0.09. (7) Fade-in 62 s vs 42 s. (8) Second texture 3400 Hz level 0.007 vs 880 Hz level 0.045. (9) Macro arc 70 min steady vs 25 min landing. (10) Series frost meadow night vs snuggle hollow."
+  ],
+  [
+   "distinct_from_sorrel_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 780 Hz Q 1.3 level 0.185. (2) Drone root 55.00/82.41 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(9) + wind_gust(5) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP640, brown 0.1/LP170, white 0.011/LP2900. (5) Pulse 0.025/0.14 vs 0.052/0.09. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.1/wet 0.11. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.014. (9) Macro arc 70 min steady vs 42 min steady. (10) Series frost meadow night vs sorrel meadow."
+  ],
+  [
+   "distinct_from_south_mountain",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1240 Hz Q 1.3 level 0.175. (2) Drone root 55.00/82.41 Hz vs 73.4/110.1 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(9) + leaves_rustle(6) + dawn_bird_sparse(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.185/LP640, brown 0.15/LP165, grey 0.014/LP2900. (5) Pulse 0.025/0.14 vs 0.067/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.9/wet 0.11. (7) Fade-in 62 s vs 30 s. (8) Second texture 3400 Hz level 0.007 vs 380 Hz level 0.045. (9) Macro arc 70 min steady vs 48 min steady. (10) Series frost meadow night vs south mountain."
+  ],
+  [
+   "distinct_from_starfall_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 4100 Hz Q 5 level 0.11. (2) Drone root 55.00/82.41 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(16) + leaves_rustle(10). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.26/LP620, brown 0.12/LP200, white 0.02/LP2600. (5) Pulse 0.025/0.14 vs 0.045/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.2/wet 0.16. (7) Fade-in 62 s vs 35 s. (8) Second texture 3400 Hz level 0.007 vs 750 Hz level 0.08. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs night meadow."
+  ],
+  [
+   "distinct_from_starlit_shore",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 340 Hz Q 1.8 level 0.195. (2) Drone root 55.00/82.41 Hz vs 63.5/95.25 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(11) + deep_swell(3) + wind_gust(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.235/LP150, pink 0.155/LP360, grey 0.018/LP2100. (5) Pulse 0.025/0.14 vs 0.036/0.14. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.0/wet 0.19. (7) Fade-in 62 s vs 44 s. (8) Second texture 3400 Hz level 0.007 vs 1450 Hz level 0.042. (9) Macro arc 70 min steady vs 64 min steady. (10) Series frost meadow night vs starlit shore."
+  ],
+  [
+   "distinct_from_storybook_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1180 Hz Q 1.3 level 0.155. (2) Drone root 55.00/82.41 Hz vs 220.0/330.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.125/LP920, white 0.011/LP3100. (5) Pulse 0.025/0.14 vs 0.033/0.035. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.8/wet 0.07. (7) Fade-in 62 s vs 38 s. (8) Second texture 3400 Hz level 0.007 vs 640 Hz level 0.032. (9) Macro arc 70 min steady vs 30 min loop. (10) Series frost meadow night vs storybook garden."
+  ],
+  [
+   "distinct_from_sunbeam_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 3950 Hz Q 0.9 level 0.17. (2) Drone root 55.00/82.41 Hz vs 185.0/277.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.19/LP920, white 0.017/LP2850. (5) Pulse 0.025/0.14 vs 0.052/0.065. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.15/wet 0.1. (7) Fade-in 62 s vs 33 s. (8) Second texture 3400 Hz level 0.007 vs 1090 Hz level 0.042. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs sunbeam garden."
+  ],
+  [
+   "distinct_from_sunflower_patch",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 920 Hz Q 1.2 level 0.15. (2) Drone root 55.00/82.41 Hz vs 146.83/220.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs dawn_bird_sparse(3) + leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.125/LP540, white 0.011/LP2400. (5) Pulse 0.025/0.14 vs 0.033/0.03. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.45/wet 0.075. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 3100 Hz level 0.034. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs sunflower patch."
+  ],
+  [
+   "distinct_from_sycamore_grove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1720 Hz Q 1.7 level 0.192. (2) Drone root 55.00/82.41 Hz vs 72.5/108.75 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(17) + wind_gust(6) + dawn_bird_sparse(4). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.176/LP520, brown 0.152/LP148, grey 0.02/LP2750. (5) Pulse 0.025/0.14 vs 0.081/0.115. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.8/wet 0.18. (7) Fade-in 62 s vs 21 s. (8) Second texture 3400 Hz level 0.007 vs 440 Hz level 0.052. (9) Macro arc 70 min steady vs 44 min steady. (10) Series frost meadow night vs sycamore grove."
+  ],
+  [
+   "distinct_from_tamarack_hollow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 590 Hz Q 1.4 level 0.2. (2) Drone root 55.00/82.41 Hz vs 98.0/147.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(4) + leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP460, brown 0.11/LP140, grey 0.015/LP2600. (5) Pulse 0.025/0.14 vs 0.042/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 3.6/wet 0.12. (7) Fade-in 62 s vs 37 s. (8) Second texture 3400 Hz level 0.007 vs 3100 Hz level 0.013. (9) Macro arc 70 min steady vs 56 min steady. (10) Series frost meadow night vs tamarack hollow."
+  ],
+  [
+   "distinct_from_teddy_garden",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1150 Hz Q 0.85 level 0.17. (2) Drone root 55.00/82.41 Hz vs 146.83/220.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP940, white 0.012/LP2650. (5) Pulse 0.025/0.14 vs 0.047/0.038. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.05/wet 0.085. (7) Fade-in 62 s vs 31 s. (8) Second texture 3400 Hz level 0.007 vs 520 Hz level 0.032. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs teddy garden."
+  ],
+  [
+   "distinct_from_tidal_flats",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 480 Hz Q 1.9 level 0.19. (2) Drone root 55.00/82.41 Hz vs 68.4/102.6 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(16) + deep_swell(5) + dawn_bird_sparse(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.175/LP150, pink 0.16/LP420, white 0.012/LP2400. (5) Pulse 0.025/0.14 vs 0.045/0.12. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.9/wet 0.17. (7) Fade-in 62 s vs 48 s. (8) Second texture 3400 Hz level 0.007 vs 1950 Hz level 0.034. (9) Macro arc 70 min steady vs 62 min steady. (10) Series frost meadow night vs tidal flats."
+  ],
+  [
+   "distinct_from_tulip_patch",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1020 Hz Q 1.1 level 0.16. (2) Drone root 55.00/82.41 Hz vs 196.0/294.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.13/LP850, white 0.01/LP2800. (5) Pulse 0.025/0.14 vs 0.038/0.04. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 2.1/wet 0.08. (7) Fade-in 62 s vs 36 s. (8) Second texture 3400 Hz level 0.007 vs 560 Hz level 0.035. (9) Macro arc 70 min steady vs 30 min loop. (10) Series frost meadow night vs tulip patch."
+  ],
+  [
+   "distinct_from_turtle_pond",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1520 Hz Q 0.8 level 0.17. (2) Drone root 55.00/82.41 Hz vs 146.83/220.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs creek_burble(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.165/LP820, white 0.0125/LP2350. (5) Pulse 0.025/0.14 vs 0.047/0.048. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.75/wet 0.085. (7) Fade-in 62 s vs 31 s. (8) Second texture 3400 Hz level 0.007 vs 760 Hz level 0.036. (9) Macro arc 70 min steady vs 25 min loop. (10) Series frost meadow night vs turtle pond."
+  ],
+  [
+   "distinct_from_twilight_estuary",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1320 Hz Q 2.6 level 0.17. (2) Drone root 55.00/82.41 Hz vs 63.1/94.65 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaf_drip(7) + crickets(5) + wind_gust(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.2/LP170, pink 0.18/LP460, grey 0.016/LP2400. (5) Pulse 0.025/0.14 vs 0.033/0.14. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 3.8/wet 0.18. (7) Fade-in 62 s vs 46 s. (8) Second texture 3400 Hz level 0.007 vs 410 Hz level 0.055. (9) Macro arc 70 min steady vs 68 min steady. (10) Series frost meadow night vs twilight estuary."
+  ],
+  [
+   "distinct_from_twinkle_meadow",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 540 Hz Q 1.0 level 0.15. (2) Drone root 55.00/82.41 Hz vs 110.0/165.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs crickets(3) + leaves_rustle(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP540, white 0.01/LP2000. (5) Pulse 0.025/0.14 vs 0.04/0.035. (6) Space open_meadow decay 5.6/wet 0.10 vs garden decay 1.7/wet 0.085. (7) Fade-in 62 s vs 35 s. (8) Second texture 3400 Hz level 0.007 vs 3400 Hz level 0.045. (9) Macro arc 70 min steady vs 25 min landing. (10) Series frost meadow night vs twinkle meadow."
+  ],
+  [
+   "distinct_from_velvet_cove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 240 Hz Q 3.2 level 0.21. (2) Drone root 55.00/82.41 Hz vs 58.27/87.31 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(6) + deep_swell(3) + wind_gust(2). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.24/LP110, pink 0.13/LP320, white 0.008/LP1600. (5) Pulse 0.025/0.14 vs 0.017/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 4.8/wet 0.14. (7) Fade-in 62 s vs 46 s. (8) Second texture 3400 Hz level 0.007 vs 1550 Hz level 0.03. (9) Macro arc 70 min steady vs 62 min steady. (10) Series frost meadow night vs velvet cove."
+  ],
+  [
+   "distinct_from_velvet_dunes",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 720 Hz Q 1.1 level 0.165. (2) Drone root 55.00/82.41 Hz vs 55.0/82.5 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.19/LP430, brown 0.16/LP105, white 0.014/LP1950. (5) Pulse 0.025/0.14 vs 0.022/0.1. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 5.6/wet 0.16. (7) Fade-in 62 s vs 60 s. (8) Second texture 3400 Hz level 0.007 vs 2850 Hz level 0.03. (9) Macro arc 70 min steady vs 80 min steady. (10) Series frost meadow night vs velvet dunes."
+  ],
+  [
+   "distinct_from_velvet_ocean",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 260 Hz Q 2.2 level 0.19. (2) Drone root 55.00/82.41 Hz vs 68.0/102.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs swell_wash(13) + deep_swell(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.26/LP140, pink 0.14/LP340, white 0.006/LP1500. (5) Pulse 0.025/0.14 vs 0.033/0.15. (6) Space open_meadow decay 5.6/wet 0.10 vs open_ocean decay 5.8/wet 0.21. (7) Fade-in 62 s vs 48 s. (8) Second texture 3400 Hz level 0.007 vs 720 Hz level 0.045. (9) Macro arc 70 min steady vs 68 min steady. (10) Series frost meadow night vs velvet ocean."
+  ],
+  [
+   "distinct_from_walnut_grove",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 1450 Hz Q 1.8 level 0.17. (2) Drone root 55.00/82.41 Hz vs 196.0/294.0 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaves_rustle(7) + wind_gust(3). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.105/LP650, white 0.012/LP2600. (5) Pulse 0.025/0.14 vs 0.048/0.08. (6) Space open_meadow decay 5.6/wet 0.10 vs tall_forest decay 4.8/wet 0.12. (7) Fade-in 62 s vs 26 s. (8) Second texture 3400 Hz level 0.007 vs 2900 Hz level 0.018. (9) Macro arc 70 min steady vs 40 min steady. (10) Series frost meadow night vs walnut grove."
+  ],
+  [
+   "distinct_from_willow_creek",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 620 Hz Q 1.1 level 0.19. (2) Drone root 55.00/82.41 Hz vs 87.31/130.81 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs creek_burble(12) + leaves_rustle(7). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.15/LP560, brown 0.11/LP150, white 0.009/LP2600. (5) Pulse 0.025/0.14 vs 0.047/0.11. (6) Space open_meadow decay 5.6/wet 0.10 vs open_air decay 3.8/wet 0.14. (7) Fade-in 62 s vs 38 s. (8) Second texture 3400 Hz level 0.007 vs 2600 Hz level 0.016. (9) Macro arc 70 min steady vs 45 min steady. (10) Series frost meadow night vs willow creek."
+  ],
+  [
+   "distinct_from_willow_marsh",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 860 Hz Q 2.0 level 0.16. (2) Drone root 55.00/82.41 Hz vs 77.78/116.54 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs leaf_drip(18) + crickets(6). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs brown 0.24/LP190, pink 0.2/LP520, white 0.015/LP3000. (5) Pulse 0.025/0.14 vs 0.035/0.15. (6) Space open_meadow decay 5.6/wet 0.10 vs open_meadow decay 4.4/wet 0.22. (7) Fade-in 62 s vs 50 s. (8) Second texture 3400 Hz level 0.007 vs 2050 Hz level 0.055. (9) Macro arc 70 min steady vs 60 min steady. (10) Series frost meadow night vs willow marsh."
+  ],
+  [
+   "distinct_from_zephyr_plains",
+   "(10 significant differences) (1) Signature: frost-air band 240 Hz Q 1.8 level 0.19 vs 850 Hz Q 1.4 level 0.185. (2) Drone root 55.00/82.41 Hz vs 82.41/123.47 Hz. (3) Events leaves_rustle(5) + wind_gust(3) vs wind_gust(9) + leaves_rustle(5). (4) Bed stack pink 0.14/LP300, brown 0.18/LP85, white 0.007/LP1400 vs pink 0.14/LP480, brown 0.1/LP120, white 0.008/LP3000. (5) Pulse 0.025/0.14 vs 0.036/0.14. (6) Space open_meadow decay 5.6/wet 0.10 vs open_field decay 3.4/wet 0.1. (7) Fade-in 62 s vs 34 s. (8) Second texture 3400 Hz level 0.007 vs 3400 Hz level 0.014. (9) Macro arc 70 min steady vs 50 min steady. (10) Series frost meadow night vs night plains."
+  ]
+ ],
+ "space": {
+  "damping": 0.32,
+  "decay": 5.6,
+  "distance": 0.58,
+  "reverb_size": "open_meadow",
+  "stereo_width_master": 0.86,
+  "wet": 0.1
+ },
+ "tagline": "Frost Meadow — frost-white grass and ground mist under a crescent moon, the meadow holding its breath.",
+ "textures": [
+  {
+   "Q": 1.8,
+   "center": 240,
+   "drift_range": 45,
+   "drift_speed": 0.008,
+   "level": 0.19,
+   "pan": 0.0,
+   "pan_drift": 0.04
+  },
+  {
+   "Q": 3.4,
+   "center": 3400,
+   "drift_range": 380,
+   "drift_speed": 0.007,
+   "level": 0.007,
+   "pan": 0.04,
+   "pan_drift": 0.03
+  }
+ ],
+ "viewer_position": "Standing in a frost-covered open meadow at night — frost-white grass underfoot in every direction, low ground mist drifting above it, a distant low tree line far away all around, deep star-filled blue sky overhead with a slim crescent moon and soft moonlight.",
+ "world_name": "Frost Meadow",
+ "world_seed": 20270102104
+}
